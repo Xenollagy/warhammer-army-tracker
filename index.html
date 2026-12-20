@@ -30,14 +30,14 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 input,select,textarea{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px;min-height:44px;width:100%}
 label{display:block;font-size:14px;color:var(--mute)}
 .scroll{overflow-x:auto}
-header{background:var(--band);color:#ece8de;padding:22px 16px 0}
-header .in,main{max-width:1240px;margin:0 auto}
+header{background:var(--band);color:#ece8de;padding:22px clamp(16px,2.5vw,40px) 0}
+header .in,main{max-width:2400px;margin:0 auto}
 header h1{font-size:clamp(28px,5vw,44px);color:#d4af37}
 header p{margin:4px 0 14px;color:#9aa0a8}
 nav{display:flex;gap:4px;overflow-x:auto}
 nav a{flex:none;padding:12px 16px;color:#c8ccd2;text-decoration:none;border-bottom:3px solid transparent;font-weight:500}
 nav a.on{color:#d4af37;border-color:#d4af37}
-main{padding:20px 16px 60px}
+main{padding:20px clamp(16px,2.5vw,40px) 60px}
 .status{font-size:14px;color:var(--mute);margin-bottom:12px}
 .status.warn{color:var(--red)}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:end}
@@ -101,7 +101,7 @@ details.army summary::before{content:'▸';color:var(--gold);transition:transfor
 details.army[open] summary::before{transform:rotate(90deg)}
 details.army summary .aname{font-family:Cinzel,Georgia,serif;font-size:20px;font-weight:700;flex:1}
 details.army[open] summary{border-bottom:1px solid var(--line)}
-details.army table{margin:0;table-layout:fixed}details.army col.w1{width:120px}details.army col.w2{width:130px}details.army col.w3{width:130px}details.army col.w4{width:180px}@media(max-width:600px){details.army table{table-layout:auto}details.army td{padding-inline-end:16px}}details.army th:first-child,details.army td:first-child{padding-inline-start:16px}
+details.army table{margin:0;table-layout:fixed}details.army col.w1{width:120px}details.army col.w2{width:130px}details.army col.w3{width:330px}.actbox button{white-space:nowrap;flex:none}.actbox>span{display:inline-flex}details.army td.acts{padding-inline-end:16px}.actbox{display:flex;justify-content:flex-end;align-items:center;gap:8px}@media(max-width:600px){details.army tr{padding-inline:16px}details.army table td:first-child{padding-inline-start:0}details.army colgroup{display:none}details.army table{table-layout:auto}.actbox{justify-content:flex-start}.stack td.acts{padding-inline-start:0}.stack td.acts::before{display:none}}@media(max-width:600px){details.army table{table-layout:auto}details.army td{padding-inline-end:16px}}details.army th:first-child,details.army td:first-child{padding-inline-start:16px}
 details.army tr:last-child td{border-bottom:0}
 .adc{display:inline-flex;gap:6px;align-items:center;white-space:nowrap}
 .detrow{flex-wrap:nowrap;align-items:center;margin-bottom:6px}.detrow select{flex:1}.detrow button{flex:none;width:44px;padding:0}
@@ -189,9 +189,9 @@ if(!AF.length)h+='<div class="empty">No lists yet. Save a list in the List build
 const shut=armyShut();
 h+=AF.map(f=>{const L=listsOf(f).slice().sort((a,b)=>String(a.name).localeCompare(String(b.name)));
 return '<details class="army" data-army="'+esc(f)+'"'+(shut.includes(f)?'':' open')+'><summary><span class="aname">'+esc(f)+'</span><span class="mute">'+L.length+' list'+(L.length===1?'':'s')+'</span></summary>'+
-'<div class="scroll"><table class="stack"><colgroup><col><col class="w1"><col class="w2"><col class="w3"><col class="w4"></colgroup><thead><tr><th>List name</th><th class="c">Points</th><th class="c">Last edited</th><th class="c"></th><th class="c"></th></tr></thead><tbody>'+
+'<div class="scroll"><table class="stack"><colgroup><col><col class="w1"><col class="w2"><col class="w3"></colgroup><thead><tr><th>List name</th><th class="c">Points</th><th class="c">Last edited</th><th></th></tr></thead><tbody>'+
 L.map(l=>{const t=listTotal(l),lim=num(l.limit)||2000;return '<tr><td><b>'+esc(l.name)+'</b></td><td class="c">'+(t>lim?'<b style="color:var(--red)">'+t+'</b>':t)+' / '+lim+'</td><td class="c">'+esc(fmtDate(l.updatedAt||l.date))+'</td>'+
-'<td class="c"><button class="pri" data-open="'+esc(l._id)+'">View list</button></td><td class="c" id="ad-'+esc(l._id)+'"><button class="danger" data-adel="'+esc(l._id)+'">Delete list</button></td></tr>'}).join('')+
+'<td class="acts"><div class="actbox"><button class="pri" data-open="'+esc(l._id)+'">View list</button><span id="ad-'+esc(l._id)+'"><button class="danger" data-adel="'+esc(l._id)+'">Delete list</button></span></div></td></tr>'}).join('')+
 '</tbody></table></div></details>'}).join('');
 $('v-armies').innerHTML=h}
 
