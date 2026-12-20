@@ -83,6 +83,17 @@ dialog .bd{padding:16px}
 .ubtn:hover{border-color:var(--gold)}
 .seg{display:flex;gap:0;margin-top:4px}.seg button{flex:1;border-radius:0}.seg button:first-child{border-radius:8px 0 0 8px}.seg button:last-child{border-radius:0 8px 8px 0}.seg button[aria-checked=true]{background:var(--gold);color:#111;border-color:var(--gold);font-weight:600}
 .lbl{display:block;font-size:14px;color:var(--mute)}
+.withside{display:grid;grid-template-columns:220px minmax(0,1fr);gap:20px;align-items:start}
+.side{position:sticky;top:12px}
+.sidenav{display:flex;flex-direction:column;gap:2px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px;max-height:calc(100vh - 24px);overflow:auto}
+.sidehd{font-size:13px;font-weight:600;color:var(--mute);padding:6px 10px 8px}
+.sidenav button{display:flex;justify-content:space-between;align-items:center;gap:8px;text-align:left;background:none;border:0;border-radius:8px;min-height:36px;padding:6px 10px;font-size:14px}
+.sidenav button:hover{background:var(--panel2)}
+.sidenav button.none{color:var(--mute)}
+.sidenav button.on{background:var(--gold);color:#111;font-weight:600}
+.sidenav .cnt{font-size:13px;opacity:.8;flex:none}
+.sidesel{display:none}.sidesel select{display:block;width:100%;margin-top:4px}
+@media(max-width:760px){.withside{grid-template-columns:1fr}.side{position:static}.sidenav{display:none}.sidesel{display:block}}
 details.army{background:var(--panel);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
 details.army summary{display:flex;align-items:center;gap:12px;padding:14px 16px;cursor:pointer;list-style:none;min-height:52px}
 details.army summary::-webkit-details-marker{display:none}
@@ -150,6 +161,10 @@ const modelsOf=f=>S.models.filter(m=>m.faction===f);
 const wishOf=f=>S.wishlist.filter(w=>w.faction===f&&!w.bought);
 const listTotal=l=>(l.units||[]).reduce((a,u)=>a+num(u.pts),0);
 const facsWithData=()=>FACTIONS.filter(f=>listsOf(f).length||modelsOf(f).length||wishOf(f).length).concat([...new Set([...S.lists,...S.models,...S.wishlist].map(x=>x.faction))].filter(f=>f&&!FACTIONS.includes(f)));
+function sideFilter(items){const n=f=>items.filter(x=>x.faction===f).length;
+return '<aside class="side"><nav class="sidenav" aria-label="Filter by faction"><div class="sidehd">Filter by faction</div><button data-fac="" class="'+(S.fac?'':'on')+'"><span>All factions</span><span class="cnt">'+items.length+'</span></button>'+
+FACTIONS.map(f=>{const c=n(f);return '<button data-fac="'+esc(f)+'" class="'+(S.fac===f?'on':'')+(c?'':' none')+'"><span>'+esc(f)+'</span><span class="cnt">'+(c||'')+'</span></button>'}).join('')+'</nav>'+
+'<div class="sidesel"><label>Filter by faction<select class="side-sel"><option value="">All factions ('+items.length+')</option>'+FACTIONS.map(f=>'<option value="'+esc(f)+'"'+(S.fac===f?' selected':'')+'>'+esc(f)+' ('+n(f)+')</option>').join('')+'</select></label></div></aside>'}
 function facFilter(all){const fs=all?FACTIONS:facsWithData();
 return '<div class="facs" role="group" aria-label="Filter by faction"><button data-fac="" class="'+(S.fac?'':'on')+'">All</button>'+fs.map(f=>'<button data-fac="'+esc(f)+'" class="'+(S.fac===f?'on':'')+'">'+esc(f)+'</button>').join('')+'</div>'}
 const srcTag=s=>{const t=String(s||'');const own=/own|box/i.test(t)&&!/^buy/i.test(t);return t?'<span class="tag '+(own?'own':(/buy/i.test(t)?'buy':''))+'">'+esc(t)+'</span>':''};
@@ -182,14 +197,14 @@ $('v-armies').innerHTML=h}
 
 function vLists(){
 const L=S.lists.filter(l=>!S.fac||l.faction===S.fac).sort((a,b)=>String(b.date).localeCompare(a.date)||String(a.name).localeCompare(b.name));
-let h='<div class="sec"><h2>Army lists</h2><a href="#builder"><button class="pri" data-newlist="">New list</button></a></div>'+facFilter();
+let h='<div class="sec"><h2>Army lists</h2><a href="#builder"><button class="pri" data-newlist="">New list</button></a></div><div class="withside">'+sideFilter(S.lists)+'<div class="sidemain">';
 if(!L.length)h+='<div class="empty">No lists yet. Lists Claude makes for you will appear here.</div>';
 h+='<div class="grid">'+L.map(l=>{const t=listTotal(l),lim=num(l.limit)||2000;
 return '<div class="card"><div class="mute">'+esc(l.faction)+' · '+esc(l.date||'')+'</div><h3>'+esc(l.name)+'</h3>'+
 '<div class="row" style="justify-content:space-between;align-items:baseline"><span class="big">'+t+'</span><span class="mute">of '+lim+' pts</span></div>'+bar(t,lim)+
 (l.detachments?'<div class="mute">'+esc(l.detachments)+'</div>':'')+
 '<div class="row foot"><button class="pri" data-open="'+esc(l._id)+'">View</button><button data-edit="'+esc(l._id)+'">Edit</button></div></div>'}).join('')+'</div>';
-$('v-lists').innerHTML=h}
+h+='</div></div>';$('v-lists').innerHTML=h}
 
 function openList(id){const l=S.lists.find(x=>x._id===id);if(!l)return;const t=listTotal(l),lim=num(l.limit)||2000;
 const shop=(l.shopping||[]);const shopT=shop.reduce((a,s)=>a+num(s.price),0);
@@ -345,14 +360,14 @@ if($('dlg').open)$('dlg').close();location.hash='#builder';if(cur()==='builder')
 /* ---------- collection ---------- */
 function vCollection(){
 const M=S.models.filter(m=>!S.fac||m.faction===S.fac).sort((a,b)=>String(a.faction).localeCompare(b.faction)||String(a.name).localeCompare(b.name));
-let h='<div class="sec"><h2>Collection</h2><button class="pri" id="m-new">Add model</button></div>'+facFilter(false);
+let h='<div class="sec"><h2>Collection</h2><button class="pri" id="m-new">Add model</button></div><div class="withside">'+sideFilter(S.models)+'<div class="sidemain">';
 if(!M.length)h+='<div class="empty">Nothing here yet. Add the units you own; they’ll be used to mark list units as owned.</div>';
 else h+='<div class="scroll"><table class="stack"><thead><tr><th>Unit</th><th>Faction</th><th class="c">Unit size</th><th class="c">Units</th><th class="c">Built</th><th class="c">Painted</th><th class="c">Pts each</th><th class="c"></th></tr></thead><tbody>'+
 M.map(m=>'<tr><td><b>'+esc(m.name)+'</b>'+(m.notes?'<div class="mute">'+esc(m.notes)+'</div>':'')+'</td><td>'+esc(m.faction)+'</td><td class="c">'+(m.size?esc(sizeTxt(num(m.size))):'')+'</td><td class="c">'+esc(m.qty||1)+'</td>'+
 '<td class="c"><label class="chk"><input type="checkbox" data-mt="built" data-id="'+esc(m._id)+'"'+(m.built?' checked':'')+'> <span>'+(m.built?'Yes':'No')+'</span></label></td>'+
 '<td class="c"><label class="chk"><input type="checkbox" data-mt="painted" data-id="'+esc(m._id)+'"'+(m.painted?' checked':'')+'> <span>'+(m.painted?'Yes':'No')+'</span></label></td>'+
 '<td class="c">'+esc(m.pts||'')+'</td><td class="c"><button class="ghost" data-medit="'+esc(m._id)+'">Edit</button></td></tr>').join('')+'</tbody></table></div>';
-$('v-collection').innerHTML=h}
+h+='</div></div>';$('v-collection').innerHTML=h}
 function modelForm(m){m=m||{faction:S.fac||FACTIONS[0],qty:1};
 $('dlgT').innerHTML='<h2 style="font-size:22px">'+(m._id?'Edit model':'Add model')+'</h2>';
 $('dlgB').innerHTML='<form id="m-form" class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))">'+
@@ -416,7 +431,7 @@ openPicker('m');$('pk-msg').textContent='Added '+qty+' × '+u.name+' ('+sizeTxt(
 function vWish(){
 const W=S.wishlist.filter(w=>!S.fac||w.faction===S.fac).sort((a,b)=>(a.bought?1:0)-(b.bought?1:0)||String(a.faction).localeCompare(b.faction)||String(a.name).localeCompare(b.name));
 const open=W.filter(w=>!w.bought);const tot=open.reduce((a,w)=>a+num(w.price)*num(w.qty||1),0);
-let h='<div class="sec"><h2>Wishlist</h2><button class="pri" id="w-new">Add kit</button></div>'+facFilter(false)+
+let h='<div class="sec"><h2>Wishlist</h2><button class="pri" id="w-new">Add kit</button></div><div class="withside">'+sideFilter(S.wishlist)+'<div class="sidemain">'+
 '<div class="hero"><div class="card"><div class="mute">Still to buy</div><div class="big">'+open.length+'</div></div><div class="card"><div class="mute">Total cost</div><div class="big">'+gbp(tot||0)+'</div></div></div>';
 if(!W.length)h+='<div class="empty">No kits yet. Add them here, or send a list’s shopping list to your wishlist.</div>';
 else h+='<div class="scroll"><table class="stack"><thead><tr><th>Kit</th><th>Faction</th><th class="c">Qty</th><th class="c">Price</th><th>Where</th><th class="c">Bought</th><th class="c"></th></tr></thead><tbody>'+
@@ -424,7 +439,7 @@ W.map(w=>{const u=safeUrl(w.url);return '<tr style="'+(w.bought?'opacity:.55':''
 '<td>'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(w.retailer||hostOf(u))+'</a>':esc(w.retailer||''))+'</td>'+
 '<td class="c"><label class="chk"><input type="checkbox" data-wb="'+esc(w._id)+'"'+(w.bought?' checked':'')+'> <span>'+(w.bought?'Yes':'No')+'</span></label></td>'+
 '<td class="c"><button class="ghost" data-wedit="'+esc(w._id)+'">Edit</button></td></tr>'}).join('')+'</tbody></table></div>';
-$('v-wishlist').innerHTML=h}
+h+='</div></div>';$('v-wishlist').innerHTML=h}
 const hostOf=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return 'Link'}};
 function wishForm(w){w=w||{faction:S.fac||FACTIONS[0],qty:1,retailer:'Element Games'};
 $('dlgT').innerHTML='<h2 style="font-size:22px">'+(w._id?'Edit kit':'Add kit')+'</h2>';
@@ -491,6 +506,7 @@ if(t.dataset.wb){const w=S.wishlist.find(x=>x._id===t.dataset.wb);try{await S.db
 if(t.id==='b-fac'){readMeta();draft.dets=parseDets(draft.faction,draft.dets);fixDisp();vBuilder();return}
 if(t.dataset.det!=null&&draft){readMeta();const d=draft;if(t.dataset.det==='new'){if(t.value&&!d.dets.includes(t.value))d.dets.push(t.value)}else{const i=+t.dataset.det;if(t.value)d.dets[i]=t.value;else d.dets.splice(i,1)}fixDisp();vBuilder();return}
 if(t.id==='b-disp'&&draft){draft.disposition=t.value;return}
+if(t.classList.contains('side-sel')){S.fac=t.value;render(cur());return}
 if(t.id==='pk-fac'){S.pick.fac=t.value;pickList();return}
 });
 document.addEventListener('input',e=>{const t=e.target;if(t.id==='p-q'){S.pq=t.value;pBody();return}if(t.id==='pk-q'){S.pick.q=t.value;pickList();return}if(!draft||!$('v-builder').contains(t))return;
