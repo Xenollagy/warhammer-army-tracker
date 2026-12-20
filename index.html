@@ -191,8 +191,8 @@ const fs=facsWithData();
 const owned=S.models.reduce((a,m)=>a+num(m.qty||1),0);
 const wcost=S.wishlist.filter(w=>!w.bought).reduce((a,w)=>a+num(w.price)*num(w.qty||1),0);
 let h='<div class="hero">'+
-[['Armies',fs.length],['Saved lists',S.lists.length],['Units owned',owned],['Wishlist total',gbp(wcost)||'£0.00']].map(([k,v])=>'<div class="card"><div class="mute">'+k+'</div><div class="big">'+esc(v)+'</div></div>').join('')+'</div>';
-h+='<div class="sec"><h2>Your armies</h2><div class="row" style="align-items:center"><button data-expall>Expand all</button><button data-colall>Collapse all</button><button class="pri" data-newlist="'+esc(S.fac||'')+'">New list</button></div></div>';
+[['Armies',fs.length],['Saved lists',S.lists.length],['Units owned',owned]].map(([k,v])=>'<div class="card"><div class="mute">'+k+'</div><div class="big">'+esc(v)+'</div></div>').join('')+'</div>';
+h+='<div class="sec"><h2>Your armies</h2><div class="row" style="align-items:center"><button data-expall>Expand all</button><button data-colall>Collapse all</button><button data-repall>Update points</button><button class="pri" data-newlist="'+esc(S.fac||'')+'">New list</button></div></div><div id="repMsg" class="mute" style="margin:-6px 0 12px;text-align:right"></div>';
 h+='<div class="withside">'+sideFilter(S.lists)+'<div class="sidemain">';
 const AF=[...new Set(S.lists.map(l=>l.faction).filter(Boolean))].filter(f=>!S.fac||f===S.fac).sort((a,b)=>a.localeCompare(b));
 if(!AF.length)h+='<div class="empty">'+(S.fac?'No '+esc(S.fac)+' lists yet. ':'No lists yet. ')+'Use New list to start one, and lists Claude makes for you will appear here too.</div>';
@@ -271,6 +271,9 @@ function matchDisp(opts,v){const n=nrm(v);return n?(opts.find(o=>n.startsWith(nr
 function enhOpts(f,a){return a.flatMap(n=>((detFind(f,n)||{}).enhancements||[]).map(e=>({...e,detachment:n})))}
 const joinAnd=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-1];
 function findEnh(f,name){if(!name)return null;const n=nrm(name);return ptsEnh(f).find(e=>nrm(e.name)===n)||null}
+function repriced(l){const cu=currentOf(l);if(!cu)return null;let changed=false;
+const units=(l.units||[]).map((u,i)=>{const r=cu.rows[i];if(!r||r.now==null)return u;const e=u.enh?findEnh(l.faction,u.enh):null;if(r.now!==num(u.pts))changed=true;return {...u,pts:r.now,basePts:e?r.now-e.pts:(u.enh?u.basePts??r.now:r.now),enhPts:e?e.pts:(u.enhPts||0)}});
+if(!changed)return null;return {...l,units,points:units.reduce((a,u)=>a+num(u.pts),0),pricedAt:cu.updated||'',previousPoints:listTotal(l),updatedAt:new Date().toISOString()}}
 function currentOf(l){const f=l.faction;if(!ptsUnits(f).length)return null;let total=0,miss=0;
 const rows=(l.units||[]).map(u=>{const m=findUnit(f,u.name);const e=u.enh?findEnh(f,u.enh):null;
 if(!m){miss++;total+=num(u.pts);return {now:null,note:'not in points table'}}
@@ -475,8 +478,14 @@ el.querySelector('[data-yes]').onclick=fn;el.querySelector('[data-no]').onclick=
 document.addEventListener('click',async e=>{const t=e.target.closest('button,a');if(!t)return;const ds=t.dataset;
 if('fac' in ds){S.fac=ds.fac;render(cur());return}
 if(ds.pfac){S.pfac=ds.pfac;vPoints();return}
-if(ds.reprice){const l=S.lists.find(x=>x._id===ds.reprice);const cu=currentOf(l);if(!cu)return;const units=(l.units||[]).map((u,i)=>{const r=cu.rows[i];if(r.now==null)return u;const e=u.enh?findEnh(l.faction,u.enh):null;return {...u,pts:r.now,basePts:e?r.now-e.pts:(u.enh?u.basePts??r.now:r.now),enhPts:e?e.pts:(u.enhPts||0)}});
-try{await S.db.doc('lists/'+l._id).set({...strip(l),units,points:units.reduce((a,u)=>a+num(u.pts),0),pricedAt:cu.updated||'',previousPoints:listTotal(l),updatedAt:new Date().toISOString()})}catch(er){$('rpMsg').textContent='Couldn’t update.'}return}
+if(ds.reprice){const l=S.lists.find(x=>x._id===ds.reprice);const d=repriced(l);if(!d)return;
+try{await S.db.doc('lists/'+l._id).set(strip(d))}catch(er){$('rpMsg').textContent='Couldn’t update.'}return}
+if('repall' in ds){const m=$('repMsg');if(!S.db){m.innerHTML='<a href="#settings">Connect GitHub</a> to update points.';return}
+const n=S.lists.filter(l=>repriced(l)).length;if(!n){m.textContent='All lists already use the latest points.';return}
+m.innerHTML='Update '+n+' list'+(n===1?'':'s')+' to the latest points? <button class="pri" data-repyes>Yes, update</button> <button data-repno>Cancel</button>';return}
+if('repno' in ds){$('repMsg').textContent='';return}
+if('repyes' in ds){const m=$('repMsg');m.textContent='Updating…';let n=0;
+try{await mutate('lists',a=>{n=0;a.forEach((l,i)=>{const d=repriced(l);if(d){a[i]=d;n++}})},'Update all lists to current points');m.textContent='Updated '+n+' list'+(n===1?'':'s')+' to the latest points.'}catch(er){m.textContent='Couldn’t update: '+(er&&er.message||'error')}return}
 if(ds.open){openList(ds.open);return}
 if(ds.edit){editList(ds.edit);return}
 if('newlist' in ds){draft=newDraft(ds.newlist||S.fac);if(cur()!=='builder')location.hash='#builder';else vBuilder();return}
