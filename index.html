@@ -83,6 +83,15 @@ dialog .bd{padding:16px}
 .ubtn:hover{border-color:var(--gold)}
 .seg{display:flex;gap:0;margin-top:4px}.seg button{flex:1;border-radius:0}.seg button:first-child{border-radius:8px 0 0 8px}.seg button:last-child{border-radius:0 8px 8px 0}.seg button[aria-checked=true]{background:var(--gold);color:#111;border-color:var(--gold);font-weight:600}
 .lbl{display:block;font-size:14px;color:var(--mute)}
+dialog{width:min(1280px,96vw)}
+.lsum{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;margin-bottom:6px}
+.lsum .card{padding:14px}.lsum .big{margin:4px 0 2px}.lsum .of{font-size:16px;color:var(--mute);font-family:Inter,system-ui,sans-serif}
+.lval{font-weight:600;margin-top:4px}
+.dsec{margin:22px 0 8px;font-size:19px}
+.ltab td{overflow-wrap:anywhere}.ltab{table-layout:fixed}
+.tag{white-space:nowrap}
+.lacts{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);align-items:center}
+@media(max-width:600px){.ltab{table-layout:auto}.ltab colgroup{display:none}}
 .withside{display:grid;grid-template-columns:220px minmax(0,1fr);gap:20px;align-items:start}
 .side{position:sticky;top:12px}
 .sidenav{display:flex;flex-direction:column;gap:2px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px;max-height:calc(100vh - 24px);overflow:auto}
@@ -203,19 +212,23 @@ $('v-armies').innerHTML=h}
 
 function openList(id){const l=S.lists.find(x=>x._id===id);if(!l)return;const t=listTotal(l),lim=num(l.limit)||2000;
 const shop=(l.shopping||[]);const shopT=shop.reduce((a,s)=>a+num(s.price),0);
-$('dlgT').innerHTML='<div class="mute">'+esc(l.faction)+' · '+esc(l.date||'')+(l.origin==='claude'?' · made with Claude':'')+'</div><h2 style="font-size:24px">'+esc(l.name)+'</h2>';
-const cu=currentOf(l);let h='<div class="row" style="justify-content:space-between;align-items:baseline"><span class="big">'+t+' pts</span><span class="mute">limit '+lim+'</span></div>'+bar(t,lim);
-if(cu)h+='<div class="card" style="margin:8px 0 14px;'+(cu.total>lim?'border-color:var(--red)':'')+'"><b>At current points ('+esc(cu.updated||'')+'): '+cu.total+' pts</b> '+(cu.total===t?'· no change':'· '+(cu.total>t?'+':'')+(cu.total-t)+' since this list was made')+(cu.total>lim?' · <b style="color:var(--red)">'+(cu.total-lim)+' over the limit</b>':'')+'<div class="mute">Wargear costs and extra costs for repeat units aren’t included in this check.</div>'+(cu.miss?'<div class="mute">'+cu.miss+' unit'+(cu.miss===1?'':'s')+' couldn’t be matched, so their saved points are used.</div>':'')+(t!==cu.total?'<div class="row" style="margin-top:8px"><button data-reprice="'+esc(l._id)+'">Update list to current points</button><span id="rpMsg" class="mute"></span></div>':'')+'</div>';
-if(l.detachments||l.disposition)h+='<p>'+(l.detachments?'<b>Detachments:</b> '+esc(l.detachments):'')+(l.disposition?(l.detachments?'<br>':'')+'<b>Force disposition:</b> '+esc(l.disposition):'')+'</p>';
-if(l.disposition)h+='<p><b>Force disposition:</b> '+esc(l.disposition)+'</p>';
-h+='<div class="scroll"><table class="stack"><thead><tr><th>Unit</th><th>Enhancement</th><th>Source</th><th>Notes</th><th class="n">Pts</th>'+(cu?'<th class="n">Now</th>':'')+'</tr></thead><tbody>'+
-(l.units||[]).map((u,i)=>{const r=cu&&cu.rows[i];return '<tr><td><b>'+esc(u.name)+'</b></td><td>'+esc(u.enh||'')+'</td><td>'+srcTag(u.source)+'</td><td class="mute">'+esc(u.notes||'')+'</td><td class="n">'+esc(u.pts)+'</td>'+(cu?'<td class="n" title="'+esc(r.note)+'">'+(r.now==null?'<span class="mute">?</span>':(r.now!==num(u.pts)?'<b style="color:var(--red)">'+r.now+'</b>':r.now))+'</td>':'')+'</tr>'}).join('')+
-'</tbody></table></div>';
-if(shop.length){h+='<h3 style="margin:18px 0 8px">Shopping list · '+gbp(shopT)+'</h3><div class="scroll"><table class="stack"><thead><tr><th>Kit</th><th class="n">Price</th><th>Link</th></tr></thead><tbody>'+
-shop.map(s=>{const u=safeUrl(s.url);return '<tr><td>'+esc(s.item)+'</td><td class="n">'+gbp(s.price)+'</td><td>'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">Shop</a>':'')+'</td></tr>'}).join('')+'</tbody></table></div>'+
-'<p><button data-towish="'+esc(l._id)+'">Add shopping list to wishlist</button> <span id="towishMsg" class="mute"></span></p>'}
-if(l.notes)h+='<h3 style="margin:18px 0 8px">Notes</h3><div class="notes">'+esc(l.notes)+'</div>';
-h+='<div class="row" style="margin-top:18px"><button class="pri" data-edit="'+esc(l._id)+'">Edit in builder</button><button data-dup="'+esc(l._id)+'">Duplicate</button><button data-copy="'+esc(l._id)+'">Copy as text</button><button class="danger" data-del="'+esc(l._id)+'">Delete</button><span id="actMsg" class="mute"></span></div>';
+$('dlgT').innerHTML='<div class="mute">'+esc(l.faction)+' · '+esc(fmtDate(l.date))+(l.updatedAt?' · edited '+esc(fmtDate(l.updatedAt)):'')+(l.origin==='claude'?' · made with Claude':'')+'</div><h2 style="font-size:24px">'+esc(l.name)+'</h2>';
+const cu=currentOf(l);const over=cu&&cu.total>lim;
+let h='<div class="lsum">'+
+'<div class="card"><div class="mute">Total</div><div class="big">'+t+'<span class="of"> / '+lim+' pts</span></div>'+bar(t,lim)+'<div class="mute">'+(t>lim?'<b style="color:var(--red)">'+(t-lim)+' over the limit</b>':(lim-t)+' pts left')+'</div></div>'+
+(cu?'<div class="card"'+(over?' style="border-color:var(--red)"':'')+'><div class="mute">At current points ('+esc(fmtDate(cu.updated))+')</div><div class="big">'+cu.total+'<span class="of"> pts</span></div><div class="mute">'+(cu.total===t?'No change since this list was made':(cu.total>t?'+':'')+(cu.total-t)+' since this list was made')+(over?' · <b style="color:var(--red)">'+(cu.total-lim)+' over</b>':'')+'</div>'+
+(t!==cu.total?'<div class="row" style="margin-top:10px;align-items:center"><button data-reprice="'+esc(l._id)+'">Update to current points</button><span id="rpMsg" class="mute"></span></div>':'')+'</div>':'')+
+'<div class="card"><div class="mute">Detachments</div>'+(l.detachments?String(l.detachments).split(/\s*\+\s*/).map(x=>'<div class="lval">'+esc(x)+'</div>').join(''):'<div class="lval mute">Not set</div>')+'</div>'+
+'<div class="card"><div class="mute">Force disposition</div><div class="lval">'+(l.disposition?esc(l.disposition):'<span class="mute">Not set</span>')+'</div></div>'+
+'</div>';
+h+='<h3 class="dsec">Units · '+(l.units||[]).length+'</h3><div class="scroll"><table class="stack ltab"><colgroup><col style="width:26%"><col style="width:18%"><col style="width:13%"><col><col style="width:70px"><col style="width:'+(cu?70:0)+'px"></colgroup><thead><tr><th>Unit</th><th>Enhancement</th><th class="c">Source</th><th>Notes</th><th class="c">Pts</th>'+(cu?'<th class="c">Now</th>':'<th></th>')+'</tr></thead><tbody>'+
+(l.units||[]).map((u,i)=>{const r=cu&&cu.rows[i];return '<tr><td><b>'+esc(u.name)+'</b></td><td>'+esc(u.enh||'')+(u.enh&&u.enhPts?' <span class="mute">+'+esc(u.enhPts)+'</span>':'')+'</td><td class="c">'+srcTag(u.source)+'</td><td class="mute">'+esc(u.notes||'')+'</td><td class="c">'+esc(u.pts)+'</td>'+(cu?'<td class="c" title="'+esc(r.note)+'">'+(r.now==null?'<span class="mute">?</span>':(r.now!==num(u.pts)?'<b style="color:var(--red)">'+r.now+'</b>':r.now))+'</td>':'<td></td>')+'</tr>'}).join('')+
+'</tbody></table></div>'+(cu?'<p class="mute" style="margin:8px 0 0">“Now” uses current points. Wargear costs and extra costs for repeat units aren’t included'+(cu.miss?'; '+cu.miss+' unit'+(cu.miss===1?'':'s')+' couldn’t be matched, so their saved points are used':'')+'.</p>':'');
+if(shop.length){h+='<h3 class="dsec">Shopping list · '+gbp(shopT)+'</h3><div class="scroll"><table class="stack"><colgroup><col><col style="width:120px"><col style="width:120px"></colgroup><thead><tr><th>Kit</th><th class="c">Price</th><th class="c">Link</th></tr></thead><tbody>'+
+shop.map(s=>{const u=safeUrl(s.url);return '<tr><td>'+esc(s.item)+'</td><td class="c">'+gbp(s.price)+'</td><td class="c">'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">Shop</a>':'')+'</td></tr>'}).join('')+'</tbody></table></div>'+
+'<div class="row" style="margin-top:10px;align-items:center"><button data-towish="'+esc(l._id)+'">Add shopping list to wishlist</button><span id="towishMsg" class="mute"></span></div>'}
+if(l.notes)h+='<h3 class="dsec">Notes</h3><div class="notes">'+esc(l.notes)+'</div>';
+h+='<div class="row lacts"><button class="pri" data-edit="'+esc(l._id)+'">Edit in builder</button><button data-dup="'+esc(l._id)+'">Duplicate</button><button data-copy="'+esc(l._id)+'">Copy as text</button><button class="danger" data-del="'+esc(l._id)+'">Delete</button><span id="actMsg" class="mute"></span></div>';
 $('dlgB').innerHTML=h;if(!$('dlg').open)$('dlg').showModal()}
 
 function listText(l){return l.name+' ('+l.faction+') – '+listTotal(l)+'/'+(l.limit||2000)+' pts\n'+(l.detachments?'Detachments: '+l.detachments+'\n':'')+'\n'+(l.units||[]).map(u=>'- '+u.name+(u.enh?' + '+u.enh:'')+' – '+u.pts).join('\n')}
