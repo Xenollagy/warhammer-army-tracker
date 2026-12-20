@@ -124,14 +124,39 @@ details.army tr:last-child td{border-bottom:0}
 /* builder step 2 */
 .steps{display:flex;gap:8px;font-family:Cinzel,serif;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}.steps>*{padding:6px 12px;border:1px solid var(--line);border-radius:2px}.steps b{color:#1a1206;background:linear-gradient(180deg,#f0d48a,#b88f3a);border-color:#7a5a1a}
 .bsum{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:16px}.bsum h3{margin:2px 0}
-.bgrid{display:grid;grid-template-columns:minmax(280px,380px) minmax(0,1fr);gap:20px;align-items:start}
+.b3{display:grid;grid-template-columns:minmax(260px,340px) minmax(0,1fr) minmax(320px,440px);gap:16px;align-items:start}
+.btot{font-family:Cinzel,serif;font-size:18px;color:var(--mute)}.btot b{color:var(--gold2);font-size:22px}
+.bpanel{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;border:1px solid var(--line);border-radius:3px;background:var(--plate)}
+.phd{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;font-family:Cinzel,serif;font-weight:700;letter-spacing:.05em;color:var(--gold2);background:linear-gradient(180deg,light-dark(#efe3c4,#1d1a14),light-dark(#e6d6ae,#141210));border-bottom:1px solid var(--gold)}
+.prow{display:flex;flex-wrap:wrap;gap:6px;padding:10px 12px 0}
+.bpanel .burow{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px;margin:0;border:0;border-bottom:1px solid var(--line);background:none}
+.bpanel .burow .full{grid-column:1/-1}.bpanel .dsbody{border-left:0}
+.bpanel .dstab{font-size:12px}.bpanel .dstab th,.bpanel .dstab td{padding:3px 5px}
+button.ico{all:unset;cursor:pointer;display:inline-grid;place-items:center;width:34px;height:34px;border-radius:2px;color:var(--mute)}
+button.ico:hover{color:var(--gold2);background:light-dark(#7a5a1418,#c9a24a1a)}button.ico:focus-visible{outline:2px solid var(--gold)}
+button.ico.add{color:var(--gold2)}button.ico.del:hover{color:var(--red)}
+.rtop{display:flex;align-items:center;gap:6px}.rpts{flex:none;min-width:34px;font-size:12px;font-weight:700;color:var(--gold2)}.rtop .rname{flex:1}
+.rused{font-size:12px;color:var(--gold)}
+.runit{display:block}.runit .rsz{display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;max-width:none;margin:4px 0 2px 40px}
+.ugrp{margin-bottom:14px;border:1px solid var(--line);border-radius:3px;overflow:hidden}
+.ughd{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;font-family:Cinzel,serif;font-weight:900;letter-spacing:.06em;color:var(--gold2);background:linear-gradient(90deg,light-dark(#7a5a1420,#c9a24a22),transparent);border-bottom:1px solid var(--gold)}
+.gpts{font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:14px;color:var(--gold);letter-spacing:0}
+.ucard{padding:8px 12px;border-top:1px solid var(--line);cursor:pointer;background:var(--plate);position:relative}.ucard:first-of-type{border-top:0}
+.ucard:hover{background:light-dark(#7a5a140f,#c9a24a0d)}.ucard.on{box-shadow:inset 3px 0 0 var(--gold);background:light-dark(#7a5a1418,#c9a24a14)}
+.uhd{display:flex;align-items:center;gap:8px}.ucnt{min-width:22px;color:var(--mute);font-weight:600}.unm{font-weight:700;flex:1}.upts{color:var(--gold2);font-weight:700;white-space:nowrap}
+.uact{display:flex;gap:2px}
+.uenh{font-size:14px;color:var(--gold2);margin:2px 0 0 30px}
+.ulo{margin:2px 0 0 30px;padding:0;list-style:none;font-size:13px;color:var(--mute)}.ulo li::before{content:'▪ ';color:var(--gold)}
+.unote{font-size:13px;color:var(--mute);font-style:italic;margin:2px 0 0 30px}.usrc{position:absolute;right:12px;bottom:8px}
+@media(max-width:1400px){.b3{grid-template-columns:minmax(260px,320px) minmax(0,1fr)}.bpanel{position:fixed;top:0;right:0;bottom:0;width:min(460px,100vw);max-height:none;z-index:50;transform:translateX(105%);transition:transform .2s;box-shadow:-10px 0 40px #000a}.bpanel.open{transform:none}}
+@media(max-width:900px){.b3{grid-template-columns:1fr}.roster{position:static;max-height:50vh}}
 .roster{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;padding:12px;border:1px solid var(--line);border-radius:3px;background:var(--plate)}
 .rhd{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
 button.sm{min-height:32px;padding:4px 10px;font-size:12px}
 .rgrp{border-top:1px solid var(--line)}.rgrp summary{display:flex;justify-content:space-between;align-items:center;cursor:pointer;padding:10px 4px;font-family:Cinzel,serif;font-weight:700;letter-spacing:.06em;color:var(--gold2);list-style:none}.rgrp summary::-webkit-details-marker{display:none}
 .rgrp summary::before{content:'◆';font-size:10px;margin-right:8px;opacity:.5}.rgrp[open] summary::before{opacity:1}.rgrp summary>span:first-child{flex:1}
 .rgrp .cnt{font-family:Inter,system-ui,sans-serif;font-size:13px;color:var(--mute)}
-.runit{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 4px;border-top:1px dashed light-dark(#0001,#ffffff0d)}
+.runit{display:block;padding:6px 4px;border-top:1px dashed light-dark(#0001,#ffffff0d)}
 .rname{font-size:14px;font-weight:500}.rsz{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end;flex:none;max-width:55%}
 button.chip{min-height:30px;padding:3px 8px;font-family:Inter,system-ui,sans-serif;font-size:12px;letter-spacing:0;text-transform:none;font-weight:500;white-space:nowrap}
 button.chip span{font-weight:700;color:var(--gold2)}
@@ -242,6 +267,18 @@ a{color:var(--gold2)}
 footer{text-align:center;padding:10px 16px 40px;font-family:'IM Fell English',Georgia,serif;font-style:italic;color:var(--mute);font-size:16px}
 footer b{font-style:normal;font-family:Cinzel,serif;color:var(--gold);letter-spacing:.1em;font-size:12px;display:block;margin-bottom:4px}
 @media(max-width:600px){.brand svg{width:44px;height:44px}nav a{font-size:12px;letter-spacing:.08em;padding:12px 10px}}
+.comp{padding:10px 12px;border-bottom:1px solid var(--line)}
+.comphd{display:flex;justify-content:space-between;align-items:baseline;font-family:Cinzel,serif;color:var(--gold);letter-spacing:.06em;text-transform:uppercase;font-size:12px;margin-bottom:6px}
+.cwarn{color:var(--red);font-size:13px;margin:0 0 6px;text-align:left}
+.cm{border:1px solid var(--line);border-radius:3px;padding:6px 8px;margin-bottom:6px;background:var(--plate);text-align:left}.cm.off{opacity:.65}
+.cmhd{display:flex;align-items:center;gap:8px;font-weight:600;font-size:14px}.cmhd .cmn{flex:1}.cmhd input[type=checkbox]{width:18px;height:18px;margin:0}
+.crng{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:400;white-space:nowrap}.crng input,.cmul{width:52px!important;padding:3px 4px!important;text-align:center;min-height:0!important}
+.cfix{min-width:28px;color:var(--gold)}
+.cg{margin:6px 0 0 4px}.cgl{font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--mute);margin-bottom:3px}
+.cgo{display:flex;flex-wrap:wrap;gap:4px}.copt{font-family:Inter,system-ui,sans-serif;display:inline-flex;align-items:center;gap:5px;font-size:13px;padding:3px 8px;border:1px solid var(--line);border-radius:3px;cursor:pointer;margin:0;font-weight:400;text-transform:none;letter-spacing:0}
+.copt{min-height:0!important;line-height:1.3}.copt::before,.copt::after{content:none!important;display:none!important}.copt.on{border-color:var(--gold);background:color-mix(in srgb,var(--gold) 14%,transparent)}.copt input[type=radio],.copt input[type=checkbox],.cmhd input[type=checkbox]{margin:0;width:16px!important;height:16px;padding:0!important;min-height:0!important;border:0;box-shadow:none;background:none;flex:none;accent-color:var(--gold)}.copt{color:var(--ink,inherit)}
+.cfx{font-size:12.5px;margin-top:5px}
+.vlo{margin:4px 0 0 22px;text-align:left}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -347,7 +384,7 @@ let h='<div class="lsum">'+
 '<div class="card"><div class="mute">Force disposition</div><div class="lval">'+(l.disposition?esc(l.disposition):'<span class="mute">Not set</span>')+'</div></div>'+
 '</div>';
 h+='<h3 class="dsec">Units · '+(l.units||[]).length+'<span class="row" style="gap:6px;margin-left:auto;order:3"><button class="sm" data-dsall>Show all datasheets</button><button class="sm" data-dsnone>Hide all</button></span></h3><p class="mute" style="margin:-4px 0 8px">Tap a unit to see its datasheet: stats, weapons, abilities, wargear and keywords.</p><div class="scroll"><table class="stack ltab"><colgroup><col style="width:26%"><col style="width:18%"><col style="width:13%"><col><col style="width:70px"><col style="width:'+(cu?70:0)+'px"></colgroup><thead><tr><th>Unit</th><th>Enhancement</th><th class="c">Source</th><th>Notes</th><th class="c">Pts</th>'+(cu?'<th class="c">Now</th>':'<th></th>')+'</tr></thead><tbody>'+
-(l.units||[]).map((u,i)=>{const r=cu&&cu.rows[i];return '<tr data-dsrow="'+i+'"><td><button class="dsbtn" data-ds="'+i+'" aria-expanded="false" title="Show datasheet"><span class="dsi">▸</span>'+esc(u.name)+'</button></td><td>'+esc(u.enh||'')+(u.enh&&u.enhPts?' <span class="mute">+'+esc(u.enhPts)+'</span>':'')+'</td><td class="c">'+srcTag(u.source)+'</td><td class="mute">'+esc(u.notes||'')+'</td><td class="c">'+esc(u.pts)+'</td>'+(cu?'<td class="c" title="'+esc(r.note)+'">'+(r.now==null?'<span class="mute">?</span>':(r.now!==num(u.pts)?'<b style="color:var(--red)">'+r.now+'</b>':r.now))+'</td>':'<td></td>')+'</tr>'}).join('')+
+(l.units||[]).map((u,i)=>{const r=cu&&cu.rows[i];return '<tr data-dsrow="'+i+'"><td><button class="dsbtn" data-ds="'+i+'" aria-expanded="false" title="Show datasheet"><span class="dsi">▸</span>'+esc(u.name)+'</button>'+(u.loadout&&u.loadout.length?'<ul class="ulo vlo">'+u.loadout.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'')+'</td><td>'+esc(u.enh||'')+(u.enh&&u.enhPts?' <span class="mute">+'+esc(u.enhPts)+'</span>':'')+'</td><td class="c">'+srcTag(u.source)+'</td><td class="mute">'+esc(u.notes||'')+'</td><td class="c">'+esc(u.pts)+'</td>'+(cu?'<td class="c" title="'+esc(r.note)+'">'+(r.now==null?'<span class="mute">?</span>':(r.now!==num(u.pts)?'<b style="color:var(--red)">'+r.now+'</b>':r.now))+'</td>':'<td></td>')+'</tr>'}).join('')+
 '</tbody></table></div>'+(cu?'<p class="mute" style="margin:8px 0 0">“Now” uses current points. Wargear costs and extra costs for repeat units aren’t included'+(cu.miss?'; '+cu.miss+' unit'+(cu.miss===1?'':'s')+' couldn’t be matched, so their saved points are used':'')+'.</p>':'');
 if(shop.length){h+='<h3 class="dsec">Shopping list · '+gbp(shopT)+'</h3><div class="scroll"><table class="stack"><colgroup><col><col style="width:120px"><col style="width:120px"></colgroup><thead><tr><th>Kit</th><th class="c">Price</th><th class="c">Link</th></tr></thead><tbody>'+
 shop.map(s=>{const u=safeUrl(s.url);return '<tr><td>'+esc(s.item)+'</td><td class="c">'+gbp(s.price)+'</td><td class="c">'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">Shop</a>':'')+'</td></tr>'}).join('')+'</tbody></table></div>'+
@@ -471,24 +508,92 @@ function unitInfo(f,name){return ptsUnits(f).find(x=>x.name===name)}
 function dispName(f,u){if(u.custom)return u.name;const pu=unitInfo(f,u.name);const sz=pu&&pu.sizes||[];return u.name+(sz.length>1&&u.size?' ('+u.size+' models)':'')}
 function vBuilder2(){const d=draft;
 let h='<div class="sec"><h2>'+(d._id?'Edit list':'New list')+'</h2><span class="steps"><span>1 · Details</span><b>2 · Units</b></span></div>'+
-'<div class="card bsum"><div><div class="mute">'+esc(d.faction)+' · '+esc(d.limit)+' pts</div><h3>'+esc(d.name)+'</h3><div class="mute">'+esc(detStr(d.faction,d.dets))+' · '+esc(d.disposition)+'</div></div><button id="b-back">Edit details</button></div>'+
-'<div class="bgrid"><aside class="roster"><div class="rhd"><span class="sidehd" style="padding:0">Units</span><span class="row" style="gap:6px"><button class="ghost sm" data-rexp>Expand all</button><button class="ghost sm" data-rcol>Collapse all</button></span></div>'+
+'<div class="card bsum"><div><div class="mute">'+esc(d.faction)+' · '+esc(detStr(d.faction,d.dets))+' · '+esc(d.disposition)+'</div><h3>'+esc(d.name)+'</h3></div><div class="row" style="align-items:center"><span class="btot" id="b-tot2"></span><button id="b-back">Edit details</button><button class="pri" id="b-save">Save list</button></div></div>'+
+'<div id="b-msg" class="mute" style="margin:-6px 0 10px;text-align:right"></div>'+
+'<div class="b3"><aside class="roster"><div class="rhd"><span class="sidehd" style="padding:0">Add units</span><span class="row" style="gap:6px"><button class="ghost sm" data-rexp>Expand all</button><button class="ghost sm" data-rcol>Collapse all</button></span></div>'+
 '<input id="b-rq" placeholder="Search units" value="'+esc(d.rq||'')+'" aria-label="Search units"><div id="b-roster"></div>'+
 '<button class="ghost sm" id="b-custom" style="margin-top:8px;width:100%">Unit not listed? Add it by hand</button></aside>'+
-'<div class="bright"><div id="b-units"></div>'+
-'<div style="margin-top:16px"><label for="b-notes">Notes (how it plays, swaps, things to check)</label><textarea id="b-notes" rows="3">'+esc(d.notes)+'</textarea></div>'+
+'<div class="bmid"><div id="b-units"></div>'+
+'<div style="margin-top:16px"><label for="b-notes">List notes (how it plays, swaps, things to check)</label><textarea id="b-notes" rows="3">'+esc(d.notes)+'</textarea></div>'+
 '<div class="total" id="b-total"></div>'+
-'<div class="row" style="margin-top:14px;align-items:center"><button class="pri" id="b-save">Save list</button><button id="b-back2">Back to details</button><button id="b-clear">Start over</button><span id="b-msg" class="mute"></span></div></div></div>';
-$('v-builder').innerHTML=h;renderRoster();renderUnits()}
+'<div class="row" style="margin-top:14px;align-items:center"><button class="pri" id="b-save2">Save list</button><button id="b-back2">Back to details</button><button id="b-clear">Start over</button></div></div>'+
+'<aside class="bpanel" id="b-panel"></aside></div>';
+$('v-builder').innerHTML=h;renderRoster();renderUnits();renderPanel();loadDS(d.faction).then(()=>{if(draft===d&&d.step===2){renderUnits();renderPanel()}})}
 function renderRoster(){const d=draft;const q=nrm(d.rq||'');const U=ptsUnits(d.faction).filter(u=>!q||nrm(u.name).includes(q)).sort((a,b)=>a.name.localeCompare(b.name));const el=$('b-roster');if(!el)return;
+const used=n=>d.units.filter(x=>!x.custom&&x.name===n).length;
 el.innerHTML=U.length?ROLE_ALL.map(r=>{const G=U.filter(u=>roleOf(u)===r);if(!G.length)return '';
 return '<details class="rgrp" data-role="'+esc(r)+'"'+(q||d.ropen.includes(r)?' open':'')+'><summary><span>'+esc(r)+'</span><span class="cnt">'+G.length+'</span></summary>'+
-G.map(u=>'<div class="runit"><span class="rname">'+esc(u.name)+'</span><span class="rsz">'+(u.sizes||[]).map(z=>'<button class="chip" data-addu="'+esc(u.name)+'" data-z="'+z[0]+'" title="Add '+esc(u.name)+' ('+z[0]+(z[0]===1?' model':' models')+')"><span>'+z[0]+'</span> · '+z[1]+'</button>').join('')+'</span></div>').join('')+'</details>'}).join(''):'<p class="mute">'+(q?'No units match.':'No points data for this faction.')+'</p>'}
-function renderUnits(){const d=draft;const el=$('b-units');if(!el)return;
-if(!d.units.length){el.innerHTML='<div class="empty">No units yet. Pick units from the list on the left, choosing the unit size with the buttons, and they’ll appear here.</div>';updTotal();return}
+G.map(u=>{const n=used(u.name);const sz=u.sizes||[];return '<div class="runit"><div class="rtop"><span class="rpts">'+(sz[0]?sz[0][1]:'?')+'</span><span class="rname">'+esc(u.name)+(n?' <span class="rused">×'+n+'</span>':'')+'</span><button class="ico" data-rview="'+esc(u.name)+'" title="View datasheet" aria-label="View '+esc(u.name)+' datasheet">'+ICON.eye+'</button>'+
+(sz.length===1?'<button class="ico add" data-addu="'+esc(u.name)+'" data-z="'+sz[0][0]+'" title="Add" aria-label="Add '+esc(u.name)+'">'+ICON.plus+'</button>':'')+'</div>'+
+(sz.length>1?'<div class="rsz">'+sz.map(z=>'<button class="chip" data-addu="'+esc(u.name)+'" data-z="'+z[0]+'" title="Add '+esc(u.name)+' ('+z[0]+' models)">+ '+z[0]+' models · '+z[1]+'</button>').join('')+'</div>':'')+'</div>'}).join('')+'</details>'}).join(''):'<p class="mute">'+(q?'No units match.':'No points data for this faction.')+'</p>'}
+const ICON={eye:'<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg>',
+plus:'<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg>',
+copy:'<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="12" height="12" rx="1"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg>',
+bin:'<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M8 6V4h8v2M6 6l1 15h10l1-15M10 11v6M14 11v6"/></svg>',
+edit:'<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>'};
+const capF=x=>String(x||'').replace(/^./,c=>c.toUpperCase());
+function compLim(m,size){let mn=num(m.min)||0,mx=m.max==null?mn:num(m.max);(m.rules||[]).forEach(r=>{const z=num(r.models);const ok=r.op==='atLeast'?size>=z:r.op==='atMost'?size<=z:r.op==='lessThan'?size<z:r.op==='moreThan'?size>z:false;if(ok){if(r.setMin!=null)mn=num(r.setMin);if(r.setMax!=null)mx=num(r.setMax)}});if(mx<mn)mx=mn;return [mn,mx]}
+function compFill(C,size){return C.find(m=>m.fill)||C.find(m=>{const l=compLim(m,size);return l[1]>l[0]})}
+function compSize(C,u){return num(u.size)||C.reduce((a,m)=>a+(num(m.min)||0),0)}
+function compFix(ds,u){const C=ds.composition;const size=compSize(C,u);const c=u.comp&&u.comp.n&&u.comp.g?u.comp:{n:{},g:{}};
+C.forEach(m=>{const l=compLim(m,size);const v=c.n[m.name]==null?l[0]:num(c.n[m.name]);c.n[m.name]=Math.max(l[0],Math.min(l[1],v))});
+const F=compFill(C,size);if(F&&num(u.size)){const oth=()=>C.filter(m=>m!==F).reduce((a,m)=>a+c.n[m.name],0);const l=compLim(F,size);
+if(size-oth()<l[0]){let over=l[0]-(size-oth());for(const m of [...C].reverse()){if(m===F||!over)continue;const k=Math.min(c.n[m.name]-compLim(m,size)[0],over);c.n[m.name]-=k;over-=k}}
+c.n[F.name]=Math.max(l[0],Math.min(l[1],size-oth()))}
+C.forEach(m=>(m.groups||[]).forEach(g=>{const k=m.name+'|'+g.name;const names=g.options.map(o=>o.n);let v=Array.isArray(c.g[k])?c.g[k].filter(x=>names.includes(x)):[...(g.def||[])].filter(x=>names.includes(x));
+const mx=num(g.max)||1;if(g.kind==='one'){v=v.slice(0,1);if(!v.length)v=[names[0]]}else{v=v.slice(0,mx);if(g.kind==='multi'){const mn=num(g.min);while(v.length<mn)v.push((g.def&&g.def[0])||names[0])}}c.g[k]=v}));
+u.comp=c;return c}
+function compLines(ds,u){const c=compFix(ds,u);return ds.composition.filter(m=>c.n[m.name]>0).map(m=>{let w=[...(m.fixed||[])];
+(m.groups||[]).forEach(g=>{const cnt={};(c.g[m.name+'|'+g.name]||[]).forEach(x=>cnt[x]=(cnt[x]||0)+1);Object.keys(cnt).forEach(x=>{const o=g.options.find(o=>o.n===x);(o?o.w:[capF(x)]).forEach(n=>w.push(cnt[x]>1?cnt[x]+'× '+n:n))})});
+w=[...new Set(w)];return c.n[m.name]+'× '+m.name+(w.length?': '+w.join(', '):'')})}
+function loadout(D,f,u){const ds=dsFind(D,f,u.name);if(!ds||!ds.composition||!ds.composition.length)return [];return compLines(ds,u)}
+function compHTML(ds,u,i){if(!ds||!ds.composition||!ds.composition.length)return '';const C=ds.composition;const c=compFix(ds,u);const size=compSize(C,u);const F=num(u.size)?compFill(C,size):null;
+const tot=C.reduce((a,m)=>a+c.n[m.name],0);const single=C.length===1&&compLim(C[0],size)[1]<=1;
+let h='<div class="comp" data-ci="'+i+'"><div class="comphd"><span>Unit composition</span><span class="mute">'+(single?'1 model':tot+(num(u.size)?' / '+num(u.size):'')+' models')+'</span></div>';
+if(num(u.size)&&tot!==num(u.size))h+='<p class="cwarn">Models add up to '+tot+', but the unit size is '+num(u.size)+'.</p>';
+C.forEach((m,mi)=>{const l=compLim(m,size);const n=c.n[m.name];const auto=F===m;
+h+='<div class="cm'+(n?'':' off')+'"><div class="cmhd">';
+if(l[1]===l[0])h+='<span class="cfix">'+n+'×</span>';
+else if(l[0]===0&&l[1]===1)h+='<input type="checkbox" data-cn="'+mi+'"'+(n?' checked':'')+' aria-label="Include '+esc(m.name)+'">';
+else h+='<span class="crng">'+l[0]+' ≤ <input type="number" inputmode="numeric" data-cn="'+mi+'" min="'+l[0]+'" max="'+l[1]+'" value="'+n+'"'+(auto?' disabled title="Fills the rest of the unit automatically"':'')+' aria-label="Number of '+esc(m.name)+'"> ≤ '+l[1]+'</span>';
+h+='<span class="cmn">'+esc(m.name)+(auto&&l[1]>l[0]?' <span class="mute">(fills the rest)</span>':'')+'</span></div>';
+if(n){(m.groups||[]).forEach((g,gi)=>{const sel=c.g[m.name+'|'+g.name]||[];const mx=num(g.max)||1;const key=mi+':'+gi;
+h+='<div class="cg"><div class="cgl">'+esc(capF(g.name))+' <span class="mute">('+sel.length+'/'+mx+')</span></div><div class="cgo">';
+g.options.forEach((o,oi)=>{const on=sel.includes(o.n);const lab=esc(capF(o.n));const tip=o.w.join(', ');
+if(g.kind==='one')h+='<label class="copt'+(on?' on':'')+'" title="'+esc(tip)+'"><input type="radio" name="cg'+i+'_'+key+'" data-cg="'+key+'" value="'+oi+'"'+(on?' checked':'')+'> '+lab+'</label>';
+else if(g.kind==='multi'){const k=sel.filter(x=>x===o.n).length;h+='<label class="copt'+(k?' on':'')+'" title="'+esc(tip)+'"><input type="number" inputmode="numeric" class="cmul" data-cgm="'+key+'" data-o="'+oi+'" min="0" max="'+mx+'" value="'+k+'" aria-label="Number of '+lab+'"> '+lab+'</label>'}
+else h+='<label class="copt'+(on?' on':'')+'" title="'+esc(tip)+'"><input type="checkbox" data-cg="'+key+'" value="'+oi+'"'+(on?' checked':'')+(!on&&sel.length>=mx?' disabled':'')+'> '+lab+'</label>'});
+h+='</div></div>'});
+if(m.fixed&&m.fixed.length)h+='<div class="cfx"><span class="mute">Equipped with:</span> '+esc(m.fixed.join(', '))+'</div>'}
+h+='</div>'});
+return h+'</div>'}
+function compInput(t){const box=t.closest('.comp');if(!box||!draft)return false;const i=+box.dataset.ci;const u=draft.units[i];const D=S.ds&&S.ds[draft.faction];const ds=dsFind(D,draft.faction,u.name);if(!ds)return true;
+const C=ds.composition;const c=compFix(ds,u);const size=compSize(C,u);
+if(t.dataset.cn!=null){const m=C[+t.dataset.cn];const l=compLim(m,size);let v=t.type==='checkbox'?(t.checked?1:0):num(t.value);v=Math.max(l[0],Math.min(l[1],v));
+const F=num(u.size)?compFill(C,size):null;if(F&&F!==m){const room=c.n[F.name]-compLim(F,size)[0];v=Math.min(v,c.n[m.name]+room);c.n[F.name]+=c.n[m.name]-v}c.n[m.name]=v}
+else if(t.dataset.cg!=null){const [mi,gi]=t.dataset.cg.split(':').map(Number);const m=C[mi],g=m.groups[gi];const k=m.name+'|'+g.name;const o=g.options[+t.value].n;
+if(g.kind==='one')c.g[k]=[o];else{const s=c.g[k]||[];c.g[k]=t.checked?[...s,o]:s.filter(x=>x!==o)}}
+else if(t.dataset.cgm!=null){const [mi,gi]=t.dataset.cgm.split(':').map(Number);const m=C[mi],g=m.groups[gi];const k=m.name+'|'+g.name;const o=g.options[+t.dataset.o].n;const mx=num(g.max)||1;
+const rest=(c.g[k]||[]).filter(x=>x!==o);const v=Math.max(0,Math.min(mx-rest.length,num(t.value)));c.g[k]=[...rest,...Array(v).fill(o)]}
+compFix(ds,u);const sel=t.dataset.cn!=null?'[data-cn="'+t.dataset.cn+'"]':t.dataset.cgm!=null?'[data-cgm="'+t.dataset.cgm+'"][data-o="'+t.dataset.o+'"]':null;const fresh=t.type==='number';
+box.outerHTML=compHTML(ds,u,i);if(sel&&fresh){const n=document.querySelector('#b-panel .comp '+sel);if(n){n.focus()}}renderUnits();return true}
+function renderUnits(){const d=draft;const el=$('b-units');if(!el)return;const D=S.ds&&S.ds[d.faction];
+if(!d.units.length){el.innerHTML='<div class="empty">No units yet. Add units from the list on the left. They’ll appear here, grouped the same way, and you can select one to edit it and see its datasheet.</div>';updTotal();return}
 el.innerHTML=ROLE_ALL.map(r=>{const idx=d.units.map((u,i)=>i).filter(i=>(d.units[i].role||'Other')===r);if(!idx.length)return '';
 const pts=idx.reduce((a,i)=>a+num(d.units[i].pts)+num(d.units[i].enhPts),0);
-return '<div class="ugrp"><h3 class="dsec">'+esc(r)+' <span class="mute" style="font-family:Inter,system-ui,sans-serif;font-size:14px;letter-spacing:0">'+idx.length+' · '+pts+' pts</span></h3>'+idx.map(i=>unitRow(d.units[i],i)).join('')+'</div>'}).join('');updTotal()}
+return '<div class="ugrp"><div class="ughd"><span>'+esc(r)+'</span><span class="gpts">'+pts+' pts</span></div>'+idx.map(i=>{const u=d.units[i];const lo=u.custom?[]:loadout(D,d.faction,u);const tp=num(u.pts)+num(u.enhPts);
+return '<div class="ucard'+(d.sel===i?' on':'')+'" data-usel="'+i+'" tabindex="0" role="button" aria-label="Edit '+esc(u.name||'unit')+'"><div class="uhd"><span class="ucnt">'+(u.size&&num(u.size)>1?esc(u.size):'')+'</span><span class="unm">'+esc(u.name||'Unnamed unit')+(u.warlord?' <span class="kw">Warlord</span>':'')+'</span><span class="upts">'+tp+' pts</span>'+
+'<span class="uact"><button class="ico" data-usel="'+i+'" title="Edit and view datasheet" aria-label="Edit '+esc(u.name||'unit')+'">'+ICON.edit+'</button><button class="ico" data-udup="'+i+'" title="Duplicate" aria-label="Duplicate '+esc(u.name||'unit')+'">'+ICON.copy+'</button><button class="ico del" data-rm="'+i+'" title="Remove" aria-label="Remove '+esc(u.name||'unit')+'">'+ICON.bin+'</button></span></div>'+
+(u.enh?'<div class="uenh">'+esc(u.enh)+' <span class="mute">(+'+esc(u.enhPts||0)+' pts)</span></div>':'')+
+(lo.length?'<ul class="ulo">'+lo.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'')+
+(u.notes?'<div class="unote">'+esc(u.notes)+'</div>':'')+(u.source?'<span class="usrc">'+srcTag(u.source)+'</span>':'')+'</div>'}).join('')+'</div>'}).join('');updTotal()}
+function renderPanel(keepScroll){const d=draft;const el=$('b-panel');if(!el)return;const D=S.ds&&S.ds[d.faction];
+const u=d.sel!=null?d.units[d.sel]:null;
+if(!u&&!d.preview){el.classList.remove('open');el.innerHTML='<div class="phd"><span>Datasheet</span></div><p class="mute" style="padding:12px">Select a unit in your list to edit it, or use the eye button on the left to preview a unit’s datasheet.</p>';return}
+el.classList.add('open');
+if(!u){const pu=unitInfo(d.faction,d.preview);el.innerHTML='<div class="phd"><span>'+esc(d.preview)+'</span><button class="ico" data-pclose aria-label="Close">✕</button></div>'+
+(pu?'<div class="prow">'+(pu.sizes||[]).map(z=>'<button class="chip" data-addu="'+esc(pu.name)+'" data-z="'+z[0]+'">+ Add '+z[0]+(z[0]===1?' model':' models')+' · '+z[1]+' pts</button>').join('')+'</div>':'')+dsHTML(dsFind(D,d.faction,d.preview));return}
+const sd=u.custom?null:dsFind(D,d.faction,u.name);const st=el.scrollTop;el.innerHTML='<div class="phd"><span>'+esc(u.name||'Unit')+' <span class="gpts">'+(num(u.pts)+num(u.enhPts))+' pts</span></span><button class="ico" data-pclose aria-label="Close">✕</button></div>'+compHTML(sd,u,d.sel)+unitRow(u,d.sel)+(sd?dsHTML(sd):(u.custom?'':'<p class="mute" style="padding:12px">No datasheet found for this unit.</p>'));if(keepScroll)el.scrollTop=st}
 function detBlock(d){const all=detsOf(d.faction);const ch=d.dets;const dp=ch.reduce((a,n)=>a+num((detFind(d.faction,n)||{}).dp),0);
 const opts=(cur)=>{const others=ch.filter(n=>n!==cur);const uq=new Set(others.map(n=>(detFind(d.faction,n)||{}).unique).filter(Boolean));
 const left=DP_CAP-others.reduce((a,n)=>a+num((detFind(d.faction,n)||{}).dp),0);
@@ -510,23 +615,22 @@ groups.map(g=>'<optgroup label="'+esc(g)+'">'+E.filter(e=>e.detachment===g).map(
 (u.enh&&!known?'<optgroup label="Other"><option selected value="'+esc(u.enh)+'">'+esc(u.enh)+'</option></optgroup>':'')+'</select>'}
 function unitRow(u,i){const d=draft;const pu=u.custom?null:unitInfo(d.faction,u.name);const sz=pu&&pu.sizes||[];
 return '<div class="burow" data-i="'+i+'">'+
-'<div class="bname">'+(u.custom?'<input aria-label="Unit name" data-k="name" value="'+esc(u.name)+'" placeholder="Unit name">':'<b>'+esc(u.name)+'</b>')+
-'<label class="chk wl"><input type="checkbox" data-k="warlord"'+(u.warlord?' checked':'')+'> Warlord</label></div>'+
-'<div><span class="lbl">Size</span>'+(sz.length>1?'<select data-k="size" aria-label="Unit size">'+sz.map(z=>'<option value="'+z[0]+'"'+(String(z[0])===String(u.size)?' selected':'')+'>'+z[0]+(z[0]===1?' model':' models')+'</option>').join('')+'</select>':'<div class="fixed">'+(sz.length?sizeTxt(sz[0][0]):(u.size?sizeTxt(+u.size):'—'))+'</div>')+'</div>'+
-'<div><span class="lbl">Pts</span><input aria-label="Points" type="number" inputmode="numeric" data-k="pts" value="'+esc(u.pts)+'"></div>'+
-'<div><span class="lbl">Enhancement</span>'+enhSelect(u)+'</div>'+
-'<div><span class="lbl">Enh pts</span><input aria-label="Enhancement points" type="number" inputmode="numeric" data-k="enhPts" value="'+esc(u.enhPts||'')+'" placeholder="+0"></div>'+
+(u.custom?'<div class="full"><span class="lbl">Unit name</span><input aria-label="Unit name" data-k="name" value="'+esc(u.name)+'" placeholder="Unit name"></div>':'')+
+'<div><span class="lbl">Size</span>'+(sz.length>1?'<select data-k="size" aria-label="Unit size">'+sz.map(z=>'<option value="'+z[0]+'"'+(String(z[0])===String(u.size)?' selected':'')+'>'+z[0]+(z[0]===1?' model':' models')+' · '+z[1]+' pts</option>').join('')+'</select>':'<div class="fixed">'+(sz.length?sizeTxt(sz[0][0]):(u.size?sizeTxt(+u.size):'—'))+'</div>')+'</div>'+
+'<div><span class="lbl">Points</span><input aria-label="Points" type="number" inputmode="numeric" data-k="pts" value="'+esc(u.pts)+'"></div>'+
+'<div class="full"><span class="lbl">Enhancement</span>'+enhSelect(u)+'</div>'+
+'<div><span class="lbl">Enhancement pts</span><input aria-label="Enhancement points" type="number" inputmode="numeric" data-k="enhPts" value="'+esc(u.enhPts||'')+'" placeholder="+0"></div>'+
 '<div><span class="lbl">Source</span><select aria-label="Source" data-k="source">'+['','Owned','Buy','Part owned'].concat(u.source&&!['','Owned','Buy','Part owned'].includes(u.source)?[u.source]:[]).map(x=>'<option'+(x===u.source?' selected':'')+'>'+esc(x)+'</option>').join('')+'</select></div>'+
-'<button class="ghost danger" data-rm="'+i+'" aria-label="Remove '+esc(u.name||'unit')+'">✕</button>'+
-'<div class="bnotes"><input aria-label="Unit notes" data-k="notes" value="'+esc(u.notes||'')+'" placeholder="Notes (wargear, who it leads…)"></div></div>'}
-function refreshEnh(){document.querySelectorAll('#b-units .burow').forEach(r=>{const u=draft.units[+r.dataset.i];const s=r.querySelector('[data-k=enh]');if(s)s.outerHTML=enhSelect(u)})}
-function updTotal(){if(!draft)return;const t=draft.units.reduce((a,u)=>a+num(u.pts)+num(u.enhPts),0),lim=num(draft.limit)||2000;const el=$('b-total');if(!el)return;
+'<div class="full"><label class="chk wl"><input type="checkbox" data-k="warlord"'+(u.warlord?' checked':'')+'> Warlord</label></div>'+
+'<div class="full"><span class="lbl">Notes</span><input aria-label="Unit notes" data-k="notes" value="'+esc(u.notes||'')+'" placeholder="Wargear, who it leads…"></div></div>'}
+function refreshEnh(){document.querySelectorAll('#b-panel .burow').forEach(r=>{const u=draft.units[+r.dataset.i];const s=r.querySelector('[data-k=enh]');if(s)s.outerHTML=enhSelect(u)})}
+function updTotal(){if(!draft)return;const t=draft.units.reduce((a,u)=>a+num(u.pts)+num(u.enhPts),0),lim=num(draft.limit)||2000;const t2=$('b-tot2');if(t2)t2.innerHTML='<b'+(t>lim?' style="color:var(--red)"':'')+'>'+t+'</b> / '+lim+' pts';const el=$('b-total');if(!el)return;
 el.innerHTML='<div class="row" style="justify-content:space-between;align-items:baseline"><span><span class="big">'+t+'</span> / '+lim+' pts</span><span>'+(t>lim?'<b style="color:#ff8a80">'+(t-lim)+' over</b>':(lim-t)+' left')+'</span></div>'+bar(t,lim)}
 function fixDisp(){const d=draft,o=dispOpts(d.faction,d.dets);if(!o.includes(d.disposition))d.disposition='';if(!d.disposition&&o.length===1)d.disposition=o[0]}
 function readMeta(){const d=draft;if($('b-fac'))d.faction=$('b-fac').value;if($('b-name'))d.name=$('b-name').value;if($('b-limit'))d.limit=num($('b-limit').value)||2000;if($('b-disp'))d.disposition=$('b-disp').value;if($('b-notes'))d.notes=$('b-notes').value}
 function metaMissing(){const d=draft,miss=[];if(!String(d.name).trim())miss.push('a list name');if(!d.dets.length)miss.push('at least one detachment');if(!d.disposition)miss.push('a force disposition');return miss}
 async function saveDraft(){readMeta();const d=draft;const msg=$('b-msg');
-const units=d.units.filter(u=>String(u.name).trim()).map(u=>({name:dispName(d.faction,{...u,name:String(u.name).trim()})+(u.warlord?' (Warlord)':''),role:u.role||'Other',size:u.size?num(u.size):undefined,pts:num(u.pts)+num(u.enhPts),basePts:num(u.pts),enh:u.enh||'',enhPts:num(u.enhPts),source:u.source||'',notes:u.notes||''}));
+const units=d.units.filter(u=>String(u.name).trim()).map(u=>({name:dispName(d.faction,{...u,name:String(u.name).trim()})+(u.warlord?' (Warlord)':''),role:u.role||'Other',size:u.size?num(u.size):undefined,pts:num(u.pts)+num(u.enhPts),basePts:num(u.pts),enh:u.enh||'',enhPts:num(u.enhPts),source:u.source||'',notes:u.notes||'',...(u.comp&&!u.custom?{comp:u.comp,loadout:loadout(S.ds&&S.ds[d.faction],d.faction,u)}:{})}));
 const miss=[];if(!d.name.trim())miss.push('a list name');if(!d.dets.length)miss.push('at least one detachment');if(!d.disposition)miss.push('a force disposition');const dpT=d.dets.reduce((a,n)=>a+num((detFind(d.faction,n)||{}).dp),0);if(dpT>DP_CAP){msg.innerHTML='<b style="color:var(--red)">Detachments come to '+dpT+' DP. The cap is '+DP_CAP+' DP.</b>';return}if(!units.length)miss.push('at least one unit');
 if(miss.length){msg.innerHTML='<b style="color:var(--red)">Add '+esc(joinAnd(miss))+' before saving.</b>';return}
 if(!S.db){msg.innerHTML='To save, <a href="#settings">connect GitHub</a> on this device first.';return}
@@ -536,7 +640,7 @@ msg.textContent='Saving…';
 try{await S.db.doc('lists/'+id).set(doc);draft=null;msg.textContent='';location.hash='#armies';setTimeout(()=>openList(id),50)}catch(e){msg.textContent='Couldn’t save: '+(e&&e.message||'error')}}
 const strip=o=>{const c={...o};delete c._id;return c};
 function legacyUnit(f,u){let name=String(u.name||'');const wl=/\(warlord\)/i.test(name);name=name.replace(/\s*\(warlord\)/i,'').trim();
-const base={pts:u.basePts!=null?u.basePts:u.pts,enh:u.enh||'',enhPts:u.basePts!=null?(u.enhPts||''):'',source:u.source||'',notes:u.notes||'',warlord:wl};
+const base={pts:u.basePts!=null?u.basePts:u.pts,enh:u.enh||'',enhPts:u.basePts!=null?(u.enhPts||''):'',source:u.source||'',notes:u.notes||'',warlord:wl,...(u.comp?{comp:JSON.parse(JSON.stringify(u.comp))}:{})};
 const pu=u.role&&u.size!=null?null:null;const r=findUnit(f,name);const role=u.role||(r?roleOf(r.unit):'Other');
 if(r&&unitInfo(f,r.unit.name)){const sz=r.unit.sizes||[];const m=name.match(/\((\d+)\s*models?\)/i);const exact=name===r.unit.name||(m&&sz.length>1&&name===r.unit.name+' ('+m[1]+' models)');
 if(exact)return {...base,name:r.unit.name,size:m?+m[1]:(sz[0]?sz[0][0]:''),role,custom:false}}
@@ -655,7 +759,7 @@ function confirmIn(elId,text,fn){const el=$(elId);if(!el)return;el.innerHTML=esc
 el.querySelector('[data-yes]').onclick=fn;el.querySelector('[data-no]').onclick=()=>el.textContent=''}
 
 /* ---------- events ---------- */
-document.addEventListener('click',async e=>{const t=e.target.closest('button,a');if(!t)return;const ds=t.dataset;
+document.addEventListener('click',async e=>{const t=e.target.closest('button,a,[data-usel]');if(!t)return;const ds=t.dataset;
 if('fac' in ds){S.fac=ds.fac;render(cur());return}
 if(ds.pfac){S.pfac=ds.pfac;vPoints();return}
 if(ds.reprice){const l=S.lists.find(x=>x._id===ds.reprice);const d=repriced(l);if(!d)return;
@@ -686,13 +790,18 @@ for(const s of l.shopping||[]){if(S.wishlist.some(w=>!w.bought&&w.name===s.item&
 try{await S.db.doc('wishlist/'+id).set({faction:l.faction,name:s.item,qty:1,price:s.price??null,url:s.url||'',retailer:/elementgames/.test(s.url||'')?'Element Games':(s.url?hostOf(s.url):''),notes:'From list: '+l.name,bought:false,updatedAt:new Date().toISOString()});n++}catch(er){}}
 $('towishMsg').textContent=n?n+' kit'+(n===1?'':'s')+' added.':'Already on your wishlist.';return}
 if(ds.addu&&draft){const f=draft.faction,pu=unitInfo(f,ds.addu);if(!pu)return;const z=(pu.sizes||[]).find(x=>String(x[0])===ds.z)||(pu.sizes||[])[0]||[null,0];
-draft.units.push({name:pu.name,size:z[0],pts:z[1],enh:'',enhPts:'',source:ownedMatch(f,pu.name)?'Owned':'',notes:'',role:roleOf(pu),custom:false,warlord:false});renderUnits();
+draft.units.push({name:pu.name,size:z[0],pts:z[1],enh:'',enhPts:'',source:ownedMatch(f,pu.name)?'Owned':'',notes:'',role:roleOf(pu),custom:false,warlord:false});renderUnits();renderRoster();
 const m=$('b-msg');if(m)m.textContent='Added '+pu.name+'.';return}
-if(t.id==='b-custom'&&draft){draft.units.push({name:'',size:'',pts:'',enh:'',enhPts:'',source:'',notes:'',role:'Other',custom:true});renderUnits();const r=document.querySelector('#b-units .burow[data-i="'+(draft.units.length-1)+'"] input');if(r)r.focus();return}
+if(t.id==='b-custom'&&draft){draft.units.push({name:'',size:'',pts:'',enh:'',enhPts:'',source:'',notes:'',role:'Other',custom:true});draft.sel=draft.units.length-1;draft.preview=null;renderUnits();renderPanel();const r=document.querySelector('#b-panel [data-k=name]');if(r)r.focus();return}
 if(t.id==='b-next'&&draft){readMeta();const miss=metaMissing();if(miss.length){$('b-msg').innerHTML='<b style="color:var(--red)">Add '+esc(joinAnd(miss))+' first.</b>';return}draft.step=2;vBuilder();window.scrollTo(0,0);return}
 if((t.id==='b-back'||t.id==='b-back2')&&draft){readMeta();draft.step=1;vBuilder();window.scrollTo(0,0);return}
 if(('rexp' in ds||'rcol' in ds)&&draft){const op='rexp' in ds;draft.ropen=op?[...ROLE_ALL]:[];document.querySelectorAll('#b-roster details').forEach(x=>x.open=op);return}
-if(ds.rm!=null&&draft){draft.units.splice(+ds.rm,1);renderUnits();return}
+if(ds.rm!=null&&draft){e.stopPropagation();const i=+ds.rm;draft.units.splice(i,1);if(draft.sel===i)draft.sel=null;else if(draft.sel>i)draft.sel--;renderUnits();renderRoster();renderPanel();return}
+if(ds.udup!=null&&draft){const i=+ds.udup;const c={...draft.units[i],warlord:false,enh:'',enhPts:''};if(c.comp)c.comp=JSON.parse(JSON.stringify(c.comp));draft.units.splice(i+1,0,c);if(draft.sel>i)draft.sel++;renderUnits();renderRoster();return}
+if(ds.usel!=null&&draft){draft.sel=+ds.usel;draft.preview=null;renderUnits();renderPanel();return}
+if(ds.rview&&draft){draft.preview=ds.rview;draft.sel=null;renderUnits();renderPanel();return}
+if('pclose' in ds&&draft){draft.sel=null;draft.preview=null;renderUnits();renderPanel();return}
+if(t.id==='b-save2'){saveDraft();return}
 if(t.id==='b-save'){saveDraft();return}
 if(t.id==='b-clear'){draft=newDraft();vBuilder();return}
 if(t.id==='m-new'){openPicker('m');return}
@@ -708,10 +817,12 @@ if(ds.wedit){wishForm(S.wishlist.find(w=>w._id===ds.wedit));return}
 if(ds.wdel){confirmIn('w-msg','Delete this kit?',async()=>{await S.db.doc('wishlist/'+ds.wdel).delete();$('dlg').close()});return}
 if(ds.wtoc){const w=S.wishlist.find(x=>x._id===ds.wtoc);try{await S.db.doc('models/'+uid('m')).set({faction:w.faction,name:w.name,qty:w.qty||1,pts:null,built:false,painted:false,notes:'',updatedAt:new Date().toISOString()});await S.db.doc('wishlist/'+w._id).set({...strip(w),bought:true,updatedAt:new Date().toISOString()});$('dlg').close()}catch(er){$('w-msg').textContent='Couldn’t move it.'}return}
 });
+document.addEventListener('keydown',e=>{const c=e.target.closest&&e.target.closest('.ucard');if(c&&e.target===c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();c.click()}});
 document.addEventListener('toggle',e=>{const d=e.target;if(d.classList&&d.classList.contains('rgrp')&&draft&&!draft.rq){const r=d.dataset.role;draft.ropen=draft.ropen.filter(x=>x!==r);if(d.open)draft.ropen.push(r);return}if(!d.dataset||!d.dataset.army)return;const f=d.dataset.army;let a=armyShut().filter(x=>x!==f);if(!d.open)a.push(f);try{localStorage.setItem(ARMY_KEY,JSON.stringify(a))}catch(er){}},true);
 document.addEventListener('change',async e=>{const t=e.target;
 if(t.dataset.mt){const m=S.models.find(x=>x._id===t.dataset.id);try{await S.db.doc('models/'+m._id).set({...strip(m),[t.dataset.mt]:t.checked,updatedAt:new Date().toISOString()})}catch(er){t.checked=!t.checked}return}
 if(t.dataset.wb){const w=S.wishlist.find(x=>x._id===t.dataset.wb);try{await S.db.doc('wishlist/'+w._id).set({...strip(w),bought:t.checked,updatedAt:new Date().toISOString()})}catch(er){t.checked=!t.checked}return}
+if(t.closest&&t.closest('#b-panel .comp')&&t.type==='number'){compInput(t);return}
 if(t.id==='b-fac'){readMeta();draft.dets=parseDets(draft.faction,draft.dets);fixDisp();vBuilder();return}
 if(t.dataset.det!=null&&draft){readMeta();const d=draft;if(t.dataset.det==='new'){if(t.value&&!d.dets.includes(t.value))d.dets.push(t.value)}else{const i=+t.dataset.det;if(t.value)d.dets[i]=t.value;else d.dets.splice(i,1)}fixDisp();vBuilder();return}
 if(t.id==='b-disp'&&draft){draft.disposition=t.value;return}
@@ -720,10 +831,12 @@ if(t.id==='pk-fac'){S.pick.fac=t.value;pickList();return}
 });
 document.addEventListener('input',e=>{const t=e.target;if(t.id==='p-q'){S.pq=t.value;pBody();return}if(t.id==='pk-q'){S.pick.q=t.value;pickList();return}if(!draft||!$('v-builder').contains(t))return;
 if(t.id==='b-rq'){draft.rq=t.value;renderRoster();return}
+if(t.closest('#b-panel .comp')){if(t.type!=='number')compInput(t);return}
 const row=t.closest('.burow');if(row&&t.dataset.k){const u=draft.units[+row.dataset.i];
 if(t.dataset.k==='warlord'){draft.units.forEach(x=>x.warlord=false);u.warlord=t.checked;renderUnits();return}
+setTimeout(()=>{renderUnits();const ph=document.querySelector('#b-panel .phd .gpts');if(ph)ph.textContent=(num(u.pts)+num(u.enhPts))+' pts'},0);
 u[t.dataset.k]=t.value;
-if(t.dataset.k==='size'){const pu=unitInfo(draft.faction,u.name);const z=pu&&(pu.sizes||[]).find(x=>String(x[0])===t.value);if(z){u.pts=z[1];row.querySelector('[data-k=pts]').value=z[1]}}
+if(t.dataset.k==='size'){const pu=unitInfo(draft.faction,u.name);const z=pu&&(pu.sizes||[]).find(x=>String(x[0])===t.value);if(z){u.pts=z[1];row.querySelector('[data-k=pts]').value=z[1]}setTimeout(()=>renderPanel(true),0)}
 if(t.dataset.k==='enh'){const e=enhOpts(draft.faction,draft.dets).find(x=>x.name===t.value)||findEnh(draft.faction,t.value);const v=t.value?(e?e.pts:u.enhPts):'';u.enhPts=v;row.querySelector('[data-k=enhPts]').value=v;refreshEnh()}
 
 updTotal();return}
