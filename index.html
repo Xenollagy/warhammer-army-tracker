@@ -466,6 +466,8 @@ async function ghPut(path,data,msg){const c=cfg();if(!c.token)throw new Error('C
 const body={message:msg,content:b64e(JSON.stringify(data,null,1)+'\n'),branch:c.branch};if(SHA[path])body.sha=SHA[path];
 const r=await fetch('https://api.github.com/repos/'+encodeURIComponent(c.owner)+'/'+encodeURIComponent(c.repo)+'/contents/'+path,{method:'PUT',headers:{Authorization:'Bearer '+c.token,Accept:'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify(body)});
 if(r.status===409||r.status===422){const e=new Error('conflict');e.conflict=true;throw e}
+if(r.status===403||r.status===404)throw new Error('GitHub refused the save. Your token needs Contents set to “Read and write” for this repo (see Settings)');
+if(r.status===401)throw new Error('your GitHub token has expired or was revoked. Paste a new one in Settings');
 if(!r.ok)throw new Error('GitHub said '+r.status);const j=await r.json();SHA[path]=j.content.sha}
 const COLS=['lists','models','wishlist'];
 const fromFile=a=>(Array.isArray(a)?a:[]).map(o=>{const c={...o};c._id=String(c.id||uid('x'));delete c.id;return c});
@@ -502,6 +504,7 @@ const m=$('s-msg');m.textContent='Checking…';
 try{if(n.token){const r=await fetch('https://api.github.com/repos/'+encodeURIComponent(n.owner)+'/'+encodeURIComponent(n.repo),{headers:{Authorization:'Bearer '+n.token,Accept:'application/vnd.github+json'}});
 if(!r.ok)throw new Error(r.status===401?'that token wasn’t accepted':r.status===404?'repo not found, or the token can’t see it':'GitHub said '+r.status);
 const j=await r.json();if(!j.permissions||!j.permissions.push)throw new Error('the token can read but not write: set Contents to Read and write')}
+m.textContent='Connected. Note: GitHub only confirms write access on the first save, so if saving fails, check the token’s Contents permission is “Read and write”.';
 if(!saveCfg(n))throw new Error('this browser won’t store settings');m.textContent='Connected.';loadAll()}catch(err){m.textContent='Not connected: '+err.message}});
 const f=$('s-forget');if(f)f.addEventListener('click',()=>{const c2=cfg();c2.token='';saveCfg(c2);vSettings();loadAll()})}
 
