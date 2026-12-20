@@ -83,6 +83,16 @@ dialog .bd{padding:16px}
 .ubtn:hover{border-color:var(--gold)}
 .seg{display:flex;gap:0;margin-top:4px}.seg button{flex:1;border-radius:0}.seg button:first-child{border-radius:8px 0 0 8px}.seg button:last-child{border-radius:0 8px 8px 0}.seg button[aria-checked=true]{background:var(--gold);color:#111;border-color:var(--gold);font-weight:600}
 .lbl{display:block;font-size:14px;color:var(--mute)}
+details.army{background:var(--panel);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+details.army summary{display:flex;align-items:center;gap:12px;padding:14px 16px;cursor:pointer;list-style:none;min-height:52px}
+details.army summary::-webkit-details-marker{display:none}
+details.army summary::before{content:'▸';color:var(--gold);transition:transform .15s;display:inline-block}
+details.army[open] summary::before{transform:rotate(90deg)}
+details.army summary .aname{font-family:Cinzel,Georgia,serif;font-size:20px;font-weight:700;flex:1}
+details.army[open] summary{border-bottom:1px solid var(--line)}
+details.army table{margin:0;table-layout:fixed}details.army col.w1{width:120px}details.army col.w2{width:130px}details.army col.w3{width:130px}details.army col.w4{width:180px}@media(max-width:600px){details.army table{table-layout:auto}details.army td{padding-inline-end:16px}}details.army th:first-child,details.army td:first-child{padding-inline-start:16px}
+details.army tr:last-child td{border-bottom:0}
+.adc{display:inline-flex;gap:6px;align-items:center;white-space:nowrap}
 .detrow{flex-wrap:nowrap;align-items:center;margin-bottom:6px}.detrow select{flex:1}.detrow button{flex:none;width:44px;padding:0}
 .chk{display:flex;gap:8px;align-items:center;min-height:44px}
 .chk input{width:22px;min-height:22px}
@@ -149,6 +159,9 @@ const facOpts=sel=>FACTIONS.map(f=>'<option'+(f===sel?' selected':'')+'>'+esc(f)
 /* ---------- views ---------- */
 function render(v){({armies:vArmies,lists:vLists,builder:vBuilder,collection:vCollection,wishlist:vWish,points:vPoints,settings:vSettings})[v]()}
 
+const ARMY_KEY='armyTrackerShut';
+function armyShut(){try{return JSON.parse(localStorage.getItem(ARMY_KEY)||'[]')}catch(e){return []}}
+function fmtDate(v){if(!v)return '';const d=new Date(String(v).length===10?v+'T12:00:00':v);return isNaN(d)?String(v):d.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})}
 function vArmies(){
 const fs=facsWithData();
 const owned=S.models.reduce((a,m)=>a+num(m.qty||1),0);
@@ -156,16 +169,15 @@ const wcost=S.wishlist.filter(w=>!w.bought).reduce((a,w)=>a+num(w.price)*num(w.q
 let h='<div class="hero">'+
 [['Armies',fs.length],['Saved lists',S.lists.length],['Units owned',owned],['Wishlist total',gbp(wcost)||'£0.00']].map(([k,v])=>'<div class="card"><div class="mute">'+k+'</div><div class="big">'+esc(v)+'</div></div>').join('')+'</div>';
 h+='<div class="sec"><h2>Your armies</h2></div>';
-if(!fs.length)h+='<div class="empty">No armies yet. Add models in Collection, or save a list.</div>';
-h+='<div class="grid">'+fs.map(f=>{const L=listsOf(f),M=modelsOf(f),W=wishOf(f);
-const pts=M.reduce((a,m)=>a+num(m.pts)*num(m.qty||1),0);
-const painted=M.filter(m=>m.painted).length;
-return '<div class="card"><h3>'+esc(f)+'</h3>'+
-'<div class="mute">'+L.length+' list'+(L.length===1?'':'s')+' · '+M.length+' unit entr'+(M.length===1?'y':'ies')+' owned'+(pts?' · '+pts+' pts':'')+'</div>'+
-(M.length?'<div class="mute">'+painted+' of '+M.length+' painted</div>':'')+
-(W.length?'<div class="mute">'+W.length+' on wishlist · '+gbp(W.reduce((a,w)=>a+num(w.price)*num(w.qty||1),0))+'</div>':'')+
-'<div style="margin-top:10px">'+L.slice().sort((a,b)=>String(b.date).localeCompare(a.date)).map(l=>'<button class="ghost" style="display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;text-align:left;margin-bottom:6px" data-open="'+esc(l._id)+'"><span>'+esc(l.name)+'</span><span class="mute" style="white-space:nowrap;flex:none">'+listTotal(l)+'/'+esc(l.limit||2000)+'</span></button>').join('')+'</div>'+
-'<div class="row foot"><button data-goto="collection" data-f="'+esc(f)+'">Models</button><button data-goto="wishlist" data-f="'+esc(f)+'">Wishlist</button><button data-newlist="'+esc(f)+'">New list</button></div></div>'}).join('')+'</div>';
+const AF=[...new Set(S.lists.map(l=>l.faction).filter(Boolean))].sort((a,b)=>a.localeCompare(b));
+if(!AF.length)h+='<div class="empty">No lists yet. Save a list in the List builder and its army will appear here.</div>';
+const shut=armyShut();
+h+=AF.map(f=>{const L=listsOf(f).slice().sort((a,b)=>String(a.name).localeCompare(String(b.name)));
+return '<details class="army" data-army="'+esc(f)+'"'+(shut.includes(f)?'':' open')+'><summary><span class="aname">'+esc(f)+'</span><span class="mute">'+L.length+' list'+(L.length===1?'':'s')+'</span></summary>'+
+'<div class="scroll"><table class="stack"><colgroup><col><col class="w1"><col class="w2"><col class="w3"><col class="w4"></colgroup><thead><tr><th>List name</th><th class="c">Points</th><th class="c">Last edited</th><th class="c"></th><th class="c"></th></tr></thead><tbody>'+
+L.map(l=>{const t=listTotal(l),lim=num(l.limit)||2000;return '<tr><td><b>'+esc(l.name)+'</b></td><td class="c">'+(t>lim?'<b style="color:var(--red)">'+t+'</b>':t)+' / '+lim+'</td><td class="c">'+esc(fmtDate(l.updatedAt||l.date))+'</td>'+
+'<td class="c"><button class="pri" data-open="'+esc(l._id)+'">View list</button></td><td class="c" id="ad-'+esc(l._id)+'"><button class="danger" data-adel="'+esc(l._id)+'">Delete list</button></td></tr>'}).join('')+
+'</tbody></table></div></details>'}).join('');
 $('v-armies').innerHTML=h}
 
 function vLists(){
@@ -447,6 +459,9 @@ if(ds.goto){S.fac=ds.f||'';location.hash='#'+ds.goto;return}
 if(t.id==='dlgX'){$('dlg').close();return}
 if(ds.dup){const l=S.lists.find(x=>x._id===ds.dup);const id=uid('list');try{await S.db.doc('lists/'+id).set({...strip(l),name:l.name+' (copy)',origin:'app',date:today(),updatedAt:new Date().toISOString()});openList(id)}catch(er){$('actMsg').textContent='Couldn’t duplicate.'}return}
 if(ds.copy){const l=S.lists.find(x=>x._id===ds.copy);try{await navigator.clipboard.writeText(listText(l));$('actMsg').textContent='Copied.'}catch(er){$('actMsg').textContent='Copy isn’t allowed here.'}return}
+if(ds.adel){const c=$('ad-'+ds.adel);if(!S.db){c.innerHTML='<a href="#settings">Connect GitHub</a> to delete';return}c.innerHTML='<span class="adc">Delete? <button class="danger" data-adyes="'+esc(ds.adel)+'">Yes</button> <button data-adno="'+esc(ds.adel)+'">No</button></span>';return}
+if(ds.adno){vArmies();return}
+if(ds.adyes){const c=$('ad-'+ds.adyes);c.textContent='Deleting…';try{await S.db.doc('lists/'+ds.adyes).delete()}catch(er){c.textContent='Couldn’t delete.'}return}
 if(ds.del){confirmIn('actMsg','Delete this list?',async()=>{try{await S.db.doc('lists/'+ds.del).delete();$('dlg').close()}catch(er){$('actMsg').textContent='Couldn’t delete.'}});return}
 if(ds.towish){const l=S.lists.find(x=>x._id===ds.towish);let n=0;
 for(const s of l.shopping||[]){if(S.wishlist.some(w=>!w.bought&&w.name===s.item&&w.faction===l.faction))continue;const id=uid('w');
@@ -469,6 +484,7 @@ if(ds.wedit){wishForm(S.wishlist.find(w=>w._id===ds.wedit));return}
 if(ds.wdel){confirmIn('w-msg','Delete this kit?',async()=>{await S.db.doc('wishlist/'+ds.wdel).delete();$('dlg').close()});return}
 if(ds.wtoc){const w=S.wishlist.find(x=>x._id===ds.wtoc);try{await S.db.doc('models/'+uid('m')).set({faction:w.faction,name:w.name,qty:w.qty||1,pts:null,built:false,painted:false,notes:'',updatedAt:new Date().toISOString()});await S.db.doc('wishlist/'+w._id).set({...strip(w),bought:true,updatedAt:new Date().toISOString()});$('dlg').close()}catch(er){$('w-msg').textContent='Couldn’t move it.'}return}
 });
+document.addEventListener('toggle',e=>{const d=e.target;if(!d.dataset||!d.dataset.army)return;const f=d.dataset.army;let a=armyShut().filter(x=>x!==f);if(!d.open)a.push(f);try{localStorage.setItem(ARMY_KEY,JSON.stringify(a))}catch(er){}},true);
 document.addEventListener('change',async e=>{const t=e.target;
 if(t.dataset.mt){const m=S.models.find(x=>x._id===t.dataset.id);try{await S.db.doc('models/'+m._id).set({...strip(m),[t.dataset.mt]:t.checked,updatedAt:new Date().toISOString()})}catch(er){t.checked=!t.checked}return}
 if(t.dataset.wb){const w=S.wishlist.find(x=>x._id===t.dataset.wb);try{await S.db.doc('wishlist/'+w._id).set({...strip(w),bought:t.checked,updatedAt:new Date().toISOString()})}catch(er){t.checked=!t.checked}return}
