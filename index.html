@@ -101,7 +101,7 @@ details.army summary::before{content:'▸';color:var(--gold);transition:transfor
 details.army[open] summary::before{transform:rotate(90deg)}
 details.army summary .aname{font-family:Cinzel,Georgia,serif;font-size:20px;font-weight:700;flex:1}
 details.army[open] summary{border-bottom:1px solid var(--line)}
-details.army table{margin:0;table-layout:fixed}details.army col.w1{width:120px}details.army col.w2{width:130px}details.army col.w3{width:330px}.actbox button{white-space:nowrap;flex:none}.actbox>span{display:inline-flex}details.army td.acts{padding-inline-end:16px}.actbox{display:flex;justify-content:flex-end;align-items:center;gap:8px}@media(max-width:600px){details.army tr{padding-inline:16px}details.army table td:first-child{padding-inline-start:0}details.army colgroup{display:none}details.army table{table-layout:auto}.actbox{justify-content:flex-start}.stack td.acts{padding-inline-start:0}.stack td.acts::before{display:none}}@media(max-width:600px){details.army table{table-layout:auto}details.army td{padding-inline-end:16px}}details.army th:first-child,details.army td:first-child{padding-inline-start:16px}
+details.army table{margin:0;table-layout:fixed}details.army col.w1{width:120px}details.army col.w2{width:130px}details.army col.w3{width:400px}details.army td .bar{height:6px;margin:6px auto 0;max-width:110px}.actbox button{white-space:nowrap;flex:none}.actbox>span{display:inline-flex}details.army td.acts{padding-inline-end:16px}.actbox{display:flex;justify-content:flex-end;align-items:center;gap:8px}@media(max-width:600px){details.army td .bar{margin-inline:0}details.army tr{padding-inline:16px}details.army table td:first-child{padding-inline-start:0}details.army colgroup{display:none}details.army table{table-layout:auto}.actbox{justify-content:flex-start}.stack td.acts{padding-inline-start:0}.stack td.acts::before{display:none}}@media(max-width:600px){details.army table{table-layout:auto}details.army td{padding-inline-end:16px}}details.army th:first-child,details.army td:first-child{padding-inline-start:16px}
 details.army tr:last-child td{border-bottom:0}
 .adc{display:inline-flex;gap:6px;align-items:center;white-space:nowrap}
 .detrow{flex-wrap:nowrap;align-items:center;margin-bottom:6px}.detrow select{flex:1}.detrow button{flex:none;width:44px;padding:0}
@@ -118,12 +118,12 @@ details.army tr:last-child td{border-bottom:0}
 <h1>Army tracker</h1>
 <p>Armies, lists, collection and wishlist for Warhammer 40,000, 11th edition</p>
 <nav id="nav">
-<a href="#armies">Armies</a><a href="#lists">Lists</a><a href="#builder">List builder</a><a href="#collection">Collection</a><a href="#wishlist">Wishlist</a><a href="#points">Points</a><a href="#settings">Settings</a>
+<a href="#armies">Armies</a><a href="#builder">List builder</a><a href="#collection">Collection</a><a href="#wishlist">Wishlist</a><a href="#points">Points</a><a href="#settings">Settings</a>
 </nav></div></header>
 <main>
 <div id="status" class="status">Loading…</div>
 <section id="v-armies" hidden></section>
-<section id="v-lists" hidden></section>
+
 <section id="v-builder" hidden></section>
 <section id="v-collection" hidden></section>
 <section id="v-wishlist" hidden></section>
@@ -146,8 +146,8 @@ const S={lists:[],models:[],wishlist:[],points:[],ready:{},fac:'',db:null};
 let draft=null;
 
 /* ---------- routing ---------- */
-const VIEWS=['armies','lists','builder','collection','wishlist','points','settings'];
-function route(){const h=location.hash.slice(1);const v=VIEWS.includes(h)?h:'armies';
+const VIEWS=['armies','builder','collection','wishlist','points','settings'];
+function route(){let h=location.hash.slice(1);if(h==='lists')h='armies';const v=VIEWS.includes(h)?h:'armies';
 VIEWS.forEach(x=>$('v-'+x).hidden=x!==v);
 document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+v));
 render(v)}
@@ -172,7 +172,7 @@ function bar(tot,lim){const p=lim?Math.min(100,tot/lim*100):0;return '<div class
 const facOpts=sel=>FACTIONS.map(f=>'<option'+(f===sel?' selected':'')+'>'+esc(f)+'</option>').join('');
 
 /* ---------- views ---------- */
-function render(v){({armies:vArmies,lists:vLists,builder:vBuilder,collection:vCollection,wishlist:vWish,points:vPoints,settings:vSettings})[v]()}
+function render(v){({armies:vArmies,builder:vBuilder,collection:vCollection,wishlist:vWish,points:vPoints,settings:vSettings})[v]()}
 
 const ARMY_KEY='armyTrackerShut';
 function armyShut(){try{return JSON.parse(localStorage.getItem(ARMY_KEY)||'[]')}catch(e){return []}}
@@ -183,28 +183,23 @@ const owned=S.models.reduce((a,m)=>a+num(m.qty||1),0);
 const wcost=S.wishlist.filter(w=>!w.bought).reduce((a,w)=>a+num(w.price)*num(w.qty||1),0);
 let h='<div class="hero">'+
 [['Armies',fs.length],['Saved lists',S.lists.length],['Units owned',owned],['Wishlist total',gbp(wcost)||'£0.00']].map(([k,v])=>'<div class="card"><div class="mute">'+k+'</div><div class="big">'+esc(v)+'</div></div>').join('')+'</div>';
-h+='<div class="sec"><h2>Your armies</h2></div>';
-const AF=[...new Set(S.lists.map(l=>l.faction).filter(Boolean))].sort((a,b)=>a.localeCompare(b));
-if(!AF.length)h+='<div class="empty">No lists yet. Save a list in the List builder and its army will appear here.</div>';
+h+='<div class="sec"><h2>Your armies</h2><div class="row" style="align-items:center"><button data-expall>Expand all</button><button data-colall>Collapse all</button><button class="pri" data-newlist="'+esc(S.fac||'')+'">New list</button></div></div>';
+h+='<div class="withside">'+sideFilter(S.lists)+'<div class="sidemain">';
+const AF=[...new Set(S.lists.map(l=>l.faction).filter(Boolean))].filter(f=>!S.fac||f===S.fac).sort((a,b)=>a.localeCompare(b));
+if(!AF.length)h+='<div class="empty">'+(S.fac?'No '+esc(S.fac)+' lists yet. ':'No lists yet. ')+'Use New list to start one, and lists Claude makes for you will appear here too.</div>';
 const shut=armyShut();
 h+=AF.map(f=>{const L=listsOf(f).slice().sort((a,b)=>String(a.name).localeCompare(String(b.name)));
 return '<details class="army" data-army="'+esc(f)+'"'+(shut.includes(f)?'':' open')+'><summary><span class="aname">'+esc(f)+'</span><span class="mute">'+L.length+' list'+(L.length===1?'':'s')+'</span></summary>'+
-'<div class="scroll"><table class="stack"><colgroup><col><col class="w1"><col class="w2"><col class="w3"></colgroup><thead><tr><th>List name</th><th class="c">Points</th><th class="c">Last edited</th><th></th></tr></thead><tbody>'+
-L.map(l=>{const t=listTotal(l),lim=num(l.limit)||2000;return '<tr><td><b>'+esc(l.name)+'</b></td><td class="c">'+(t>lim?'<b style="color:var(--red)">'+t+'</b>':t)+' / '+lim+'</td><td class="c">'+esc(fmtDate(l.updatedAt||l.date))+'</td>'+
-'<td class="acts"><div class="actbox"><button class="pri" data-open="'+esc(l._id)+'">View list</button><span id="ad-'+esc(l._id)+'"><button class="danger" data-adel="'+esc(l._id)+'">Delete list</button></span></div></td></tr>'}).join('')+
+'<div class="scroll"><table class="stack"><colgroup><col><col class="w1"><col class="w2"><col class="w2"><col class="w3"></colgroup><thead><tr><th>List</th><th class="c">Points</th><th class="c">Created</th><th class="c">Last edited</th><th></th></tr></thead><tbody>'+
+L.map(l=>{const t=listTotal(l),lim=num(l.limit)||2000;return '<tr><td><b>'+esc(l.name)+'</b>'+
+((l.detachments||l.disposition)?'<div class="mute">'+esc([l.detachments,l.disposition].filter(Boolean).join(' · '))+'</div>':'')+'</td>'+
+'<td class="c">'+(t>lim?'<b style="color:var(--red)">'+t+'</b>':t)+' / '+lim+bar(t,lim)+'</td><td class="c">'+esc(fmtDate(l.date))+'</td><td class="c">'+esc(fmtDate(l.updatedAt||l.date))+'</td>'+
+'<td class="acts"><div class="actbox"><button class="pri" data-open="'+esc(l._id)+'">View list</button><button data-edit="'+esc(l._id)+'">Edit</button><span id="ad-'+esc(l._id)+'"><button class="danger" data-adel="'+esc(l._id)+'">Delete list</button></span></div></td></tr>'}).join('')+
 '</tbody></table></div></details>'}).join('');
+h+='</div></div>';
 $('v-armies').innerHTML=h}
 
-function vLists(){
-const L=S.lists.filter(l=>!S.fac||l.faction===S.fac).sort((a,b)=>String(b.date).localeCompare(a.date)||String(a.name).localeCompare(b.name));
-let h='<div class="sec"><h2>Army lists</h2><a href="#builder"><button class="pri" data-newlist="">New list</button></a></div><div class="withside">'+sideFilter(S.lists)+'<div class="sidemain">';
-if(!L.length)h+='<div class="empty">No lists yet. Lists Claude makes for you will appear here.</div>';
-h+='<div class="grid">'+L.map(l=>{const t=listTotal(l),lim=num(l.limit)||2000;
-return '<div class="card"><div class="mute">'+esc(l.faction)+' · '+esc(l.date||'')+'</div><h3>'+esc(l.name)+'</h3>'+
-'<div class="row" style="justify-content:space-between;align-items:baseline"><span class="big">'+t+'</span><span class="mute">of '+lim+' pts</span></div>'+bar(t,lim)+
-(l.detachments?'<div class="mute">'+esc(l.detachments)+'</div>':'')+
-'<div class="row foot"><button class="pri" data-open="'+esc(l._id)+'">View</button><button data-edit="'+esc(l._id)+'">Edit</button></div></div>'}).join('')+'</div>';
-h+='</div></div>';$('v-lists').innerHTML=h}
+
 
 function openList(id){const l=S.lists.find(x=>x._id===id);if(!l)return;const t=listTotal(l),lim=num(l.limit)||2000;
 const shop=(l.shopping||[]);const shopT=shop.reduce((a,s)=>a+num(s.price),0);
@@ -352,7 +347,7 @@ if(!S.db){msg.innerHTML='To save, <a href="#settings">connect GitHub</a> on this
 const id=d._id||uid('list');const prev=S.lists.find(l=>l._id===id)||{};
 const doc={...strip(prev),faction:d.faction,name:d.name.trim(),limit:d.limit,date:d.date||today(),detachments:detStr(d.faction,d.dets),disposition:d.disposition,notes:d.notes,units,shopping:prev.shopping||d.shopping||[],points:units.reduce((a,u)=>a+u.pts,0),origin:prev.origin||'app',updatedAt:new Date().toISOString()};
 msg.textContent='Saving…';
-try{await S.db.doc('lists/'+id).set(doc);draft=null;msg.textContent='';location.hash='#lists';setTimeout(()=>openList(id),50)}catch(e){msg.textContent='Couldn’t save: '+(e&&e.message||'error')}}
+try{await S.db.doc('lists/'+id).set(doc);draft=null;msg.textContent='';location.hash='#armies';setTimeout(()=>openList(id),50)}catch(e){msg.textContent='Couldn’t save: '+(e&&e.message||'error')}}
 const strip=o=>{const c={...o};delete c._id;return c};
 function editList(id){const l=S.lists.find(x=>x._id===id);if(!l)return;
 draft={_id:l._id,faction:l.faction,name:l.name,limit:l.limit||2000,date:l.date||today(),dets:parseDets(l.faction,l.detachments),disposition:matchDisp(dispOpts(l.faction,parseDets(l.faction,l.detachments)),l.disposition),notes:l.notes||'',shopping:l.shopping||[],
@@ -476,6 +471,7 @@ if(ds.goto){S.fac=ds.f||'';location.hash='#'+ds.goto;return}
 if(t.id==='dlgX'){$('dlg').close();return}
 if(ds.dup){const l=S.lists.find(x=>x._id===ds.dup);const id=uid('list');try{await S.db.doc('lists/'+id).set({...strip(l),name:l.name+' (copy)',origin:'app',date:today(),updatedAt:new Date().toISOString()});openList(id)}catch(er){$('actMsg').textContent='Couldn’t duplicate.'}return}
 if(ds.copy){const l=S.lists.find(x=>x._id===ds.copy);try{await navigator.clipboard.writeText(listText(l));$('actMsg').textContent='Copied.'}catch(er){$('actMsg').textContent='Copy isn’t allowed here.'}return}
+if('expall' in ds||'colall' in ds){const op='expall' in ds;document.querySelectorAll('#v-armies details.army').forEach(d=>d.open=op);try{localStorage.setItem(ARMY_KEY,JSON.stringify(op?[]:[...new Set(S.lists.map(l=>l.faction))]))}catch(er){}return}
 if(ds.adel){const c=$('ad-'+ds.adel);if(!S.db){c.innerHTML='<a href="#settings">Connect GitHub</a> to delete';return}c.innerHTML='<span class="adc">Delete? <button class="danger" data-adyes="'+esc(ds.adel)+'">Yes</button> <button data-adno="'+esc(ds.adel)+'">No</button></span>';return}
 if(ds.adno){vArmies();return}
 if(ds.adyes){const c=$('ad-'+ds.adyes);c.textContent='Deleting…';try{await S.db.doc('lists/'+ds.adyes).delete()}catch(er){c.textContent='Couldn’t delete.'}return}
