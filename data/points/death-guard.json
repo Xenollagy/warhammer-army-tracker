@@ -11,7 +11,8 @@
      1,
      390
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Rotigus",
@@ -20,7 +21,8 @@
      1,
      270
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Typhus",
@@ -29,7 +31,8 @@
      1,
      105
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Biologus Putrifier",
@@ -38,7 +41,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Chaos Lord on Palanquin of Nurgle (Legends)",
@@ -47,7 +51,8 @@
      1,
      90
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Daemon Prince of Nurgle",
@@ -56,7 +61,8 @@
      1,
      170
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Daemon Prince of Nurgle with Wings",
@@ -65,7 +71,8 @@
      1,
      160
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Death Guard Chaos Lord (Legends)",
@@ -74,7 +81,8 @@
      1,
      65
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Death Guard Chaos Lord in Terminator Armour (Legends)",
@@ -83,7 +91,8 @@
      1,
      85
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Death Guard Sorcerer in Terminator Armour (Legends)",
@@ -92,7 +101,8 @@
      1,
      70
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Foul Blightspawn",
@@ -101,7 +111,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Great Unclean One",
@@ -110,7 +121,8 @@
      1,
      255
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Icon Bearer",
@@ -119,7 +131,8 @@
      1,
      45
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Lord of Contagion",
@@ -128,7 +141,8 @@
      1,
      110
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Lord of Poxes",
@@ -137,7 +151,8 @@
      1,
      65
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Lord of Virulence",
@@ -146,7 +161,8 @@
      1,
      90
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Malignant Plaguecaster",
@@ -155,7 +171,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Noxious Blightbringer",
@@ -164,7 +181,8 @@
      1,
      50
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Plague Surgeon",
@@ -173,7 +191,8 @@
      1,
      50
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Sorcerer on Palanquin of Nurgle (Legends)",
@@ -182,7 +201,8 @@
      1,
      80
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Tallyman",
@@ -191,7 +211,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Plague Marines",
@@ -208,7 +229,8 @@
      10,
      190
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Plaguebearers",
@@ -217,7 +239,8 @@
      10,
      105
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Blightlord Terminators",
@@ -234,7 +257,8 @@
      10,
      390
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Death Guard Cultists (Legends)",
@@ -247,7 +271,8 @@
      20,
      100
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Death Guard Possessed (Legends)",
@@ -260,7 +285,8 @@
      10,
      310
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Deathshroud Terminators",
@@ -273,7 +299,8 @@
      6,
      305
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Gellerpox Infected (Legends)",
@@ -282,7 +309,8 @@
      7,
      125
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Poxwalkers",
@@ -295,7 +323,8 @@
      20,
      140
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Plague Drones",
@@ -308,7 +337,8 @@
      6,
      200
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Beasts of Nurgle",
@@ -321,7 +351,8 @@
      2,
      140
     ]
-   ]
+   ],
+   "role": "Beast"
   },
   {
    "name": "Chaos Spawn",
@@ -330,7 +361,8 @@
      2,
      80
     ]
-   ]
+   ],
+   "role": "Beast"
   },
   {
    "name": "Cerberus (Legends)",
@@ -339,7 +371,8 @@
      1,
      270
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Chaos Land Raider",
@@ -348,7 +381,8 @@
      1,
      220
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Chaos Predator Annihilator",
@@ -357,7 +391,8 @@
      1,
      130
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Chaos Predator Destructor",
@@ -366,7 +401,8 @@
      1,
      140
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Chaos Thunderhawk (Legends)",
@@ -375,7 +411,8 @@
      1,
      840
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Defiler",
@@ -384,7 +421,8 @@
      1,
      300
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Deredeo Dreadnought (Legends)",
@@ -393,7 +431,8 @@
      1,
      160
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Falchion (Legends)",
@@ -402,7 +441,8 @@
      1,
      420
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Fellblade (Legends)",
@@ -411,7 +451,8 @@
      1,
      480
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Fire Raptor Gunship (Legends)",
@@ -420,7 +461,8 @@
      1,
      290
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Foetid Bloat-Drone",
@@ -429,7 +471,8 @@
      1,
      100
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Foetid Bloat-Drone with Heavy Blight Launcher",
@@ -438,7 +481,8 @@
      1,
      125
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Greater Blight Drone (Legends)",
@@ -447,7 +491,8 @@
      1,
      150
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Helbrute",
@@ -456,7 +501,8 @@
      1,
      105
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Hell Blade (Legends)",
@@ -465,7 +511,8 @@
      1,
      115
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Hell Talon (Legends)",
@@ -474,7 +521,8 @@
      1,
      140
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Kratos (Legends)",
@@ -483,7 +531,8 @@
      1,
      240
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Land Raider Achilles (Legends)",
@@ -492,7 +541,8 @@
      1,
      230
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Land Raider Proteus (Legends)",
@@ -501,7 +551,8 @@
      1,
      220
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Leviathan Dreadnought (Legends)",
@@ -510,7 +561,8 @@
      1,
      160
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Mastodon (Legends)",
@@ -519,7 +571,8 @@
      1,
      540
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Myphitic Blight-Haulers",
@@ -532,7 +585,8 @@
      2,
      190
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Plagueburst Crawler",
@@ -541,7 +595,8 @@
      1,
      170
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Rapier Carrier (Legends)",
@@ -550,7 +605,8 @@
      1,
      90
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Relic Contemptor Dreadnought (Legends)",
@@ -559,7 +615,8 @@
      1,
      140
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Sicaran Battle Tank (Legends)",
@@ -568,7 +625,8 @@
      1,
      180
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Sicaran Punisher (Legends)",
@@ -577,7 +635,8 @@
      1,
      160
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Sicaran Venator (Legends)",
@@ -586,7 +645,8 @@
      1,
      180
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Sokar-Pattern Stormbird (Legends)",
@@ -595,7 +655,8 @@
      1,
      900
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Spartan (Legends)",
@@ -604,7 +665,8 @@
      1,
      300
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Storm Eagle Gunship (Legends)",
@@ -613,7 +675,8 @@
      1,
      250
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Terrax-Pattern Termite (Legends)",
@@ -622,7 +685,8 @@
      1,
      200
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Typhon (Legends)",
@@ -631,7 +695,8 @@
      1,
      320
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Whirlwind Scorpius (Legends)",
@@ -640,7 +705,8 @@
      1,
      115
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Xiphon Interceptor (Legends)",
@@ -649,7 +715,8 @@
      1,
      115
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Mutoid Vermin (Legends)",
@@ -658,7 +725,8 @@
      16,
      85
     ]
-   ]
+   ],
+   "role": "Swarm"
   },
   {
    "name": "Nurglings",
@@ -671,7 +739,8 @@
      6,
      90
     ]
-   ]
+   ],
+   "role": "Swarm"
   },
   {
    "name": "Miasmic Malignifier",
@@ -680,7 +749,8 @@
      1,
      105
     ]
-   ]
+   ],
+   "role": "Fortification"
   },
   {
    "name": "Chaos Rhino",
@@ -689,7 +759,8 @@
      1,
      85
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   }
  ],
  "enhancements": [

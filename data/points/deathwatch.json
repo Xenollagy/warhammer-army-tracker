@@ -11,7 +11,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Watch Master",
@@ -20,7 +21,8 @@
      1,
      105
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Deathwatch Veterans",
@@ -33,7 +35,8 @@
      10,
      220
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Decimus Kill Team",
@@ -46,7 +49,8 @@
      10,
      210
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Deathwatch Terminator Squad",
@@ -59,7 +63,8 @@
      10,
      400
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Fortis Kill Team",
@@ -68,7 +73,8 @@
      10,
      210
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Indomitor Kill Team",
@@ -77,7 +83,8 @@
      10,
      280
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Spectrus Kill Team",
@@ -86,7 +93,8 @@
      10,
      185
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Talonstrike Kill Team",
@@ -95,7 +103,8 @@
      10,
      280
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Corvus Blackstar",
@@ -104,7 +113,8 @@
      1,
      180
     ]
-   ]
+   ],
+   "role": "Vehicle"
   }
  ],
  "enhancements": [

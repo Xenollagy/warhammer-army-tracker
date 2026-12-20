@@ -11,7 +11,8 @@
      1,
      90
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Castellan Crowe",
@@ -20,7 +21,8 @@
      1,
      105
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Grand Master Voldus",
@@ -29,7 +31,8 @@
      1,
      120
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Kaldor Draigo (Legends)",
@@ -38,7 +41,8 @@
      1,
      125
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Brother-Captain",
@@ -47,7 +51,8 @@
      1,
      100
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Brotherhood Champion",
@@ -56,7 +61,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Brotherhood Chaplain",
@@ -65,7 +71,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Brotherhood Librarian",
@@ -74,7 +81,8 @@
      1,
      85
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Brotherhood Techmarine",
@@ -83,7 +91,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Grand Master",
@@ -92,7 +101,8 @@
      1,
      100
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Grand Master in Nemesis Dreadknight",
@@ -101,7 +111,8 @@
      1,
      210
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Venerable Dreadnought",
@@ -110,7 +121,8 @@
      1,
      130
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Brotherhood Terminator Squad",
@@ -131,7 +143,8 @@
      10,
      380
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Strike Squad",
@@ -144,7 +157,8 @@
      10,
      250
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Interceptor Squad",
@@ -157,7 +171,8 @@
      10,
      270
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Paladin Squad",
@@ -178,7 +193,8 @@
      10,
      460
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Purgation Squad",
@@ -191,7 +207,8 @@
      10,
      230
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Purifier Squad",
@@ -204,7 +221,8 @@
      10,
      290
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Servitors (Legends)",
@@ -213,7 +231,8 @@
      4,
      60
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Grey Knights Dreadnought (Legends)",
@@ -222,7 +241,8 @@
      1,
      160
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Grey Knights Thunderhawk Gunship",
@@ -231,7 +251,8 @@
      1,
      805
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Land Raider",
@@ -240,7 +261,8 @@
      1,
      220
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Land Raider Crusader",
@@ -249,7 +271,8 @@
      1,
      220
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Land Raider Redeemer",
@@ -258,7 +281,8 @@
      1,
      260
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Nemesis Dreadknight",
@@ -267,7 +291,8 @@
      1,
      195
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Stormhawk Interceptor",
@@ -276,7 +301,8 @@
      1,
      160
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Stormraven Gunship",
@@ -285,7 +311,8 @@
      1,
      280
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Stormtalon Gunship",
@@ -294,7 +321,8 @@
      1,
      170
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Grey Knights Relic Razorback (Legends)",
@@ -303,7 +331,8 @@
      1,
      95
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   },
   {
    "name": "Razorback",
@@ -312,7 +341,8 @@
      1,
      80
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   },
   {
    "name": "Rhino",
@@ -321,7 +351,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   }
  ],
  "enhancements": [

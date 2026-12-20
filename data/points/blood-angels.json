@@ -11,7 +11,8 @@
      1,
      90
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Brother Corbulo (Legends)",
@@ -20,7 +21,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Captain Tycho (Legends)",
@@ -29,7 +31,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Chief Librarian Mephiston",
@@ -38,7 +41,8 @@
      1,
      160
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Commander Dante",
@@ -47,7 +51,8 @@
      1,
      130
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Gabriel Seth (Legends)",
@@ -56,7 +61,8 @@
      1,
      90
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Lemartes",
@@ -65,7 +71,8 @@
      1,
      110
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "The Sanguinor",
@@ -74,7 +81,8 @@
      1,
      110
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Tycho the Lost (Legends)",
@@ -83,7 +91,8 @@
      1,
      90
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Blood Angels Captain",
@@ -92,7 +101,8 @@
      1,
      90
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Blood Angels Chaplain with Jump Pack",
@@ -101,7 +111,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Death Company Captain",
@@ -110,7 +121,8 @@
      1,
      80
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Death Company Captain with Jump Pack",
@@ -119,7 +131,8 @@
      1,
      85
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Sanguinary Priest",
@@ -128,7 +141,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Sanguinary Priest with Jump Pack (Legends)",
@@ -137,7 +151,8 @@
      1,
      100
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Death Company Marines",
@@ -150,7 +165,8 @@
      10,
      170
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Death Company Marines with Bolt Rifles (Legends)",
@@ -163,7 +179,8 @@
      10,
      155
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Death Company Marines with Boltguns (Legends)",
@@ -176,7 +193,8 @@
      10,
      250
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Death Company Marines with Boltguns and Jump Packs (Legends)",
@@ -189,7 +207,8 @@
      10,
      280
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Death Company Marines with Jump Packs",
@@ -202,7 +221,8 @@
      10,
      240
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Sanguinary Guard",
@@ -215,7 +235,8 @@
      6,
      290
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Baal Predator",
@@ -224,7 +245,8 @@
      1,
      145
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Death Company Dreadnought",
@@ -233,7 +255,8 @@
      1,
      165
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Death Company Dreadnought with Magna-Grapple (Legends)",
@@ -242,7 +265,8 @@
      1,
      145
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Furioso Dreadnought (Legends)",
@@ -251,7 +275,8 @@
      1,
      150
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Librarian Dreadnought (Legends)",
@@ -260,7 +285,8 @@
      1,
      170
     ]
-   ]
+   ],
+   "role": "Vehicle"
   }
  ],
  "enhancements": [

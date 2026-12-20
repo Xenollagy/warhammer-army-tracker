@@ -11,7 +11,8 @@
      1,
      415
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Cerastus Knight Acheron",
@@ -20,7 +21,8 @@
      1,
      380
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Cerastus Knight Atrapos",
@@ -29,7 +31,8 @@
      1,
      420
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Cerastus Knight Castigator",
@@ -38,7 +41,8 @@
      1,
      380
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Cerastus Knight Lancer",
@@ -47,7 +51,8 @@
      1,
      415
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Knight Castellan",
@@ -56,7 +61,8 @@
      1,
      435
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Knight Crusader",
@@ -65,7 +71,8 @@
      1,
      395
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Knight Defender",
@@ -74,7 +81,8 @@
      1,
      385
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Knight Destrier",
@@ -83,7 +91,8 @@
      1,
      265
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Knight Errant",
@@ -92,7 +101,8 @@
      1,
      355
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Knight Gallant",
@@ -101,7 +111,8 @@
      1,
      355
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Knight Paladin",
@@ -110,7 +121,8 @@
      1,
      375
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Knight Preceptor",
@@ -119,7 +131,8 @@
      1,
      365
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Knight Valiant",
@@ -128,7 +141,8 @@
      1,
      400
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Knight Warden",
@@ -137,7 +151,8 @@
      1,
      365
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Questoris Knight Magaera",
@@ -146,7 +161,8 @@
      1,
      385
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Questoris Knight Styrix",
@@ -155,7 +171,8 @@
      1,
      375
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Acastus Knight Asterius",
@@ -164,7 +181,8 @@
      1,
      785
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Acastus Knight Porphyrion",
@@ -173,7 +191,8 @@
      1,
      725
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Armiger Helverin",
@@ -182,7 +201,8 @@
      1,
      140
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Armiger Moirax",
@@ -191,7 +211,8 @@
      1,
      150
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Armiger Warglaive",
@@ -200,7 +221,8 @@
      1,
      140
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Reaver Titan",
@@ -209,7 +231,8 @@
      1,
      2200
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Warbringer Nemesis Titan",
@@ -218,7 +241,8 @@
      1,
      2600
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Warhound Titan",
@@ -227,7 +251,8 @@
      1,
      1100
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Warlord Titan",
@@ -236,7 +261,8 @@
      1,
      3500
     ]
-   ]
+   ],
+   "role": "Vehicle"
   }
  ],
  "enhancements": [

@@ -11,7 +11,8 @@
      2,
      80
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Celestian Sacresant Aveline (Legends)",
@@ -20,7 +21,8 @@
      1,
      45
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Daemonifuge",
@@ -29,7 +31,8 @@
      2,
      85
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Intranzia Fraye",
@@ -38,7 +41,8 @@
      1,
      155
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Junith Eruita",
@@ -47,7 +51,8 @@
      1,
      105
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Morvenn Vahl",
@@ -56,7 +61,8 @@
      1,
      245
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Saint Celestine",
@@ -65,7 +71,8 @@
      3,
      125
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Triumph of Saint Katherine",
@@ -74,7 +81,8 @@
      1,
      260
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Canoness",
@@ -83,7 +91,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Canoness with Jump Pack",
@@ -92,7 +101,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Dialogus",
@@ -101,7 +111,8 @@
      1,
      30
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Dogmata",
@@ -110,7 +121,8 @@
      1,
      35
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Hospitaller",
@@ -119,7 +131,8 @@
      1,
      65
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Imagifier",
@@ -128,7 +141,8 @@
      1,
      45
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Ministorum Priest",
@@ -137,7 +151,8 @@
      1,
      50
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Palatine",
@@ -146,7 +161,8 @@
      1,
      50
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Battle Sisters Squad",
@@ -155,7 +171,8 @@
      10,
      100
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Arco-Flagellants",
@@ -168,7 +185,8 @@
      10,
      140
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Celestian Insidiants",
@@ -177,7 +195,8 @@
      10,
      115
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Celestian Sacresants",
@@ -190,7 +209,8 @@
      10,
      150
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Crusaders (Legends)",
@@ -203,7 +223,8 @@
      4,
      80
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Death Cult Assassins (Legends)",
@@ -216,7 +237,8 @@
      4,
      110
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Dominion Squad",
@@ -225,7 +247,8 @@
      10,
      100
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Repentia Squad",
@@ -238,7 +261,8 @@
      10,
      150
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Retributor Squad",
@@ -247,7 +271,8 @@
      5,
      105
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Sanctifiers",
@@ -256,7 +281,8 @@
      9,
      110
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Seraphim Squad",
@@ -269,7 +295,8 @@
      10,
      150
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Sisters Novitiate Squad",
@@ -278,7 +305,8 @@
      10,
      90
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Zephyrim Squad",
@@ -291,7 +319,8 @@
      10,
      150
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Castigator",
@@ -300,7 +329,8 @@
      1,
      175
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Exorcist",
@@ -309,7 +339,8 @@
      1,
      180
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Mortifiers",
@@ -322,7 +353,8 @@
      2,
      140
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Paragon Warsuits",
@@ -331,7 +363,8 @@
      3,
      185
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Penitent Engines",
@@ -344,7 +377,8 @@
      2,
      140
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Battle Sanctum (Legends)",
@@ -353,7 +387,8 @@
      1,
      170
     ]
-   ]
+   ],
+   "role": "Fortification"
   },
   {
    "name": "Immolator",
@@ -362,7 +397,8 @@
      1,
      110
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   },
   {
    "name": "Repressor (Legends)",
@@ -371,7 +407,8 @@
      1,
      130
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   },
   {
    "name": "Sororitas Rhino",
@@ -380,7 +417,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   }
  ],
  "enhancements": [

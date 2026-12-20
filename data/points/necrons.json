@@ -11,7 +11,8 @@
      1,
      95
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "C'tan Shard of the Deceiver",
@@ -20,7 +21,8 @@
      1,
      330
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "C'tan Shard of the Nightbringer",
@@ -29,7 +31,8 @@
      1,
      360
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "C'tan Shard of the Void Dragon",
@@ -38,7 +41,8 @@
      1,
      345
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Illuminor Szeras",
@@ -47,7 +51,8 @@
      1,
      175
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Imotekh the Stormlord",
@@ -56,7 +61,8 @@
      1,
      100
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Nekrosor Ammentar",
@@ -65,7 +71,8 @@
      1,
      195
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Nemesor Zahndrekh (Legends)",
@@ -74,7 +81,8 @@
      1,
      85
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Orikan the Diviner",
@@ -83,7 +91,8 @@
      1,
      90
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "The Silent King",
@@ -92,7 +101,8 @@
      3,
      420
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Trazyn the Infinite",
@@ -101,7 +111,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Vargard Obyron (Legends)",
@@ -110,7 +121,8 @@
      1,
      85
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Catacomb Command Barge",
@@ -119,7 +131,8 @@
      1,
      120
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Chronomancer",
@@ -128,7 +141,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Geomancer",
@@ -137,7 +151,8 @@
      1,
      65
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Hexmark Destroyer",
@@ -146,7 +161,8 @@
      1,
      65
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Lokhust Lord",
@@ -155,7 +171,8 @@
      1,
      80
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Lord (Legends)",
@@ -164,7 +181,8 @@
      1,
      65
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Overlord",
@@ -173,7 +191,8 @@
      1,
      90
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Overlord with Translocation Shroud",
@@ -182,7 +201,8 @@
      1,
      90
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Plasmancer",
@@ -191,7 +211,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Psychomancer",
@@ -200,7 +221,8 @@
      1,
      65
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Royal Warden",
@@ -209,7 +231,8 @@
      1,
      50
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Skorpekh Lord",
@@ -218,7 +241,8 @@
      1,
      95
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Technomancer",
@@ -227,7 +251,8 @@
      1,
      80
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Transcendent C'tan",
@@ -236,7 +261,8 @@
      1,
      340
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Immortals",
@@ -249,7 +275,8 @@
      10,
      120
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Necron Warriors",
@@ -262,7 +289,8 @@
      20,
      180
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Cryptothralls",
@@ -271,7 +299,8 @@
      2,
      60
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Deathmarks",
@@ -284,7 +313,8 @@
      10,
      120
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Flayed Ones",
@@ -297,7 +327,8 @@
      10,
      100
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Lychguard",
@@ -310,7 +341,8 @@
      10,
      160
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Ophydian Destroyers",
@@ -323,7 +355,8 @@
      6,
      150
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Skorpekh Destroyers",
@@ -336,7 +369,8 @@
      6,
      170
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Triarch Praetorians",
@@ -349,7 +383,8 @@
      10,
      160
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Lokhust Destroyers",
@@ -370,7 +405,8 @@
      6,
      190
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Lokhust Heavy Destroyers",
@@ -387,7 +423,8 @@
      3,
      165
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Tomb Blades",
@@ -400,7 +437,8 @@
      6,
      140
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Canoptek Acanthrites (Legends)",
@@ -413,7 +451,8 @@
      6,
      170
     ]
-   ]
+   ],
+   "role": "Beast"
   },
   {
    "name": "Canoptek Macrocytes",
@@ -422,7 +461,8 @@
      5,
      70
     ]
-   ]
+   ],
+   "role": "Beast"
   },
   {
    "name": "Canoptek Tomb Crawlers",
@@ -431,7 +471,8 @@
      2,
      60
     ]
-   ]
+   ],
+   "role": "Beast"
   },
   {
    "name": "Canoptek Wraiths",
@@ -444,7 +485,8 @@
      6,
      220
     ]
-   ]
+   ],
+   "role": "Beast"
   },
   {
    "name": "Canoptek Tomb Sentinel (Legends)",
@@ -453,7 +495,8 @@
      1,
      115
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Canoptek Tomb Stalker (Legends)",
@@ -462,7 +505,8 @@
      1,
      130
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Annihilation Barge",
@@ -471,7 +515,8 @@
      1,
      100
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Canoptek Doomstalker",
@@ -480,7 +525,8 @@
      1,
      125
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Canoptek Reanimator",
@@ -489,7 +535,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Canoptek Spyders",
@@ -502,7 +549,8 @@
      2,
      100
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Doom Scythe",
@@ -511,7 +559,8 @@
      1,
      200
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Doomsday Ark",
@@ -520,7 +569,8 @@
      1,
      200
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Monolith",
@@ -529,7 +579,8 @@
      1,
      420
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Night Scythe",
@@ -538,7 +589,8 @@
      1,
      125
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Night Shroud (Legends)",
@@ -547,7 +599,8 @@
      1,
      140
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Obelisk",
@@ -556,7 +609,8 @@
      1,
      280
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Seraptek Heavy Construct",
@@ -565,7 +619,8 @@
      1,
      540
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Tesseract Ark (Legends)",
@@ -574,7 +629,8 @@
      1,
      130
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Tesseract Vault",
@@ -583,7 +639,8 @@
      1,
      465
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Triarch Stalker",
@@ -592,7 +649,8 @@
      1,
      110
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Canoptek Scarab Swarms",
@@ -605,7 +663,8 @@
      6,
      80
     ]
-   ]
+   ],
+   "role": "Swarm"
   },
   {
    "name": "Convergence of Dominion",
@@ -622,7 +681,8 @@
      3,
      180
     ]
-   ]
+   ],
+   "role": "Fortification"
   },
   {
    "name": "Gauss Pylon (Legends)",
@@ -631,7 +691,8 @@
      1,
      210
     ]
-   ]
+   ],
+   "role": "Fortification"
   },
   {
    "name": "Sentry Pylons (Legends)",
@@ -640,7 +701,8 @@
      1,
      120
     ]
-   ]
+   ],
+   "role": "Fortification"
   },
   {
    "name": "Tomb Citadel Walls (Legends)",
@@ -649,7 +711,8 @@
      1,
      180
     ]
-   ]
+   ],
+   "role": "Fortification"
   },
   {
    "name": "Ghost Ark",
@@ -658,7 +721,8 @@
      1,
      100
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   }
  ],
  "enhancements": [

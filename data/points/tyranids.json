@@ -11,7 +11,8 @@
      1,
      80
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Old One Eye",
@@ -20,7 +21,8 @@
      1,
      140
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "The Red Terror",
@@ -29,7 +31,8 @@
      1,
      120
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "The Swarmlord",
@@ -38,7 +41,8 @@
      1,
      210
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Broodlord",
@@ -47,7 +51,8 @@
      1,
      85
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Hive Tyrant",
@@ -56,7 +61,8 @@
      1,
      195
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Hyperadapted Raveners",
@@ -65,7 +71,8 @@
      5,
      165
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Malanthrope (Legends)",
@@ -74,7 +81,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Neurotyrant",
@@ -83,7 +91,8 @@
      1,
      120
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Parasite of Mortrex",
@@ -92,7 +101,8 @@
      1,
      65
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Tervigon",
@@ -101,7 +111,8 @@
      1,
      150
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Tyranid Prime with Lash Whip",
@@ -110,7 +121,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Winged Hive Tyrant",
@@ -119,7 +131,8 @@
      1,
      185
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Winged Tyranid Prime",
@@ -128,7 +141,8 @@
      1,
      65
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Gargoyles",
@@ -141,7 +155,8 @@
      20,
      150
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Hormagaunts",
@@ -154,7 +169,8 @@
      20,
      120
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Termagants",
@@ -167,7 +183,8 @@
      20,
      110
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Barbgaunts",
@@ -180,7 +197,8 @@
      10,
      100
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Biovores",
@@ -197,7 +215,8 @@
      3,
      140
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Genestealers",
@@ -210,7 +229,8 @@
      10,
      150
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Hive Guard",
@@ -223,7 +243,8 @@
      6,
      160
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Lictor",
@@ -232,7 +253,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Neurogaunts",
@@ -245,7 +267,8 @@
      22,
      90
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Neurolictor",
@@ -254,7 +277,8 @@
      1,
      80
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Pyrovores",
@@ -271,7 +295,8 @@
      3,
      100
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Raveners",
@@ -280,7 +305,8 @@
      5,
      125
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Tyranid Warriors with Melee Bio-Weapons",
@@ -293,7 +319,8 @@
      6,
      150
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Tyranid Warriors with Ranged Bio-Weapons",
@@ -306,7 +333,8 @@
      6,
      120
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Tyrant Guard",
@@ -319,7 +347,8 @@
      6,
      170
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Venomthropes",
@@ -332,7 +361,8 @@
      6,
      140
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Von Ryan's Leapers",
@@ -345,7 +375,8 @@
      6,
      105
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Zoanthropes",
@@ -358,7 +389,8 @@
      6,
      190
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Mucolid Spores",
@@ -371,7 +403,8 @@
      2,
      60
     ]
-   ]
+   ],
+   "role": "Beast"
   },
   {
    "name": "Spore Mines",
@@ -384,7 +417,8 @@
      6,
      110
     ]
-   ]
+   ],
+   "role": "Beast"
   },
   {
    "name": "Barbed Hierodule (Legends)",
@@ -393,7 +427,8 @@
      1,
      340
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Carnifexes",
@@ -406,7 +441,8 @@
      2,
      180
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Dimachaeron (Legends)",
@@ -415,7 +451,8 @@
      1,
      200
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Exocrine",
@@ -424,7 +461,8 @@
      1,
      145
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Harpy",
@@ -433,7 +471,8 @@
      1,
      175
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Harridan",
@@ -442,7 +481,8 @@
      1,
      610
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Haruspex",
@@ -451,7 +491,8 @@
      1,
      125
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Hierophant",
@@ -460,7 +501,8 @@
      1,
      810
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Hive Crone",
@@ -469,7 +511,8 @@
      1,
      170
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Maleceptor",
@@ -478,7 +521,8 @@
      1,
      180
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Mawloc",
@@ -487,7 +531,8 @@
      1,
      130
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Norn Assimilator",
@@ -496,7 +541,8 @@
      1,
      250
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Norn Emissary",
@@ -505,7 +551,8 @@
      1,
      250
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Psychophage",
@@ -514,7 +561,8 @@
      1,
      110
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Screamer-Killer",
@@ -523,7 +571,8 @@
      1,
      125
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Scythed Hierodule (Legends)",
@@ -532,7 +581,8 @@
      1,
      330
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Sporocyst",
@@ -541,7 +591,8 @@
      1,
      145
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Toxicrene",
@@ -550,7 +601,8 @@
      1,
      120
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Trygon",
@@ -559,7 +611,8 @@
      1,
      135
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Tyrannofex",
@@ -568,7 +621,8 @@
      1,
      170
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Ripper Swarms",
@@ -585,7 +639,8 @@
      3,
      50
     ]
-   ]
+   ],
+   "role": "Swarm"
   },
   {
    "name": "Sky-Slasher Swarms (Legends)",
@@ -594,7 +649,8 @@
      3,
      60
     ]
-   ]
+   ],
+   "role": "Swarm"
   },
   {
    "name": "Tyrannocyte",
@@ -603,7 +659,8 @@
      1,
      80
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   }
  ],
  "enhancements": [

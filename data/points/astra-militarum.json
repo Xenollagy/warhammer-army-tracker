@@ -11,7 +11,8 @@
      1,
      55
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Ciaphas Cain (Legends)",
@@ -20,7 +21,8 @@
      1,
      70
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Commissar Graves",
@@ -29,7 +31,8 @@
      1,
      125
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Commissar Graves on Foot",
@@ -38,7 +41,8 @@
      1,
      65
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Commissar Yarrick",
@@ -47,7 +51,8 @@
      1,
      130
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Gaunt's Ghosts",
@@ -56,7 +61,8 @@
      6,
      95
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Hell's Last (Legends)",
@@ -65,7 +71,8 @@
      5,
      80
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Lord Marshal Dreir",
@@ -74,7 +81,8 @@
      1,
      70
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Lord Solar Leontus",
@@ -83,7 +91,8 @@
      1,
      120
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Nork Deddog",
@@ -92,7 +101,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Sly Marbo",
@@ -101,7 +111,8 @@
      1,
      55
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Ursula Creed",
@@ -110,7 +121,8 @@
      1,
      70
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Cadian Castellan",
@@ -119,7 +131,8 @@
      1,
      55
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Cadian Command Squad",
@@ -128,7 +141,8 @@
      5,
      60
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Catachan Command Squad",
@@ -137,7 +151,8 @@
      5,
      60
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Commissar",
@@ -146,7 +161,8 @@
      1,
      30
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Krieg Command Squad",
@@ -155,7 +171,8 @@
      6,
      60
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Leman Russ Commander",
@@ -164,7 +181,8 @@
      1,
      180
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Militarum Tempestus Command Squad",
@@ -173,7 +191,8 @@
      5,
      90
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Ministorum Priest",
@@ -182,7 +201,8 @@
      1,
      35
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Ogryn Bodyguard",
@@ -191,7 +211,8 @@
      1,
      40
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Primaris Psyker",
@@ -200,7 +221,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Rogal Dorn Commander",
@@ -209,7 +231,8 @@
      1,
      275
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Tech-Priest Enginseer",
@@ -218,7 +241,8 @@
      1,
      45
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Cadian Shock Troops",
@@ -231,7 +255,8 @@
      20,
      130
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Catachan Jungle Fighters",
@@ -244,7 +269,8 @@
      20,
      120
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Death Korps of Krieg",
@@ -257,7 +283,8 @@
      20,
      130
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Artillery Team",
@@ -266,7 +293,8 @@
      1,
      95
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Bullgryn Squad",
@@ -279,7 +307,8 @@
      6,
      200
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Cadian Heavy Weapons Squad",
@@ -288,7 +317,8 @@
      3,
      65
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Cadian Recon Squad",
@@ -297,7 +327,8 @@
      10,
      80
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Catachan Heavy Weapons Squad",
@@ -306,7 +337,8 @@
      3,
      70
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Field Ordnance Battery",
@@ -315,7 +347,8 @@
      2,
      90
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Kasrkin",
@@ -324,7 +357,8 @@
      10,
      105
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Krieg Combat Engineers",
@@ -337,7 +371,8 @@
      10,
      95
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Krieg Heavy Weapons Squad",
@@ -346,7 +381,8 @@
      4,
      70
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Ogryn Squad",
@@ -359,7 +395,8 @@
      6,
      120
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Ratlings",
@@ -372,7 +409,8 @@
      10,
      100
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Tempestus Aquilons",
@@ -381,7 +419,8 @@
      10,
      95
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Tempestus Scions",
@@ -394,7 +433,8 @@
      10,
      150
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Attilan Rough Riders",
@@ -407,7 +447,8 @@
      10,
      120
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Death Riders",
@@ -420,7 +461,8 @@
      10,
      110
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Armoured Sentinels",
@@ -433,7 +475,8 @@
      2,
      120
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Avenger Strike Fighter",
@@ -442,7 +485,8 @@
      1,
      130
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Baneblade",
@@ -451,7 +495,8 @@
      1,
      415
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Banehammer",
@@ -460,7 +505,8 @@
      1,
      385
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Banesword",
@@ -469,7 +515,8 @@
      1,
      415
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Basilisk",
@@ -478,7 +525,8 @@
      1,
      115
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Cyclops Demolition Vehicle",
@@ -487,7 +535,8 @@
      1,
      40
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Deathstrike",
@@ -496,7 +545,8 @@
      1,
      125
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Doomhammer",
@@ -505,7 +555,8 @@
      1,
      380
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Hellhammer",
@@ -514,7 +565,8 @@
      1,
      385
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Hellhound",
@@ -523,7 +575,8 @@
      1,
      105
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Hippogriff AFV",
@@ -536,7 +589,8 @@
      2,
      130
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Hydra",
@@ -545,7 +599,8 @@
      1,
      90
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Leman Russ Battle Tank",
@@ -554,7 +609,8 @@
      1,
      160
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Leman Russ Demolisher",
@@ -563,7 +619,8 @@
      1,
      160
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Leman Russ Eradicator",
@@ -572,7 +629,8 @@
      1,
      145
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Leman Russ Executioner",
@@ -581,7 +639,8 @@
      1,
      145
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Leman Russ Exterminator",
@@ -590,7 +649,8 @@
      1,
      160
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Leman Russ Punisher",
@@ -599,7 +659,8 @@
      1,
      130
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Leman Russ Vanquisher",
@@ -608,7 +669,8 @@
      1,
      130
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Manticore",
@@ -617,7 +679,8 @@
      1,
      150
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Rogal Dorn Battle Tank",
@@ -626,7 +689,8 @@
      1,
      245
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Scout Sentinels",
@@ -639,7 +703,8 @@
      2,
      100
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Shadowsword",
@@ -648,7 +713,8 @@
      1,
      375
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Stormlord",
@@ -657,7 +723,8 @@
      1,
      395
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Stormsword",
@@ -666,7 +733,8 @@
      1,
      430
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Valkyrie",
@@ -675,7 +743,8 @@
      1,
      170
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Wyvern",
@@ -684,7 +753,8 @@
      1,
      95
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Aegis Defence Line",
@@ -693,7 +763,8 @@
      1,
      145
     ]
-   ]
+   ],
+   "role": "Fortification"
   },
   {
    "name": "Centaur RSV",
@@ -702,7 +773,8 @@
      1,
      65
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   },
   {
    "name": "Chimera",
@@ -711,7 +783,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   },
   {
    "name": "Taurox",
@@ -720,7 +793,8 @@
      1,
      65
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   },
   {
    "name": "Taurox Prime",
@@ -729,7 +803,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   }
  ],
  "enhancements": [

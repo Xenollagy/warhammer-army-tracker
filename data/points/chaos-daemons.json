@@ -11,7 +11,8 @@
      1,
      315
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "An'ggrath the Unbound (Legends)",
@@ -20,7 +21,8 @@
      1,
      415
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Be'lakor",
@@ -29,7 +31,8 @@
      1,
      390
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Epidemius",
@@ -38,7 +41,8 @@
      1,
      80
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Horticulous Slimux",
@@ -47,7 +51,8 @@
      1,
      120
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Kairos Fateweaver",
@@ -56,7 +61,8 @@
      1,
      285
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Karanak",
@@ -65,7 +71,8 @@
      1,
      70
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Rotigus",
@@ -74,7 +81,8 @@
      1,
      270
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Scabeiathrax the Bloated (Legends)",
@@ -83,7 +91,8 @@
      1,
      275
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Shalaxi Helbane",
@@ -92,7 +101,8 @@
      1,
      315
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Skarbrand",
@@ -101,7 +111,8 @@
      1,
      330
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Skulltaker",
@@ -110,7 +121,8 @@
      1,
      85
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Syll'esske",
@@ -119,7 +131,8 @@
      1,
      120
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "The Blue Scribes",
@@ -128,7 +141,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "The Changeling",
@@ -137,7 +151,8 @@
      1,
      95
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "The Masque of Slaanesh",
@@ -146,7 +161,8 @@
      1,
      85
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Zarakynel (Legends)",
@@ -155,7 +171,8 @@
      1,
      320
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Bloodmaster",
@@ -164,7 +181,8 @@
      1,
      55
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Bloodthirster",
@@ -173,7 +191,8 @@
      1,
      310
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Changecaster",
@@ -182,7 +201,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Contorted Epitome",
@@ -191,7 +211,8 @@
      1,
      100
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Daemon Prince of Chaos",
@@ -200,7 +221,8 @@
      1,
      190
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Daemon Prince of Chaos with Wings",
@@ -209,7 +231,8 @@
      1,
      175
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Exalted Flamer",
@@ -218,7 +241,8 @@
      1,
      65
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Fateskimmer",
@@ -227,7 +251,8 @@
      1,
      95
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Fluxmaster",
@@ -236,7 +261,8 @@
      1,
      70
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Great Unclean One",
@@ -245,7 +271,8 @@
      1,
      255
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Herald of Slaanesh on Steed of Slaanesh (Legends)",
@@ -254,7 +281,8 @@
      1,
      70
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Infernal Enrapturess",
@@ -263,7 +291,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Keeper of Secrets",
@@ -272,7 +301,8 @@
      1,
      265
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Lord of Change",
@@ -281,7 +311,8 @@
      1,
      310
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Poxbringer",
@@ -290,7 +321,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Rendmaster on Blood Throne",
@@ -299,7 +331,8 @@
      1,
      160
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Skullmaster",
@@ -308,7 +341,8 @@
      1,
      85
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Sloppity Bilepiper",
@@ -317,7 +351,8 @@
      1,
      55
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Spoilpox Scrivener",
@@ -326,7 +361,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Tormentbringer",
@@ -335,7 +371,8 @@
      1,
      135
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Tranceweaver",
@@ -344,7 +381,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Bloodletters",
@@ -353,7 +391,8 @@
      10,
      100
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Blue Horrors",
@@ -362,7 +401,8 @@
      10,
      115
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Daemonettes",
@@ -371,7 +411,8 @@
      10,
      90
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Nurglings",
@@ -384,7 +425,8 @@
      6,
      90
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Pink Horrors",
@@ -393,7 +435,8 @@
      10,
      150
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Plaguebearers",
@@ -402,7 +445,8 @@
      10,
      105
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Flamers",
@@ -415,7 +459,8 @@
      6,
      130
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Furies (Legends)",
@@ -428,7 +473,8 @@
      10,
      80
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Bloodcrushers",
@@ -441,7 +487,8 @@
      6,
      210
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Burning Chariot",
@@ -450,7 +497,8 @@
      1,
      105
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Hellflayers",
@@ -463,7 +511,8 @@
      2,
      160
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Plague Drones",
@@ -476,7 +525,8 @@
      6,
      200
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Pox Riders (Legends)",
@@ -485,7 +535,8 @@
      3,
      160
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Seekers",
@@ -498,7 +549,8 @@
      10,
      155
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Skull Cannon",
@@ -507,7 +559,8 @@
      1,
      100
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Beasts of Nurgle",
@@ -520,7 +573,8 @@
      2,
      150
     ]
-   ]
+   ],
+   "role": "Beast"
   },
   {
    "name": "Fiends",
@@ -533,7 +587,8 @@
      6,
      180
     ]
-   ]
+   ],
+   "role": "Beast"
   },
   {
    "name": "Flesh Hounds",
@@ -546,7 +601,8 @@
      10,
      150
     ]
-   ]
+   ],
+   "role": "Beast"
   },
   {
    "name": "Plague Toads (Legends)",
@@ -555,7 +611,8 @@
      3,
      120
     ]
-   ]
+   ],
+   "role": "Beast"
   },
   {
    "name": "Screamers",
@@ -568,7 +625,8 @@
      6,
      160
     ]
-   ]
+   ],
+   "role": "Beast"
   },
   {
    "name": "Giant Chaos Spawn (Legends)",
@@ -577,7 +635,8 @@
      1,
      130
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Spined Chaos Beast (Legends)",
@@ -586,7 +645,8 @@
      1,
      145
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Soul Grinder",
@@ -595,7 +655,8 @@
      1,
      180
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Feculent Gnarlmaw",
@@ -604,7 +665,8 @@
      1,
      100
     ]
-   ]
+   ],
+   "role": "Fortification"
   },
   {
    "name": "Skull Altar",
@@ -613,7 +675,8 @@
      1,
      105
     ]
-   ]
+   ],
+   "role": "Fortification"
   }
  ],
  "enhancements": [

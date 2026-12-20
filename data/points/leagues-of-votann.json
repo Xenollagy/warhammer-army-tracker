@@ -11,7 +11,8 @@
      1,
      85
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Buri Aegnirssen",
@@ -20,7 +21,8 @@
      1,
      85
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "ûthar the Destined",
@@ -29,7 +31,8 @@
      1,
      80
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Arkanyst Evaluator",
@@ -38,7 +41,8 @@
      1,
      70
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Brôkhyr Iron-Master",
@@ -47,7 +51,8 @@
      5,
      70
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Einhyr Champion",
@@ -56,7 +61,8 @@
      1,
      65
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Grimnyr",
@@ -65,7 +71,8 @@
      3,
      65
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Kâhl",
@@ -74,7 +81,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Memnyr Strategist",
@@ -83,7 +91,8 @@
      1,
      45
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Hearthkyn Warriors",
@@ -92,7 +101,8 @@
      10,
      90
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Brôkhyr Thunderkyn",
@@ -105,7 +115,8 @@
      6,
      170
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Cthonian Beserks",
@@ -118,7 +129,8 @@
      10,
      180
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Cthonian Earthshakers",
@@ -127,7 +139,8 @@
      2,
      100
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Einhyr Hearthguard",
@@ -140,7 +153,8 @@
      10,
      270
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Hernkyn Yaegirs",
@@ -149,7 +163,8 @@
      10,
      90
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Ironkin Steeljacks with Heavy Volkanite Disintegrators",
@@ -162,7 +177,8 @@
      6,
      170
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Ironkin Steeljacks with Melee Weapons",
@@ -175,7 +191,8 @@
      6,
      150
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Hernkyn Pioneers",
@@ -188,7 +205,8 @@
      6,
      170
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Hekaton Land Fortress",
@@ -197,7 +215,8 @@
      1,
      250
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Kapricus Defenders",
@@ -210,7 +229,8 @@
      2,
      150
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Kapricus Carrier",
@@ -219,7 +239,8 @@
      1,
      70
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   },
   {
    "name": "Sagitaur",
@@ -228,7 +249,8 @@
      1,
      85
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   }
  ],
  "enhancements": [

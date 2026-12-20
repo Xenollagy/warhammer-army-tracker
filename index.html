@@ -293,8 +293,11 @@ $('v-points').innerHTML=h;pBody()}
 function pBody(){const q=nrm(S.pq||'');const U=ptsUnits(S.pfac).filter(u=>!q||nrm(u.name).includes(q)).sort((a,b)=>a.name.localeCompare(b.name));
 const E=ptsEnh(S.pfac).filter(e=>!q||nrm(e.name).includes(q)||nrm(e.detachment).includes(q));
 const det=[...new Set(E.map(e=>e.detachment))].sort();
-let h='<div class="scroll"><table class="stack"><thead><tr><th>Unit</th><th>Sizes and points</th></tr></thead><tbody>'+
-U.map(u=>'<tr><td><b>'+esc(u.name)+'</b></td><td>'+(u.sizes||[]).map(z=>esc(z[0]+(z[0]===1?' model':' models')+': '+z[1]+' pts')).join(' · ')+'</td></tr>').join('')+'</tbody></table></div>';
+const ROLES=['Epic Hero','Character','Battleline','Infantry','Mounted','Vehicle','Dedicated Transport','Monster','Fortification'];const roleOf=u=>ROLES.includes(u.role)?u.role:'Other';
+let h=U.length?'':'<div class="empty">No units match.</div>';
+h+=[...ROLES,'Other'].map(r=>{const G=U.filter(u=>roleOf(u)===r);if(!G.length)return '';
+return '<details class="army" open><summary><span class="aname">'+esc(r)+'</span><span class="mute">'+G.length+' unit'+(G.length===1?'':'s')+'</span></summary><div class="scroll"><table class="stack"><colgroup><col style="width:40%"><col></colgroup><thead><tr><th>Unit</th><th>Sizes and points</th></tr></thead><tbody>'+
+G.map(u=>'<tr><td><b>'+esc(u.name)+'</b></td><td>'+(u.sizes||[]).map(z=>esc(z[0]+(z[0]===1?' model':' models')+': '+z[1]+' pts')).join(' · ')+'</td></tr>').join('')+'</tbody></table></div></details>'}).join('');
 if(det.length)h+='<h3 style="margin:22px 0 8px">Enhancements</h3><div class="grid">'+det.map(dn=>'<div class="card"><h3 style="font-size:16px">'+esc(dn)+'</h3>'+E.filter(e=>e.detachment===dn).map(e=>'<div class="row" style="justify-content:space-between"><span>'+esc(e.name)+'</span><b>'+esc(e.pts)+'</b></div>').join('')+'</div>').join('')+'</div>';
 $('p-body').innerHTML=h}
 

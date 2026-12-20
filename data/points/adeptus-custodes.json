@@ -11,7 +11,8 @@
      1,
      55
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Trajann Valoris",
@@ -20,7 +21,8 @@
      1,
      280
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Valerian (Legends)",
@@ -29,7 +31,8 @@
      1,
      130
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Blade Champion",
@@ -38,7 +41,8 @@
      1,
      165
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Knight-Centura",
@@ -47,7 +51,8 @@
      1,
      55
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Shield-Captain",
@@ -56,7 +61,8 @@
      1,
      180
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Shield-Captain in Allarus Terminator Armour",
@@ -65,7 +71,8 @@
      1,
      175
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Shield-Captain on Dawneagle Jetbike",
@@ -74,7 +81,8 @@
      1,
      205
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Custodian Guard Sodality",
@@ -83,7 +91,8 @@
      3,
      230
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Sentinel Guard Sodality",
@@ -92,7 +101,8 @@
      3,
      230
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Allarus Custodians",
@@ -105,7 +115,8 @@
      3,
      270
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Aquilon Terminators with Solarite Power Gauntlets",
@@ -114,7 +125,8 @@
      3,
      270
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Aquilon Terminators with Solarite Power Talons",
@@ -123,7 +135,8 @@
      3,
      260
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Custodian Guard Sodality with Adrasite Spears (Legends)",
@@ -132,7 +145,8 @@
      3,
      200
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Custodian Guard Sodality with Pyrithite Spears (Legends)",
@@ -141,7 +155,8 @@
      3,
      215
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Custodian Wardens",
@@ -154,7 +169,8 @@
      3,
      285
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Prosecutor Squad",
@@ -175,7 +191,8 @@
      10,
      90
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Sagittarum Custodians Sodality (Legends)",
@@ -184,7 +201,8 @@
      3,
      185
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Venatari with Kinetic Destroyers",
@@ -193,7 +211,8 @@
      3,
      230
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Venatari with Verutum Lances",
@@ -202,7 +221,8 @@
      3,
      270
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Vigilator Squad",
@@ -223,7 +243,8 @@
      10,
      100
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Witchseeker Squad",
@@ -244,7 +265,8 @@
      10,
      110
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Gyrfalcon Jetbike Sodality",
@@ -253,7 +275,8 @@
      2,
      250
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Vertus Praetors",
@@ -266,7 +289,8 @@
      3,
      330
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Ares Gunship",
@@ -275,7 +299,8 @@
      1,
      580
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Caladius Annihilator Grav-tank",
@@ -284,7 +309,8 @@
      1,
      250
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Caladius Grav-tank",
@@ -293,7 +319,8 @@
      1,
      230
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Contemptor-Achillus Dreadnought",
@@ -302,7 +329,8 @@
      1,
      230
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Contemptor-Galatus Dreadnought",
@@ -311,7 +339,8 @@
      1,
      230
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Coronus Grav-carrier",
@@ -320,7 +349,8 @@
      1,
      210
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Orion Assault Dropship",
@@ -329,7 +359,8 @@
      1,
      690
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Pallas Grav-attack",
@@ -338,7 +369,8 @@
      1,
      125
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Telemon Heavy Dreadnought",
@@ -347,7 +379,8 @@
      1,
      290
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Venerable Contemptor Dreadnought (Legends)",
@@ -356,7 +389,8 @@
      1,
      220
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Venerable Land Raider (Legends)",
@@ -365,7 +399,8 @@
      1,
      230
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Anathema Psykana Rhino",
@@ -374,7 +409,8 @@
      1,
      70
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   }
  ],
  "enhancements": [

@@ -11,7 +11,8 @@
      1,
      370
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Chaos Cerastus Knight Atrapos",
@@ -20,7 +21,8 @@
      1,
      385
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Chaos Cerastus Knight Castigator",
@@ -29,7 +31,8 @@
      1,
      370
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Chaos Cerastus Knight Lancer",
@@ -38,7 +41,8 @@
      1,
      385
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Chaos Questoris Knight Magaera",
@@ -47,7 +51,8 @@
      1,
      375
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Chaos Questoris Knight Styrix",
@@ -56,7 +61,8 @@
      1,
      365
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Knight Abominant",
@@ -65,7 +71,8 @@
      1,
      350
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Knight Desecrator",
@@ -74,7 +81,8 @@
      1,
      350
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Knight Despoiler",
@@ -83,7 +91,8 @@
      1,
      360
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Knight Rampager",
@@ -92,7 +101,8 @@
      1,
      350
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Knight Ruinator",
@@ -101,7 +111,8 @@
      1,
      325
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Knight Tyrant",
@@ -110,7 +121,8 @@
      1,
      400
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Chaos Acastus Knight Asterius",
@@ -119,7 +131,8 @@
      1,
      785
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Chaos Acastus Knight Porphyrion",
@@ -128,7 +141,8 @@
      1,
      725
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Chaos Reaver Titan",
@@ -137,7 +151,8 @@
      1,
      2200
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Chaos Warbringer Nemesis Titan",
@@ -146,7 +161,8 @@
      1,
      2600
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Chaos Warhound Titan",
@@ -155,7 +171,8 @@
      1,
      1100
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Chaos Warlord Titan",
@@ -164,7 +181,8 @@
      1,
      3500
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "War Dog Brigand",
@@ -173,7 +191,8 @@
      1,
      135
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "War Dog Executioner",
@@ -182,7 +201,8 @@
      1,
      130
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "War Dog Huntsman",
@@ -191,7 +211,8 @@
      1,
      135
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "War Dog Karnivore",
@@ -200,7 +221,8 @@
      1,
      145
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "War Dog Moirax",
@@ -209,7 +231,8 @@
      1,
      150
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "War Dog Stalker",
@@ -218,7 +241,8 @@
      1,
      135
     ]
-   ]
+   ],
+   "role": "Vehicle"
   }
  ],
  "enhancements": [

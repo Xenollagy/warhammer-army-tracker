@@ -11,7 +11,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Asurmen",
@@ -20,7 +21,8 @@
      1,
      125
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Avatar of Khaine",
@@ -29,7 +31,8 @@
      1,
      250
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Baharroth",
@@ -38,7 +41,8 @@
      1,
      125
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Eldrad Ulthran",
@@ -47,7 +51,8 @@
      1,
      110
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Fuegan",
@@ -56,7 +61,8 @@
      1,
      130
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Illic Nightspear (Legends)",
@@ -65,7 +71,8 @@
      1,
      70
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Irillyth (Legends)",
@@ -74,7 +81,8 @@
      1,
      105
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Jain Zar",
@@ -83,7 +91,8 @@
      1,
      105
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Karandras (Legends)",
@@ -92,7 +101,8 @@
      1,
      90
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Kharseth",
@@ -101,7 +111,8 @@
      1,
      80
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Lhykhis",
@@ -110,7 +121,8 @@
      1,
      135
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Maugan Ra",
@@ -119,7 +131,8 @@
      1,
      90
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Prince Yriel",
@@ -128,7 +141,8 @@
      1,
      95
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Solitaire",
@@ -137,7 +151,8 @@
      1,
      95
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "The Visarch",
@@ -146,7 +161,8 @@
      1,
      80
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "The Yncarne",
@@ -155,7 +171,8 @@
      1,
      230
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Yvraine",
@@ -164,7 +181,8 @@
      1,
      90
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Autarch",
@@ -173,7 +191,8 @@
      1,
      70
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Autarch Skyrunner (Legends)",
@@ -182,7 +201,8 @@
      1,
      90
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Autarch Wayleaper",
@@ -191,7 +211,8 @@
      1,
      70
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Bonesinger (Legends)",
@@ -200,7 +221,8 @@
      1,
      45
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Clanblade",
@@ -209,7 +231,8 @@
      1,
      70
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Death Jester",
@@ -218,7 +241,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Farseer",
@@ -227,7 +251,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Farseer Skyrunner",
@@ -236,7 +261,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Leystalker",
@@ -245,7 +271,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Shadowseer",
@@ -254,7 +281,8 @@
      1,
      50
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Spiritseer",
@@ -263,7 +291,8 @@
      1,
      50
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Stonesinger",
@@ -272,7 +301,8 @@
      1,
      55
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Troupe Master",
@@ -281,7 +311,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Warlock",
@@ -290,7 +321,8 @@
      1,
      40
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Ynnari Archon",
@@ -299,7 +331,8 @@
      1,
      85
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Ynnari Succubus",
@@ -308,7 +341,8 @@
      1,
      45
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Corsair Voidreavers",
@@ -321,7 +355,8 @@
      10,
      110
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Guardian Defenders",
@@ -330,7 +365,8 @@
      11,
      90
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Storm Guardians",
@@ -339,7 +375,8 @@
      11,
      100
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Ynnari Kabalite Warriors",
@@ -348,7 +385,8 @@
      10,
      110
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Ynnari Wyches",
@@ -357,7 +395,8 @@
      10,
      90
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Corsair Reaver Band (Legends)",
@@ -378,7 +417,8 @@
      11,
      275
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Corsair Skyreavers",
@@ -391,7 +431,8 @@
      10,
      140
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Corsair Voidscarred",
@@ -404,7 +445,8 @@
      10,
      125
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "D-Cannon Platform",
@@ -413,7 +455,8 @@
      1,
      110
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Dark Reapers",
@@ -426,7 +469,8 @@
      10,
      200
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Dire Avengers",
@@ -439,7 +483,8 @@
      10,
      140
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Fire Dragons",
@@ -452,7 +497,8 @@
      10,
      240
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Howling Banshees",
@@ -465,7 +511,8 @@
      10,
      165
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Rangers",
@@ -478,7 +525,8 @@
      10,
      110
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Shadow Spectres (Legends)",
@@ -491,7 +539,8 @@
      10,
      230
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Shadow Weaver Platform",
@@ -500,7 +549,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Striking Scorpions",
@@ -513,7 +563,8 @@
      10,
      130
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Swooping Hawks",
@@ -526,7 +577,8 @@
      10,
      190
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Troupe",
@@ -547,7 +599,8 @@
      12,
      180
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Vibro Cannon Platform",
@@ -556,7 +609,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Warlock Conclave",
@@ -569,7 +623,8 @@
      4,
      110
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Warp Spiders",
@@ -582,7 +637,8 @@
      10,
      190
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Wraithblades",
@@ -591,7 +647,8 @@
      5,
      140
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Wraithguard",
@@ -600,7 +657,8 @@
      5,
      145
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Ynnari Incubi",
@@ -613,7 +671,8 @@
      10,
      160
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Corsair Cloud Dancer Band (Legends)",
@@ -634,7 +693,8 @@
      7,
      245
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Dragon Knights",
@@ -647,7 +707,8 @@
      6,
      180
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Shining Spears",
@@ -660,7 +721,8 @@
      6,
      200
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Shroud Runners",
@@ -673,7 +735,8 @@
      6,
      165
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Skyweavers",
@@ -686,7 +749,8 @@
      4,
      160
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Warlock Skyrunners",
@@ -699,7 +763,8 @@
      2,
      90
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Windriders",
@@ -712,7 +777,8 @@
      6,
      170
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Ynnari Reavers",
@@ -725,7 +791,8 @@
      6,
      120
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Phantom Titan",
@@ -734,7 +801,8 @@
      1,
      2100
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Revenant Titan",
@@ -743,7 +811,8 @@
      1,
      1100
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Skathach Wraithknight (Legends)",
@@ -752,7 +821,8 @@
      1,
      490
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Wraithknight",
@@ -761,7 +831,8 @@
      1,
      385
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Wraithknight with Ghostglaive",
@@ -770,7 +841,8 @@
      1,
      380
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Wraithlord",
@@ -779,7 +851,8 @@
      1,
      125
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Wraithseer (Legends)",
@@ -788,7 +861,8 @@
      1,
      160
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Cobra (Legends)",
@@ -797,7 +871,8 @@
      1,
      415
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Crimson Hunter",
@@ -806,7 +881,8 @@
      1,
      145
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Falcon",
@@ -815,7 +891,8 @@
      1,
      130
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Fire Prism",
@@ -824,7 +901,8 @@
      1,
      140
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Firestorm (Legends)",
@@ -833,7 +911,8 @@
      1,
      115
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Hemlock Wraithfighter",
@@ -842,7 +921,8 @@
      1,
      140
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Hornet (Legends)",
@@ -851,7 +931,8 @@
      1,
      100
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Lynx (Legends)",
@@ -860,7 +941,8 @@
      1,
      180
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Night Spinner",
@@ -869,7 +951,8 @@
      1,
      155
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Nightwing (Legends)",
@@ -878,7 +961,8 @@
      1,
      150
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Phoenix (Legends)",
@@ -887,7 +971,8 @@
      1,
      175
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Scorpion (Legends)",
@@ -896,7 +981,8 @@
      1,
      410
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Starfangs",
@@ -909,7 +995,8 @@
      2,
      140
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Vampire Hunter (Legends)",
@@ -918,7 +1005,8 @@
      1,
      460
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Vampire Raider (Legends)",
@@ -927,7 +1015,8 @@
      1,
      430
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Voidweaver",
@@ -936,7 +1025,8 @@
      1,
      105
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Vyper",
@@ -949,7 +1039,8 @@
      2,
      140
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "War Walkers",
@@ -962,7 +1053,8 @@
      2,
      160
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Warp Hunter (Legends)",
@@ -971,7 +1063,8 @@
      1,
      145
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Wasp Assault Walker (Legends)",
@@ -980,7 +1073,8 @@
      1,
      95
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Webway Gate (Legends)",
@@ -989,7 +1083,8 @@
      2,
      105
     ]
-   ]
+   ],
+   "role": "Fortification"
   },
   {
    "name": "Starweaver",
@@ -998,7 +1093,8 @@
      1,
      70
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   },
   {
    "name": "Wave Serpent",
@@ -1007,7 +1103,8 @@
      1,
      115
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   },
   {
    "name": "Ynnari Raider",
@@ -1016,7 +1113,8 @@
      1,
      70
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   },
   {
    "name": "Ynnari Venom",
@@ -1025,7 +1123,8 @@
      1,
      65
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   }
  ],
  "enhancements": [

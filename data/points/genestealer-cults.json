@@ -11,7 +11,8 @@
      1,
      95
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Acolyte Iconward",
@@ -20,7 +21,8 @@
      1,
      50
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Benefictus",
@@ -29,7 +31,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Biophagus",
@@ -38,7 +41,8 @@
      1,
      50
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Clamavus",
@@ -47,7 +51,8 @@
      1,
      50
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Jackal Alphus",
@@ -56,7 +61,8 @@
      1,
      55
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Kelermorph",
@@ -65,7 +71,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Locus",
@@ -74,7 +81,8 @@
      1,
      35
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Magus",
@@ -83,7 +91,8 @@
      1,
      50
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Nexos",
@@ -92,7 +101,8 @@
      1,
      50
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Patriarch",
@@ -101,7 +111,8 @@
      1,
      85
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Primus",
@@ -110,7 +121,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Reductus Saboteur",
@@ -119,7 +131,8 @@
      1,
      70
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Sanctus",
@@ -128,7 +141,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Acolyte Hybrids with Autopistols",
@@ -141,7 +155,8 @@
      10,
      120
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Acolyte Hybrids with Hand Flamers",
@@ -154,7 +169,8 @@
      10,
      140
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Neophyte Hybrids",
@@ -167,7 +183,8 @@
      20,
      135
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Aberrants",
@@ -180,7 +197,8 @@
      10,
      300
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Hybrid Metamorphs",
@@ -193,7 +211,8 @@
      10,
      140
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Purestrain Genestealers",
@@ -206,7 +225,8 @@
      10,
      150
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Atalan Jackals",
@@ -219,7 +239,8 @@
      10,
      150
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Achilles Ridgerunners",
@@ -232,7 +253,8 @@
      2,
      160
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Goliath Rockgrinder",
@@ -241,7 +263,8 @@
      1,
      110
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Tectonic Fragdrill (Legends)",
@@ -250,7 +273,8 @@
      1,
      125
     ]
-   ]
+   ],
+   "role": "Fortification"
   },
   {
    "name": "Goliath Truck",
@@ -259,7 +283,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   }
  ],
  "enhancements": [

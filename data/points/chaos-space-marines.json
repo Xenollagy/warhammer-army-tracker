@@ -11,7 +11,8 @@
      1,
      300
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Cypher",
@@ -20,7 +21,8 @@
      1,
      90
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Fabius Bile",
@@ -29,7 +31,8 @@
      2,
      110
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Haarken Worldclaimer",
@@ -38,7 +41,8 @@
      1,
      85
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Huron Blackheart",
@@ -47,7 +51,8 @@
      1,
      135
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Kravek Morne",
@@ -56,7 +61,8 @@
      1,
      130
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Masters of the Maelstrom",
@@ -65,7 +71,8 @@
      5,
      140
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Vashtorr the Arkifane",
@@ -74,7 +81,8 @@
      1,
      220
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Chaos Lord",
@@ -83,7 +91,8 @@
      1,
      95
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Chaos Lord in Terminator Armour",
@@ -92,7 +101,8 @@
      1,
      90
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Chaos Lord on Bike (Legends)",
@@ -101,7 +111,8 @@
      1,
      95
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Chaos Lord on Disc of Tzeentch (Legends)",
@@ -110,7 +121,8 @@
      1,
      100
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Chaos Lord on Juggernaut (Legends)",
@@ -119,7 +131,8 @@
      1,
      115
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Chaos Lord on Palanquin of Nurgle (Legends)",
@@ -128,7 +141,8 @@
      1,
      90
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Chaos Lord on Steed of Slaanesh (Legends)",
@@ -137,7 +151,8 @@
      1,
      100
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Chaos Lord with Jump Pack",
@@ -146,7 +161,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Cultist Firebrand",
@@ -155,7 +171,8 @@
      1,
      45
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Dark Apostle",
@@ -164,7 +181,8 @@
      3,
      70
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Dark Commune",
@@ -173,7 +191,8 @@
      5,
      90
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Exalted Champion (Legends)",
@@ -182,7 +201,8 @@
      1,
      70
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Heretic Astartes Daemon Prince",
@@ -191,7 +211,8 @@
      1,
      155
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Heretic Astartes Daemon Prince with Wings",
@@ -200,7 +221,8 @@
      1,
      170
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Lord Discordant on Helstalker",
@@ -209,7 +231,8 @@
      1,
      155
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Master of Executions",
@@ -218,7 +241,8 @@
      1,
      65
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Master of Possession",
@@ -227,7 +251,8 @@
      1,
      65
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Red Corsairs Reave-Captain",
@@ -236,7 +261,8 @@
      1,
      65
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Renegade Enforcer (Legends)",
@@ -245,7 +271,8 @@
      1,
      65
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Rogue Psyker (Legends)",
@@ -254,7 +281,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Sorcerer",
@@ -263,7 +291,8 @@
      1,
      65
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Sorcerer in Terminator Armour",
@@ -272,7 +301,8 @@
      1,
      85
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Sorcerer on Bike (Legends)",
@@ -281,7 +311,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Sorcerer on Disc of Tzeentch (Legends)",
@@ -290,7 +321,8 @@
      1,
      80
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Sorcerer on Palanquin of Nurgle (Legends)",
@@ -299,7 +331,8 @@
      1,
      80
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Sorcerer on Steed of Slaanesh (Legends)",
@@ -308,7 +341,8 @@
      1,
      85
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Traitor Enforcer",
@@ -317,7 +351,8 @@
      2,
      70
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Warpsmith",
@@ -326,7 +361,8 @@
      1,
      65
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Cultist Mob",
@@ -339,7 +375,8 @@
      20,
      90
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Cultist Mob with Firearms (Legends)",
@@ -352,7 +389,8 @@
      20,
      100
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Khorne Berzerkers",
@@ -365,7 +403,8 @@
      20,
      340
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Legionaries",
@@ -378,7 +417,8 @@
      10,
      165
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Plague Marines",
@@ -395,7 +435,8 @@
      10,
      190
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Rubric Marines",
@@ -408,7 +449,8 @@
      10,
      190
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Accursed Cultists",
@@ -421,7 +463,8 @@
      16,
      185
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Chaos Terminator Squad",
@@ -434,7 +477,8 @@
      10,
      390
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Chosen",
@@ -447,7 +491,8 @@
      10,
      260
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Fellgor Beastmen",
@@ -456,7 +501,8 @@
      10,
      60
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Gellerpox Infected (Legends)",
@@ -465,7 +511,8 @@
      7,
      125
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Havocs",
@@ -474,7 +521,8 @@
      5,
      125
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Mutilators",
@@ -483,7 +531,8 @@
      3,
      165
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Negavolt Cultists (Legends)",
@@ -492,7 +541,8 @@
      4,
      55
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Nemesis Claw",
@@ -505,7 +555,8 @@
      10,
      190
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Noise Marines",
@@ -514,7 +565,8 @@
      6,
      150
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Obliterators",
@@ -523,7 +575,8 @@
      2,
      150
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Possessed",
@@ -536,7 +589,8 @@
      10,
      260
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Raptors",
@@ -549,7 +603,8 @@
      10,
      210
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Red Corsairs Raiders",
@@ -562,7 +617,8 @@
      10,
      200
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Renegade Heavy Weapons Squad (Legends)",
@@ -571,7 +627,8 @@
      3,
      75
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Renegade Ogryn Brutes (Legends)",
@@ -580,7 +637,8 @@
      3,
      95
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Renegade Plague Ogryns (Legends)",
@@ -589,7 +647,8 @@
      3,
      95
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Traitor Guardsmen Squad",
@@ -598,7 +657,8 @@
      10,
      65
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Warp Talons",
@@ -611,7 +671,8 @@
      10,
      290
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Chaos Bikers",
@@ -624,7 +685,8 @@
      6,
      150
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Chaos Spawn",
@@ -633,7 +695,8 @@
      2,
      60
     ]
-   ]
+   ],
+   "role": "Beast"
   },
   {
    "name": "Renegade Ogryn Beast Handler (Legends)",
@@ -646,7 +709,8 @@
      7,
      70
     ]
-   ]
+   ],
+   "role": "Beast"
   },
   {
    "name": "Blood Slaughterer (Legends)",
@@ -655,7 +719,8 @@
      1,
      160
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Cerberus (Legends)",
@@ -664,7 +729,8 @@
      1,
      270
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Chaos Deimos Predator (Legends)",
@@ -673,7 +739,8 @@
      1,
      115
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Chaos Land Raider",
@@ -682,7 +749,8 @@
      1,
      220
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Chaos Predator Annihilator",
@@ -691,7 +759,8 @@
      1,
      130
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Chaos Predator Destructor",
@@ -700,7 +769,8 @@
      1,
      135
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Chaos Thunderhawk (Legends)",
@@ -709,7 +779,8 @@
      1,
      840
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Chaos Vindicator",
@@ -718,7 +789,8 @@
      1,
      170
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Decimator (Legends)",
@@ -727,7 +799,8 @@
      1,
      165
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Defiler",
@@ -736,7 +809,8 @@
      1,
      300
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Deredeo Dreadnought (Legends)",
@@ -745,7 +819,8 @@
      1,
      160
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Dreadclaw Drop Pod (Legends)",
@@ -754,7 +829,8 @@
      1,
      115
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Falchion (Legends)",
@@ -763,7 +839,8 @@
      1,
      420
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Fellblade (Legends)",
@@ -772,7 +849,8 @@
      1,
      480
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Fire Raptor Gunship (Legends)",
@@ -781,7 +859,8 @@
      1,
      290
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Forgefiend",
@@ -790,7 +869,8 @@
      1,
      155
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Greater Blight Drone (Legends)",
@@ -799,7 +879,8 @@
      1,
      150
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Greater Brass Scorpion (Legends)",
@@ -808,7 +889,8 @@
      1,
      500
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Helbrute",
@@ -817,7 +899,8 @@
      1,
      125
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Heldrake",
@@ -826,7 +909,8 @@
      1,
      155
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Hell Blade (Legends)",
@@ -835,7 +919,8 @@
      1,
      115
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Hell Talon (Legends)",
@@ -844,7 +929,8 @@
      1,
      140
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Kharybdis Assault Claw (Legends)",
@@ -853,7 +939,8 @@
      1,
      300
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Khorne Lord of Skulls",
@@ -862,7 +949,8 @@
      1,
      450
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Kratos (Legends)",
@@ -871,7 +959,8 @@
      1,
      240
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Kytan Ravager (Legends)",
@@ -880,7 +969,8 @@
      1,
      400
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Land Raider Achilles (Legends)",
@@ -889,7 +979,8 @@
      1,
      230
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Land Raider Proteus (Legends)",
@@ -898,7 +989,8 @@
      1,
      220
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Leviathan Dreadnought (Legends)",
@@ -907,7 +999,8 @@
      1,
      160
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Mastodon (Legends)",
@@ -916,7 +1009,8 @@
      1,
      540
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Maulerfiend",
@@ -925,7 +1019,8 @@
      1,
      125
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Rapier Carrier (Legends)",
@@ -934,7 +1029,8 @@
      1,
      90
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Relic Contemptor Dreadnought (Legends)",
@@ -943,7 +1039,8 @@
      1,
      140
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Sicaran Battle Tank (Legends)",
@@ -952,7 +1049,8 @@
      1,
      180
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Sicaran Punisher (Legends)",
@@ -961,7 +1059,8 @@
      1,
      160
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Sicaran Venator (Legends)",
@@ -970,7 +1069,8 @@
      1,
      180
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Sokar-Pattern Stormbird (Legends)",
@@ -979,7 +1079,8 @@
      1,
      900
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Spartan (Legends)",
@@ -988,7 +1089,8 @@
      1,
      300
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Storm Eagle Gunship (Legends)",
@@ -997,7 +1099,8 @@
      1,
      250
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Terrax-Pattern Termite (Legends)",
@@ -1006,7 +1109,8 @@
      1,
      200
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Typhon (Legends)",
@@ -1015,7 +1119,8 @@
      1,
      320
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Venomcrawler",
@@ -1024,7 +1129,8 @@
      1,
      120
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Whirlwind Scorpius (Legends)",
@@ -1033,7 +1139,8 @@
      1,
      115
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Xiphon Interceptor (Legends)",
@@ -1042,7 +1149,8 @@
      1,
      115
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Mutoid Vermin (Legends)",
@@ -1051,7 +1159,8 @@
      16,
      85
     ]
-   ]
+   ],
+   "role": "Swarm"
   },
   {
    "name": "Noctilith Crown",
@@ -1060,7 +1169,8 @@
      1,
      125
     ]
-   ]
+   ],
+   "role": "Fortification"
   },
   {
    "name": "Chaos Rhino",
@@ -1069,7 +1179,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   }
  ],
  "enhancements": [

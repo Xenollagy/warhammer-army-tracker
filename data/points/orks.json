@@ -11,7 +11,8 @@
      1,
      80
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Boss Zagstruk (Legends)",
@@ -20,7 +21,8 @@
      1,
      90
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Da Red Gobbo (Legends)",
@@ -29,7 +31,8 @@
      1,
      40
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Da Red Gobbo's Squigmobile (Legends)",
@@ -38,7 +41,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Ghazghkull Thraka",
@@ -47,7 +51,8 @@
      1,
      290
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Kaptin Badrukk (Legends)",
@@ -56,7 +61,8 @@
      1,
      80
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Mad Dok Grotsnik (Legends)",
@@ -65,7 +71,8 @@
      1,
      65
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Mozrog Skragbad",
@@ -74,7 +81,8 @@
      1,
      170
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Nazdreg",
@@ -83,7 +91,8 @@
      1,
      175
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Ufthak Blackhawk (Legends)",
@@ -92,7 +101,8 @@
      1,
      70
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Wazdakka Gutsmek",
@@ -101,7 +111,8 @@
      1,
      200
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Zodgrod Wortsnagga",
@@ -110,7 +121,8 @@
      1,
      50
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Bannernob",
@@ -119,7 +131,8 @@
      1,
      25
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Beastboss",
@@ -128,7 +141,8 @@
      1,
      85
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Beastboss on Squigosaur",
@@ -137,7 +151,8 @@
      1,
      140
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Big Mek",
@@ -146,7 +161,8 @@
      1,
      100
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Big Mek Dakkarig",
@@ -155,7 +171,8 @@
      1,
      165
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Big Mek in Mega Armour",
@@ -164,7 +181,8 @@
      1,
      90
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Big Mek on Warbike (Legends)",
@@ -173,7 +191,8 @@
      1,
      105
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Big Mek with Kustom Force Field (Legends)",
@@ -182,7 +201,8 @@
      1,
      55
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Big Mek with Shokk Attack Gun",
@@ -191,7 +211,8 @@
      1,
      110
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Bigboss",
@@ -200,7 +221,8 @@
      1,
      50
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Deffkilla Wartrike",
@@ -209,7 +231,8 @@
      1,
      80
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Mek",
@@ -218,7 +241,8 @@
      1,
      65
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Painboss",
@@ -227,7 +251,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Painboy",
@@ -236,7 +261,8 @@
      1,
      45
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Painboy on Warbike (Legends)",
@@ -245,7 +271,8 @@
      1,
      85
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Runtherd",
@@ -254,7 +281,8 @@
      1,
      10
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Warboss",
@@ -263,7 +291,8 @@
      1,
      100
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Warboss in Mega Armour",
@@ -272,7 +301,8 @@
      1,
      115
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Warboss on Warbike (Legends)",
@@ -281,7 +311,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Weirdboy",
@@ -290,7 +321,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Beast Snagga Boyz",
@@ -303,7 +335,8 @@
      20,
      160
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Boyz",
@@ -316,7 +349,8 @@
      20,
      170
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Breaka Boyz",
@@ -325,7 +359,8 @@
      6,
      110
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Burna Boyz (Legends)",
@@ -338,7 +373,8 @@
      10,
      120
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Flash Gitz",
@@ -351,7 +387,8 @@
      10,
      220
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Gretchin",
@@ -364,7 +401,8 @@
      20,
      90
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Kommandos",
@@ -373,7 +411,8 @@
      10,
      115
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Lootas (Legends)",
@@ -386,7 +425,8 @@
      10,
      100
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Meganobz",
@@ -407,7 +447,8 @@
      6,
      210
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Nobz",
@@ -420,7 +461,8 @@
      10,
      220
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Stormboyz",
@@ -433,7 +475,8 @@
      10,
      130
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Tankbustas",
@@ -442,7 +485,8 @@
      6,
      170
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Deffkoptas",
@@ -455,7 +499,8 @@
      6,
      170
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Grot Bomm Launcha (Legends)",
@@ -464,7 +509,8 @@
      1,
      50
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Nobz on Warbikes (Legends)",
@@ -473,7 +519,8 @@
      3,
      125
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Skorchas (Legends)",
@@ -486,7 +533,8 @@
      2,
      90
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Squighog Boyz",
@@ -499,7 +547,8 @@
      8,
      240
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Warbikers",
@@ -512,7 +561,8 @@
      6,
      140
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Wartrakks",
@@ -525,7 +575,8 @@
      2,
      130
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Gargantuan Squiggoth",
@@ -534,7 +585,8 @@
      1,
      500
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Hunta Rig",
@@ -543,7 +595,8 @@
      1,
      165
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Kill Rig",
@@ -552,7 +605,8 @@
      1,
      185
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Squiggoth (Legends)",
@@ -561,7 +615,8 @@
      1,
      150
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Attack Fighta (Legends)",
@@ -570,7 +625,8 @@
      1,
      100
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Battlewagon",
@@ -579,7 +635,8 @@
      1,
      170
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Big Gunz (Legends)",
@@ -592,7 +649,8 @@
      2,
      40
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Big Trakk (Legends)",
@@ -601,7 +659,8 @@
      1,
      90
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Blitza-Bommer",
@@ -610,7 +669,8 @@
      1,
      115
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Burna-Bommer",
@@ -619,7 +679,8 @@
      1,
      125
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Chinork Warkopta (Legends)",
@@ -628,7 +689,8 @@
      1,
      105
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Dakkajet",
@@ -637,7 +699,8 @@
      1,
      125
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Deff Dread",
@@ -646,7 +709,8 @@
      1,
      130
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Deff Rolla Battle Fortress (Legends)",
@@ -655,7 +719,8 @@
      1,
      250
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Deffkoptas with Big Shootas (Legends)",
@@ -664,7 +729,8 @@
      3,
      130
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Fighta-Bommer (Legends)",
@@ -673,7 +739,8 @@
      1,
      100
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Gorkanaut",
@@ -682,7 +749,8 @@
      1,
      305
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Grot Mega-Tank (Legends)",
@@ -691,7 +759,8 @@
      1,
      110
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Grot Tanks (Legends)",
@@ -704,7 +773,8 @@
      8,
      310
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Gunwagon",
@@ -713,7 +783,8 @@
      1,
      150
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Kannonwagon (Legends)",
@@ -722,7 +793,8 @@
      1,
      115
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Kill Krusha (Legends)",
@@ -731,7 +803,8 @@
      1,
      230
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Kill Tank (Legends)",
@@ -740,7 +813,8 @@
      1,
      300
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Killa Kans",
@@ -753,7 +827,8 @@
      6,
      285
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Lifta Wagon (Legends)",
@@ -762,7 +837,8 @@
      1,
      135
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Mega Dread (Legends)",
@@ -771,7 +847,8 @@
      1,
      225
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Mek Gunz",
@@ -788,7 +865,8 @@
      3,
      165
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Meka-Dread (Legends)",
@@ -797,7 +875,8 @@
      1,
      210
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Morkanaut",
@@ -806,7 +885,8 @@
      1,
      325
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Rukkatrukk Squigbuggies",
@@ -819,7 +899,8 @@
      2,
      160
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Stompa",
@@ -828,7 +909,8 @@
      1,
      700
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Warbuggies",
@@ -841,7 +923,8 @@
      2,
      130
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Wazbom Blastajet",
@@ -850,7 +933,8 @@
      1,
      215
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Big'ed Bossbunka",
@@ -859,7 +943,8 @@
      1,
      135
     ]
-   ]
+   ],
+   "role": "Fortification"
   },
   {
    "name": "Mekboy Workshop (Legends)",
@@ -868,7 +953,8 @@
      1,
      80
     ]
-   ]
+   ],
+   "role": "Fortification"
   },
   {
    "name": "Trukk",
@@ -877,7 +963,8 @@
      1,
      70
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   }
  ],
  "enhancements": [

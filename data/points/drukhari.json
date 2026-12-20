@@ -11,7 +11,8 @@
      1,
      80
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Lady Malys",
@@ -20,7 +21,8 @@
      1,
      100
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Lelith Hesperax",
@@ -29,7 +31,8 @@
      1,
      80
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Urien Rakarth (Legends)",
@@ -38,7 +41,8 @@
      1,
      80
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Archon",
@@ -47,7 +51,8 @@
      1,
      80
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Beastmaster (Legends)",
@@ -56,7 +61,8 @@
      7,
      135
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Haemonculus",
@@ -65,7 +71,8 @@
      1,
      50
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Succubus",
@@ -74,7 +81,8 @@
      1,
      50
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Kabalite Warriors",
@@ -83,7 +91,8 @@
      10,
      100
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Wracks",
@@ -100,7 +109,8 @@
      10,
      110
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Wyches",
@@ -109,7 +119,8 @@
      10,
      90
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Court of the Archon (Legends)",
@@ -118,7 +129,8 @@
      4,
      95
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Grotesques (Legends)",
@@ -131,7 +143,8 @@
      6,
      170
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Hand of the Archon",
@@ -140,7 +153,8 @@
      10,
      110
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Incubi",
@@ -153,7 +167,8 @@
      10,
      180
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Mandrakes",
@@ -166,7 +181,8 @@
      10,
      150
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Scourges with Heavy Weapons",
@@ -175,7 +191,8 @@
      5,
      110
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Scourges with Shardcarbines",
@@ -184,7 +201,8 @@
      5,
      70
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Hellions",
@@ -197,7 +215,8 @@
      10,
      180
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Reavers",
@@ -210,7 +229,8 @@
      6,
      150
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Cronos",
@@ -223,7 +243,8 @@
      2,
      100
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Talos",
@@ -236,7 +257,8 @@
      2,
      140
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "Ravager",
@@ -245,7 +267,8 @@
      1,
      110
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Raven Strike Fighter (Legends)",
@@ -254,7 +277,8 @@
      1,
      170
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Razorwing Jetfighter",
@@ -263,7 +287,8 @@
      1,
      155
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Reaper (Legends)",
@@ -272,7 +297,8 @@
      1,
      115
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Tantalus (Legends)",
@@ -281,7 +307,8 @@
      1,
      230
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Voidraven Bomber",
@@ -290,7 +317,8 @@
      1,
      225
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Raider",
@@ -299,7 +327,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   },
   {
    "name": "Venom",
@@ -308,7 +337,8 @@
      1,
      65
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   }
  ],
  "enhancements": [

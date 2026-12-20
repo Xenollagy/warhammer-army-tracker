@@ -11,7 +11,8 @@
      1,
      90
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Culexus Assassin",
@@ -20,7 +21,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Eversor Assassin",
@@ -29,7 +31,8 @@
      1,
      90
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Inquisitor Coteaz",
@@ -38,7 +41,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Inquisitor Draxus",
@@ -47,7 +51,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Inquisitor Eisenhorn (Legends)",
@@ -56,7 +61,8 @@
      1,
      65
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Inquisitor Greyfax",
@@ -65,7 +71,8 @@
      1,
      65
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Inquisitor Karamazov (Legends)",
@@ -74,7 +81,8 @@
      1,
      140
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Inquisitor Kroyle",
@@ -83,7 +91,8 @@
      1,
      100
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Inquisitor Ostromandeus (Legends)",
@@ -92,7 +101,8 @@
      2,
      65
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Janus Draik (Legends)",
@@ -101,7 +111,8 @@
      1,
      40
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Kill Team Cassius (Legends)",
@@ -110,7 +121,8 @@
      11,
      220
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Neyam Shai Murad (Legends)",
@@ -119,7 +131,8 @@
      1,
      40
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "UR-025 (Legends)",
@@ -128,7 +141,8 @@
      1,
      55
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Vindicare Assassin",
@@ -137,7 +151,8 @@
      1,
      100
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Watch Captain Artemis",
@@ -146,7 +161,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Inquisitor",
@@ -155,7 +171,8 @@
      1,
      55
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Inquisitor in Terminator Armour (Legends)",
@@ -164,7 +181,8 @@
      1,
      70
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Jokaero Weaponsmith (Legends)",
@@ -173,7 +191,8 @@
      1,
      30
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Ministorum Priest",
@@ -182,7 +201,8 @@
      1,
      40
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Navigator",
@@ -191,7 +211,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Rogue Trader Entourage",
@@ -200,7 +221,8 @@
      4,
      75
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Watch Master",
@@ -209,7 +231,8 @@
      1,
      105
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Aquila Kill Team",
@@ -222,7 +245,8 @@
      10,
      210
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Deathwatch Kill Team",
@@ -235,7 +259,8 @@
      10,
      220
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Imperial Navy Breachers",
@@ -244,7 +269,8 @@
      10,
      80
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Vigilant Squad",
@@ -253,7 +279,8 @@
      11,
      75
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Daemonhost (Legends)",
@@ -266,7 +293,8 @@
      2,
      80
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Damned Legionnaires (Legends)",
@@ -279,7 +307,8 @@
      10,
      180
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Deathwatch Terminator Squad (Legends)",
@@ -292,7 +321,8 @@
      10,
      420
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Exaction Squad",
@@ -301,7 +331,8 @@
      11,
      80
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Fortis Kill Team (Legends)",
@@ -314,7 +345,8 @@
      10,
      200
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Grey Knights Terminator Squad",
@@ -323,7 +355,8 @@
      5,
      175
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Indomitor Kill Team (Legends)",
@@ -336,7 +369,8 @@
      10,
      240
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Inquisitorial Agents",
@@ -349,7 +383,8 @@
      12,
      100
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Proteus Kill Team (Legends)",
@@ -362,7 +397,8 @@
      10,
      320
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Sanctifiers",
@@ -371,7 +407,8 @@
      9,
      100
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Sisters of Battle Squad",
@@ -380,7 +417,8 @@
      10,
      90
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Spectrus Kill Team (Legends)",
@@ -393,7 +431,8 @@
      10,
      180
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Subductor Squad",
@@ -402,7 +441,8 @@
      11,
      85
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Voidsmen-At-Arms",
@@ -411,7 +451,8 @@
      6,
      50
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Veteran Bike Squad (Legends)",
@@ -424,7 +465,8 @@
      6,
      140
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Corvus Blackstar",
@@ -433,7 +475,8 @@
      1,
      180
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Imperial Rhino",
@@ -442,7 +485,8 @@
      1,
      65
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   },
   {
    "name": "Inquisitorial Chimera",
@@ -451,7 +495,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   },
   {
    "name": "Sisters of Battle Immolator",
@@ -460,7 +505,8 @@
      1,
      100
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   }
  ],
  "enhancements": [

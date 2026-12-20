@@ -11,7 +11,8 @@
      1,
      315
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Lucius the Eternal",
@@ -20,7 +21,8 @@
      1,
      130
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Shalaxi Helbane",
@@ -29,7 +31,8 @@
      1,
      315
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Daemon Prince of Slaanesh",
@@ -38,7 +41,8 @@
      1,
      165
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Daemon Prince of Slaanesh with Wings",
@@ -47,7 +51,8 @@
      1,
      190
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Keeper of Secrets",
@@ -56,7 +61,8 @@
      1,
      265
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Lord Exultant",
@@ -65,7 +71,8 @@
      1,
      95
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Lord Kakophonist",
@@ -74,7 +81,8 @@
      1,
      70
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Sorcerer",
@@ -83,7 +91,8 @@
      1,
      55
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Daemonettes",
@@ -92,7 +101,8 @@
      10,
      90
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Infractors",
@@ -105,7 +115,8 @@
      10,
      175
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Tormentors",
@@ -118,7 +129,8 @@
      10,
      170
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Chaos Terminators",
@@ -127,7 +139,8 @@
      5,
      155
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Flawless Blades",
@@ -140,7 +153,8 @@
      6,
      190
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Noise Marines",
@@ -149,7 +163,8 @@
      6,
      150
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Seekers",
@@ -162,7 +177,8 @@
      10,
      155
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Chaos Spawn",
@@ -171,7 +187,8 @@
      2,
      70
     ]
-   ]
+   ],
+   "role": "Beast"
   },
   {
    "name": "Fiends",
@@ -184,7 +201,8 @@
      6,
      180
     ]
-   ]
+   ],
+   "role": "Beast"
   },
   {
    "name": "Chaos Land Raider",
@@ -193,7 +211,8 @@
      1,
      210
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Defiler",
@@ -202,7 +221,8 @@
      1,
      300
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Heldrake",
@@ -211,7 +231,8 @@
      1,
      155
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Maulerfiend",
@@ -220,7 +241,8 @@
      1,
      120
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Chaos Rhino",
@@ -229,7 +251,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   }
  ],
  "enhancements": [

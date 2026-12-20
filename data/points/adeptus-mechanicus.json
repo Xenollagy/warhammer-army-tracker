@@ -11,7 +11,8 @@
      1,
      245
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Thulia Ghuld",
@@ -20,7 +21,8 @@
      1,
      205
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "X-101 (Legends)",
@@ -29,7 +31,8 @@
      1,
      40
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Cybernetica Datasmith",
@@ -38,7 +41,8 @@
      1,
      20
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Skitarii Marshal",
@@ -47,7 +51,8 @@
      1,
      30
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Sydonian Skatros",
@@ -56,7 +61,8 @@
      1,
      45
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Tech-Priest Dominus",
@@ -65,7 +71,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Tech-Priest Enginseer",
@@ -74,7 +81,8 @@
      1,
      65
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Tech-Priest Manipulus",
@@ -83,7 +91,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Technoarcheologist",
@@ -92,7 +101,8 @@
      1,
      45
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Skitarii Rangers",
@@ -101,7 +111,8 @@
      10,
      85
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Skitarii Vanguard",
@@ -110,7 +121,8 @@
      10,
      80
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Corpuscarii Electro-Priests",
@@ -123,7 +135,8 @@
      10,
      100
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Fulgurite Electro-Priests",
@@ -136,7 +149,8 @@
      10,
      110
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Hastarii Exterminators",
@@ -145,7 +159,8 @@
      5,
      90
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Hastarii Fusiliers",
@@ -154,7 +169,8 @@
      5,
      105
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Kataphron Breachers",
@@ -167,7 +183,8 @@
      6,
      260
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Kataphron Destroyers",
@@ -180,7 +197,8 @@
      6,
      200
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Pteraxii Skystalkers",
@@ -193,7 +211,8 @@
      10,
      150
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Pteraxii Sterylizors",
@@ -206,7 +225,8 @@
      10,
      150
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Secutarii Hoplites (Legends)",
@@ -219,7 +239,8 @@
      10,
      130
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Secutarii Peltasts (Legends)",
@@ -232,7 +253,8 @@
      10,
      100
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Servitor Battleclade",
@@ -241,7 +263,8 @@
      9,
      75
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Sicarian Infiltrators",
@@ -254,7 +277,8 @@
      10,
      155
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Sicarian Ruststalkers",
@@ -267,7 +291,8 @@
      10,
      160
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Serberys Raiders",
@@ -280,7 +305,8 @@
      6,
      105
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Serberys Sulphurhounds",
@@ -293,7 +319,8 @@
      6,
      95
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Archaeopter Fusilave",
@@ -302,7 +329,8 @@
      1,
      160
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Archaeopter Stratoraptor",
@@ -311,7 +339,8 @@
      1,
      185
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Archaeopter Transvector",
@@ -320,7 +349,8 @@
      1,
      145
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Ironstrider Ballistarii",
@@ -337,7 +367,8 @@
      3,
      265
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Kastelan Robots",
@@ -350,7 +381,8 @@
      4,
      320
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Onager Dunecrawler",
@@ -359,7 +391,8 @@
      1,
      160
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Skorpius Disintegrator",
@@ -368,7 +401,8 @@
      1,
      170
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Sydonian Dragoons with Radium Jezzails",
@@ -385,7 +419,8 @@
      3,
      130
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Sydonian Dragoons with Taser Lances",
@@ -402,7 +437,8 @@
      3,
      170
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Terrax-Pattern Termite (Legends)",
@@ -411,7 +447,8 @@
      1,
      200
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Skorpius Dunerider",
@@ -420,7 +457,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   }
  ],
  "enhancements": [

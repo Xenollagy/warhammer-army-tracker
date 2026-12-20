@@ -11,7 +11,8 @@
      1,
      250
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Chaplain Grimaldus",
@@ -20,7 +21,8 @@
      4,
      110
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Ferren Areios (Legends)",
@@ -29,7 +31,8 @@
      1,
      80
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "High Marshal Helbrecht",
@@ -38,7 +41,8 @@
      1,
      115
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Ancient",
@@ -47,7 +51,8 @@
      1,
      40
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Ancient in Terminator Armour",
@@ -56,7 +61,8 @@
      1,
      95
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Ancient on Bike (Legends)",
@@ -65,7 +71,8 @@
      1,
      90
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Apothecary",
@@ -74,7 +81,8 @@
      1,
      45
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Apothecary Biologis",
@@ -83,7 +91,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Apothecary on Bike (Legends)",
@@ -92,7 +101,8 @@
      1,
      65
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Bladeguard Ancient",
@@ -101,7 +111,8 @@
      1,
      70
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Captain",
@@ -110,7 +121,8 @@
      1,
      90
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Captain in Gravis Armour",
@@ -119,7 +131,8 @@
      1,
      90
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Captain in Phobos Armour",
@@ -128,7 +141,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Captain in Terminator Armour",
@@ -137,7 +151,8 @@
      1,
      90
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Captain on Bike",
@@ -146,7 +161,8 @@
      1,
      110
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Captain with Jump Pack",
@@ -155,7 +171,8 @@
      1,
      90
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Castellan",
@@ -164,7 +181,8 @@
      1,
      65
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Chaplain",
@@ -173,7 +191,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Chaplain in Terminator Armour",
@@ -182,7 +201,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Chaplain on Bike",
@@ -191,7 +211,8 @@
      1,
      85
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Chaplain with Jump Pack",
@@ -200,7 +221,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Company Champion on Bike (Legends)",
@@ -209,7 +231,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Crusade Ancient",
@@ -218,7 +241,8 @@
      1,
      45
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Emperor's Champion",
@@ -227,7 +251,8 @@
      1,
      100
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Execrator",
@@ -236,7 +261,8 @@
      1,
      65
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Imperial Space Marine (Legends)",
@@ -245,7 +271,8 @@
      1,
      40
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Judiciar",
@@ -254,7 +281,8 @@
      1,
      50
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Lieutenant",
@@ -263,7 +291,8 @@
      1,
      50
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Lieutenant in Phobos Armour",
@@ -272,7 +301,8 @@
      1,
      40
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Lieutenant in Reiver Armour (Legends)",
@@ -281,7 +311,8 @@
      1,
      45
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Lieutenant with Combi-Weapon",
@@ -290,7 +321,8 @@
      1,
      85
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Marshal",
@@ -299,7 +331,8 @@
      1,
      80
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Primaris Company Champion (Legends)",
@@ -308,7 +341,8 @@
      1,
      55
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Techmarine",
@@ -317,7 +351,8 @@
      1,
      55
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Techmarine on Bike (Legends)",
@@ -326,7 +361,8 @@
      1,
      110
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Assault Intercessor Squad",
@@ -339,7 +375,8 @@
      10,
      160
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Crusader Squad",
@@ -352,7 +389,8 @@
      20,
      305
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Heavy Intercessor Squad",
@@ -365,7 +403,8 @@
      10,
      230
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Intercessor Squad",
@@ -378,7 +417,8 @@
      10,
      150
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Tactical Squad (Legends)",
@@ -387,7 +427,8 @@
      10,
      140
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Aggressor Squad",
@@ -400,7 +441,8 @@
      6,
      190
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Assault Intercessors with Jump Packs",
@@ -413,7 +455,8 @@
      10,
      180
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Assault Squad (Legends)",
@@ -426,7 +469,8 @@
      10,
      190
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Assault Squad with Jump Packs (Legends)",
@@ -439,7 +483,8 @@
      10,
      230
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Astartes Servitors (Legends)",
@@ -448,7 +493,8 @@
      4,
      55
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Bladeguard Veteran Squad",
@@ -461,7 +507,8 @@
      6,
      190
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Centurion Assault Squad (Legends)",
@@ -474,7 +521,8 @@
      6,
      300
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Centurion Devastator Squad (Legends)",
@@ -487,7 +535,8 @@
      6,
      350
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Command Squad (Legends)",
@@ -496,7 +545,8 @@
      5,
      165
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Company Heroes",
@@ -505,7 +555,8 @@
      4,
      135
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Damned Legionnaires",
@@ -514,7 +565,8 @@
      10,
      165
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Desolation Squad",
@@ -523,7 +575,8 @@
      5,
      140
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Devastator Squad (Legends)",
@@ -536,7 +589,8 @@
      10,
      200
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Eliminator Squad",
@@ -545,7 +599,8 @@
      3,
      85
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Eradicator Squad with Heavy Bolters",
@@ -558,7 +613,8 @@
      6,
      215
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Eradicator Squad with Melta Rifles",
@@ -571,7 +627,8 @@
      6,
      200
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Hellblaster Squad",
@@ -584,7 +641,8 @@
      10,
      230
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Inceptor Squad",
@@ -597,7 +655,8 @@
      6,
      260
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Incursor Squad",
@@ -610,7 +669,8 @@
      10,
      170
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Infernus Squad",
@@ -623,7 +683,8 @@
      10,
      190
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Infiltrator Squad",
@@ -636,7 +697,8 @@
      10,
      150
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Reiver Squad",
@@ -649,7 +711,8 @@
      10,
      165
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Relic Terminator Squad (Legends)",
@@ -662,7 +725,8 @@
      10,
      400
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Scout Sniper Squad (Legends)",
@@ -675,7 +739,8 @@
      10,
      150
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Scout Squad",
@@ -688,7 +753,8 @@
      10,
      120
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Sternguard Veteran Squad",
@@ -701,7 +767,8 @@
      10,
      210
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Suppressor Squad (Legends)",
@@ -710,7 +777,8 @@
      3,
      85
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Sword Brethren Squad",
@@ -731,7 +799,8 @@
      10,
      260
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Terminator Assault Squad",
@@ -744,7 +813,8 @@
      10,
      360
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Terminator Squad",
@@ -757,7 +827,8 @@
      10,
      400
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Vanguard Veteran Squad (Legends)",
@@ -770,7 +841,8 @@
      10,
      240
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Vanguard Veteran Squad with Jump Packs",
@@ -783,7 +855,8 @@
      10,
      210
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Attack Bike Squad (Legends)",
@@ -800,7 +873,8 @@
      3,
      165
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Bike Squad (Legends)",
@@ -813,7 +887,8 @@
      6,
      160
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Company Veterans on Bikes (Legends)",
@@ -826,7 +901,8 @@
      5,
      275
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Invader ATVs",
@@ -839,7 +915,8 @@
      2,
      130
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Outrider Squad",
@@ -852,7 +929,8 @@
      6,
      180
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Scout Bike Squad (Legends)",
@@ -865,7 +943,8 @@
      6,
      150
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Astraeus",
@@ -874,7 +953,8 @@
      1,
      550
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Ballistus Dreadnought",
@@ -883,7 +963,8 @@
      1,
      150
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Brutalis Dreadnought",
@@ -892,7 +973,8 @@
      1,
      160
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Caestus Assault Ram (Legends)",
@@ -901,7 +983,8 @@
      1,
      215
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Cerberus (Legends)",
@@ -910,7 +993,8 @@
      1,
      270
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Chaplain Venerable Dreadnought (Legends)",
@@ -919,7 +1003,8 @@
      1,
      150
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Deathstorm Drop Pod (Legends)",
@@ -928,7 +1013,8 @@
      1,
      95
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Deimos Predator (Legends)",
@@ -937,7 +1023,8 @@
      1,
      115
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Deredeo Dreadnought (Legends)",
@@ -946,7 +1033,8 @@
      1,
      160
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Dreadnought (Legends)",
@@ -955,7 +1043,8 @@
      1,
      135
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Dreadnought Drop Pod (Legends)",
@@ -964,7 +1053,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Falchion (Legends)",
@@ -973,7 +1063,8 @@
      1,
      420
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Fellblade (Legends)",
@@ -982,7 +1073,8 @@
      1,
      480
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Fire Raptor Gunship (Legends)",
@@ -991,7 +1083,8 @@
      1,
      290
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Firestrike Servo-turrets",
@@ -1004,7 +1097,8 @@
      2,
      160
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Gladiator Lancer",
@@ -1013,7 +1107,8 @@
      1,
      165
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Gladiator Reaper",
@@ -1022,7 +1117,8 @@
      1,
      165
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Gladiator Valiant",
@@ -1031,7 +1127,8 @@
      1,
      145
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Hunter (Legends)",
@@ -1040,7 +1137,8 @@
      1,
      100
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Invictor Tactical Warsuit",
@@ -1049,7 +1147,8 @@
      1,
      145
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Ironclad Dreadnought (Legends)",
@@ -1058,7 +1157,8 @@
      1,
      150
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Javelin Attack Speeder (Legends)",
@@ -1067,7 +1167,8 @@
      1,
      110
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Kratos (Legends)",
@@ -1076,7 +1177,8 @@
      1,
      240
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Land Raider",
@@ -1085,7 +1187,8 @@
      1,
      245
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Land Raider Achilles (Legends)",
@@ -1094,7 +1197,8 @@
      1,
      230
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Land Raider Crusader",
@@ -1103,7 +1207,8 @@
      1,
      220
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Land Raider Excelsior (Legends)",
@@ -1112,7 +1217,8 @@
      1,
      250
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Land Raider Helios (Legends)",
@@ -1121,7 +1227,8 @@
      1,
      220
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Land Raider Prometheus (Legends)",
@@ -1130,7 +1237,8 @@
      1,
      250
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Land Raider Proteus (Legends)",
@@ -1139,7 +1247,8 @@
      1,
      220
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Land Raider Redeemer",
@@ -1148,7 +1257,8 @@
      1,
      260
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Land Speeder",
@@ -1157,7 +1267,8 @@
      1,
      115
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Land Speeder Tempest (Legends)",
@@ -1166,7 +1277,8 @@
      1,
      95
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Land Speeder Tornado (Legends)",
@@ -1175,7 +1287,8 @@
      1,
      95
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Land Speeder Typhoon (Legends)",
@@ -1184,7 +1297,8 @@
      1,
      100
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Leviathan Dreadnought (Legends)",
@@ -1193,7 +1307,8 @@
      1,
      160
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Mastodon (Legends)",
@@ -1202,7 +1317,8 @@
      1,
      540
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Mortis Dreadnought (Legends)",
@@ -1211,7 +1327,8 @@
      1,
      130
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Predator Annihilator (Legends)",
@@ -1220,7 +1337,8 @@
      1,
      135
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Predator Destructor (Legends)",
@@ -1229,7 +1347,8 @@
      1,
      140
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Rapier Carrier (Legends)",
@@ -1238,7 +1357,8 @@
      1,
      90
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Redemptor Dreadnought",
@@ -1247,7 +1367,8 @@
      1,
      180
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Relic Contemptor Dreadnought (Legends)",
@@ -1256,7 +1377,8 @@
      1,
      140
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Repulsor",
@@ -1265,7 +1387,8 @@
      1,
      200
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Repulsor Executioner",
@@ -1274,7 +1397,8 @@
      1,
      270
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Rhino Primaris (Legends)",
@@ -1283,7 +1407,8 @@
      1,
      95
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Sicaran (Legends)",
@@ -1292,7 +1417,8 @@
      1,
      180
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Sokar-Pattern Stormbird (Legends)",
@@ -1301,7 +1427,8 @@
      1,
      900
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Spartan (Legends)",
@@ -1310,7 +1437,8 @@
      1,
      300
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Stalker (Legends)",
@@ -1319,7 +1447,8 @@
      1,
      140
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Storm Eagle Gunship (Legends)",
@@ -1328,7 +1457,8 @@
      1,
      250
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Storm Speeder Hailstrike",
@@ -1337,7 +1467,8 @@
      1,
      110
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Storm Speeder Hammerstrike",
@@ -1346,7 +1477,8 @@
      1,
      140
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Storm Speeder Thunderstrike",
@@ -1355,7 +1487,8 @@
      1,
      155
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Stormhawk Interceptor (Legends)",
@@ -1364,7 +1497,8 @@
      1,
      155
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Stormraven Gunship (Legends)",
@@ -1373,7 +1507,8 @@
      1,
      280
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Stormtalon Gunship (Legends)",
@@ -1382,7 +1517,8 @@
      1,
      165
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Tarantula Air Defence Battery (Legends)",
@@ -1391,7 +1527,8 @@
      1,
      70
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Tarantula Sentry Battery (Legends)",
@@ -1408,7 +1545,8 @@
      3,
      90
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Terminus Ultra (Legends)",
@@ -1417,7 +1555,8 @@
      1,
      285
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Terrax-Pattern Termite (Legends)",
@@ -1426,7 +1565,8 @@
      1,
      200
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Thunderfire Cannon (Legends)",
@@ -1435,7 +1575,8 @@
      2,
      90
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Thunderhawk Gunship",
@@ -1444,7 +1585,8 @@
      1,
      850
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Thunderhawk Transporter (Legends)",
@@ -1453,7 +1595,8 @@
      1,
      495
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Typhon (Legends)",
@@ -1462,7 +1605,8 @@
      1,
      320
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Venerable Dreadnought (Legends)",
@@ -1471,7 +1615,8 @@
      1,
      165
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Vindicator (Legends)",
@@ -1480,7 +1625,8 @@
      1,
      185
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Vindicator Laser Destroyer (Legends)",
@@ -1489,7 +1635,8 @@
      1,
      175
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Whirlwind (Legends)",
@@ -1498,7 +1645,8 @@
      1,
      175
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Whirlwind Scorpius (Legends)",
@@ -1507,7 +1655,8 @@
      1,
      115
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Xiphon Interceptor (Legends)",
@@ -1516,7 +1665,8 @@
      1,
      115
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Hammerfall Bunker (Legends)",
@@ -1525,7 +1675,8 @@
      1,
      175
     ]
-   ]
+   ],
+   "role": "Fortification"
   },
   {
    "name": "Drop Pod",
@@ -1534,7 +1685,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   },
   {
    "name": "Impulsor",
@@ -1543,7 +1695,8 @@
      1,
      90
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   },
   {
    "name": "Land Speeder Storm (Legends)",
@@ -1552,7 +1705,8 @@
      1,
      70
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   },
   {
    "name": "Razorback (Legends)",
@@ -1561,7 +1715,8 @@
      1,
      95
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   },
   {
    "name": "Relic Razorback (Legends)",
@@ -1570,7 +1725,8 @@
      1,
      105
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   },
   {
    "name": "Rhino",
@@ -1579,7 +1735,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   }
  ],
  "enhancements": [

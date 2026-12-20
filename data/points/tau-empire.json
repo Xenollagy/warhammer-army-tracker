@@ -11,7 +11,8 @@
      1,
      50
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Aun'va (Legends)",
@@ -20,7 +21,8 @@
      3,
      65
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Commander Farsight",
@@ -29,7 +31,8 @@
      1,
      70
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Commander Shadowsun",
@@ -38,7 +41,8 @@
      1,
      100
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Darkstrider",
@@ -47,7 +51,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Longstrike (Legends)",
@@ -56,7 +61,8 @@
      1,
      140
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Shas'O R'alai (Legends)",
@@ -65,7 +71,8 @@
      1,
      80
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "The Twin Lance",
@@ -74,7 +81,8 @@
      2,
      250
     ]
-   ]
+   ],
+   "role": "Epic Hero"
   },
   {
    "name": "Cadre Fireblade",
@@ -83,7 +91,8 @@
      1,
      40
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Commander in Coldstar Battlesuit",
@@ -92,7 +101,8 @@
      1,
      95
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Commander in Crisis Battlesuit (Legends)",
@@ -101,7 +111,8 @@
      1,
      80
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Commander in Enforcer Battlesuit",
@@ -110,7 +121,8 @@
      1,
      80
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Ethereal",
@@ -119,7 +131,8 @@
      1,
      40
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Firesight Team",
@@ -128,7 +141,8 @@
      1,
      55
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Kroot Flesh Shaper",
@@ -137,7 +151,8 @@
      1,
      45
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Kroot Lone-Spear",
@@ -146,7 +161,8 @@
      1,
      80
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Kroot Trail Shaper",
@@ -155,7 +171,8 @@
      1,
      50
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Kroot War Shaper",
@@ -164,7 +181,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Character"
   },
   {
    "name": "Breacher Team",
@@ -173,7 +191,8 @@
      10,
      80
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Strike Team",
@@ -182,7 +201,8 @@
      10,
      65
     ]
-   ]
+   ],
+   "role": "Battleline"
   },
   {
    "name": "Kroot Carnivores",
@@ -195,7 +215,8 @@
      20,
      130
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Kroot Farstalkers",
@@ -204,7 +225,8 @@
      12,
      75
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Pathfinder Team",
@@ -213,7 +235,8 @@
      10,
      85
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Stealth Battlesuits",
@@ -222,7 +245,8 @@
      5,
      100
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Vespid Stingwings",
@@ -235,7 +259,8 @@
      10,
      115
     ]
-   ]
+   ],
+   "role": "Infantry"
   },
   {
    "name": "Knarloc Riders (Legends)",
@@ -244,7 +269,8 @@
      3,
      110
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Krootox Rampagers",
@@ -257,7 +283,8 @@
      6,
      170
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Krootox Riders",
@@ -274,7 +301,8 @@
      3,
      90
     ]
-   ]
+   ],
+   "role": "Mounted"
   },
   {
    "name": "Kroot Hounds",
@@ -287,7 +315,8 @@
      10,
      65
     ]
-   ]
+   ],
+   "role": "Beast"
   },
   {
    "name": "Great Knarloc (Legends)",
@@ -296,7 +325,8 @@
      1,
      100
     ]
-   ]
+   ],
+   "role": "Monster"
   },
   {
    "name": "AX-1-0 Tiger Shark",
@@ -305,7 +335,8 @@
      1,
      315
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Barracuda (Legends)",
@@ -314,7 +345,8 @@
      1,
      220
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Broadside Battlesuits",
@@ -331,7 +363,8 @@
      3,
      255
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Crisis Battlesuits (Legends)",
@@ -344,7 +377,8 @@
      6,
      400
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Crisis Fireknife Battlesuits",
@@ -353,7 +387,8 @@
      3,
      100
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Crisis Starscythe Battlesuits",
@@ -362,7 +397,8 @@
      3,
      100
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Crisis Sunforge Battlesuits",
@@ -371,7 +407,8 @@
      3,
      125
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Ghostkeel Battlesuit",
@@ -380,7 +417,8 @@
      1,
      150
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Hammerhead Gunship",
@@ -389,7 +427,8 @@
      1,
      150
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Heavy Gun Drones (Legends)",
@@ -398,7 +437,8 @@
      2,
      45
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Manta",
@@ -407,7 +447,8 @@
      1,
      2100
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Orca Dropship (Legends)",
@@ -416,7 +457,8 @@
      1,
      275
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Piranhas",
@@ -433,7 +475,8 @@
      3,
      165
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "R'varna Battlesuit (Legends)",
@@ -442,7 +485,8 @@
      1,
      200
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Razorshark Strike Fighter",
@@ -451,7 +495,8 @@
      1,
      160
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Remora Stealth Drones (Legends)",
@@ -460,7 +505,8 @@
      2,
      160
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Riptide Battlesuit",
@@ -469,7 +515,8 @@
      1,
      180
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Sky Ray Gunship",
@@ -478,7 +525,8 @@
      1,
      140
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Stormsurge",
@@ -487,7 +535,8 @@
      1,
      360
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Sun Shark Bomber",
@@ -496,7 +545,8 @@
      1,
      150
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Ta'unar Supremacy Armour",
@@ -505,7 +555,8 @@
      1,
      790
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Tetras (Legends)",
@@ -518,7 +569,8 @@
      4,
      160
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Tiger Shark",
@@ -527,7 +579,8 @@
      1,
      395
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Tx42 Piranha (Legends)",
@@ -536,7 +589,8 @@
      1,
      60
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Xv9 Hazard Battlesuits (Legends)",
@@ -549,7 +603,8 @@
      2,
      110
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Y'vahra Battlesuit (Legends)",
@@ -558,7 +613,8 @@
      1,
      210
     ]
-   ]
+   ],
+   "role": "Vehicle"
   },
   {
    "name": "Drone Sentry Turret (Legends)",
@@ -567,7 +623,8 @@
      1,
      50
     ]
-   ]
+   ],
+   "role": "Fortification"
   },
   {
    "name": "Remote Sensor Tower (Legends)",
@@ -576,7 +633,8 @@
      1,
      50
     ]
-   ]
+   ],
+   "role": "Fortification"
   },
   {
    "name": "Tidewall Droneport",
@@ -585,7 +643,8 @@
      1,
      85
     ]
-   ]
+   ],
+   "role": "Fortification"
   },
   {
    "name": "Tidewall Gunrig",
@@ -594,7 +653,8 @@
      1,
      90
     ]
-   ]
+   ],
+   "role": "Fortification"
   },
   {
    "name": "Tidewall Shieldline",
@@ -603,7 +663,8 @@
      1,
      85
     ]
-   ]
+   ],
+   "role": "Fortification"
   },
   {
    "name": "Devilfish",
@@ -612,7 +673,8 @@
      1,
      75
     ]
-   ]
+   ],
+   "role": "Dedicated Transport"
   }
  ],
  "enhancements": [
