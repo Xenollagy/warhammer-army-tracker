@@ -1,0 +1,852 @@
+{
+ "faction": "Necrons",
+ "updated": "2026-12-09",
+ "source": "Warmind (warmind.online), Munitorum Field Manual points",
+ "url": "https://warmind.online/factions/necrons",
+ "units": [
+  {
+   "name": "Anrakyr the Traveller (Legends)",
+   "sizes": [
+    [
+     1,
+     95
+    ]
+   ]
+  },
+  {
+   "name": "C'tan Shard of the Deceiver",
+   "sizes": [
+    [
+     1,
+     330
+    ]
+   ]
+  },
+  {
+   "name": "C'tan Shard of the Nightbringer",
+   "sizes": [
+    [
+     1,
+     360
+    ]
+   ]
+  },
+  {
+   "name": "C'tan Shard of the Void Dragon",
+   "sizes": [
+    [
+     1,
+     345
+    ]
+   ]
+  },
+  {
+   "name": "Illuminor Szeras",
+   "sizes": [
+    [
+     1,
+     175
+    ]
+   ]
+  },
+  {
+   "name": "Imotekh the Stormlord",
+   "sizes": [
+    [
+     1,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Nekrosor Ammentar",
+   "sizes": [
+    [
+     1,
+     195
+    ]
+   ]
+  },
+  {
+   "name": "Nemesor Zahndrekh (Legends)",
+   "sizes": [
+    [
+     1,
+     85
+    ]
+   ]
+  },
+  {
+   "name": "Orikan the Diviner",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "The Silent King",
+   "sizes": [
+    [
+     3,
+     420
+    ]
+   ]
+  },
+  {
+   "name": "Trazyn the Infinite",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Vargard Obyron (Legends)",
+   "sizes": [
+    [
+     1,
+     85
+    ]
+   ]
+  },
+  {
+   "name": "Catacomb Command Barge",
+   "sizes": [
+    [
+     1,
+     120
+    ]
+   ]
+  },
+  {
+   "name": "Chronomancer",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Geomancer",
+   "sizes": [
+    [
+     1,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Hexmark Destroyer",
+   "sizes": [
+    [
+     1,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Lokhust Lord",
+   "sizes": [
+    [
+     1,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Lord (Legends)",
+   "sizes": [
+    [
+     1,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Overlord",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Overlord with Translocation Shroud",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Plasmancer",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Psychomancer",
+   "sizes": [
+    [
+     1,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Royal Warden",
+   "sizes": [
+    [
+     1,
+     50
+    ]
+   ]
+  },
+  {
+   "name": "Skorpekh Lord",
+   "sizes": [
+    [
+     1,
+     95
+    ]
+   ]
+  },
+  {
+   "name": "Technomancer",
+   "sizes": [
+    [
+     1,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Transcendent C'tan",
+   "sizes": [
+    [
+     1,
+     340
+    ]
+   ]
+  },
+  {
+   "name": "Immortals",
+   "sizes": [
+    [
+     5,
+     65
+    ],
+    [
+     10,
+     120
+    ]
+   ]
+  },
+  {
+   "name": "Necron Warriors",
+   "sizes": [
+    [
+     10,
+     80
+    ],
+    [
+     20,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Cryptothralls",
+   "sizes": [
+    [
+     2,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Deathmarks",
+   "sizes": [
+    [
+     5,
+     60
+    ],
+    [
+     10,
+     120
+    ]
+   ]
+  },
+  {
+   "name": "Flayed Ones",
+   "sizes": [
+    [
+     5,
+     55
+    ],
+    [
+     10,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Lychguard",
+   "sizes": [
+    [
+     5,
+     80
+    ],
+    [
+     10,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Ophydian Destroyers",
+   "sizes": [
+    [
+     3,
+     80
+    ],
+    [
+     6,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Skorpekh Destroyers",
+   "sizes": [
+    [
+     3,
+     85
+    ],
+    [
+     6,
+     170
+    ]
+   ]
+  },
+  {
+   "name": "Triarch Praetorians",
+   "sizes": [
+    [
+     5,
+     80
+    ],
+    [
+     10,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Lokhust Destroyers",
+   "sizes": [
+    [
+     1,
+     40
+    ],
+    [
+     2,
+     55
+    ],
+    [
+     3,
+     80
+    ],
+    [
+     6,
+     190
+    ]
+   ]
+  },
+  {
+   "name": "Lokhust Heavy Destroyers",
+   "sizes": [
+    [
+     1,
+     50
+    ],
+    [
+     2,
+     100
+    ],
+    [
+     3,
+     165
+    ]
+   ]
+  },
+  {
+   "name": "Tomb Blades",
+   "sizes": [
+    [
+     3,
+     70
+    ],
+    [
+     6,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Canoptek Acanthrites (Legends)",
+   "sizes": [
+    [
+     3,
+     85
+    ],
+    [
+     6,
+     170
+    ]
+   ]
+  },
+  {
+   "name": "Canoptek Macrocytes",
+   "sizes": [
+    [
+     5,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Canoptek Tomb Crawlers",
+   "sizes": [
+    [
+     2,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Canoptek Wraiths",
+   "sizes": [
+    [
+     3,
+     95
+    ],
+    [
+     6,
+     220
+    ]
+   ]
+  },
+  {
+   "name": "Canoptek Tomb Sentinel (Legends)",
+   "sizes": [
+    [
+     1,
+     115
+    ]
+   ]
+  },
+  {
+   "name": "Canoptek Tomb Stalker (Legends)",
+   "sizes": [
+    [
+     1,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Annihilation Barge",
+   "sizes": [
+    [
+     1,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Canoptek Doomstalker",
+   "sizes": [
+    [
+     1,
+     125
+    ]
+   ]
+  },
+  {
+   "name": "Canoptek Reanimator",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Canoptek Spyders",
+   "sizes": [
+    [
+     1,
+     60
+    ],
+    [
+     2,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Doom Scythe",
+   "sizes": [
+    [
+     1,
+     200
+    ]
+   ]
+  },
+  {
+   "name": "Doomsday Ark",
+   "sizes": [
+    [
+     1,
+     200
+    ]
+   ]
+  },
+  {
+   "name": "Monolith",
+   "sizes": [
+    [
+     1,
+     420
+    ]
+   ]
+  },
+  {
+   "name": "Night Scythe",
+   "sizes": [
+    [
+     1,
+     125
+    ]
+   ]
+  },
+  {
+   "name": "Night Shroud (Legends)",
+   "sizes": [
+    [
+     1,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Obelisk",
+   "sizes": [
+    [
+     1,
+     280
+    ]
+   ]
+  },
+  {
+   "name": "Seraptek Heavy Construct",
+   "sizes": [
+    [
+     1,
+     540
+    ]
+   ]
+  },
+  {
+   "name": "Tesseract Ark (Legends)",
+   "sizes": [
+    [
+     1,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Tesseract Vault",
+   "sizes": [
+    [
+     1,
+     465
+    ]
+   ]
+  },
+  {
+   "name": "Triarch Stalker",
+   "sizes": [
+    [
+     1,
+     110
+    ]
+   ]
+  },
+  {
+   "name": "Canoptek Scarab Swarms",
+   "sizes": [
+    [
+     3,
+     40
+    ],
+    [
+     6,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Convergence of Dominion",
+   "sizes": [
+    [
+     1,
+     60
+    ],
+    [
+     2,
+     120
+    ],
+    [
+     3,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Gauss Pylon (Legends)",
+   "sizes": [
+    [
+     1,
+     210
+    ]
+   ]
+  },
+  {
+   "name": "Sentry Pylons (Legends)",
+   "sizes": [
+    [
+     1,
+     120
+    ]
+   ]
+  },
+  {
+   "name": "Tomb Citadel Walls (Legends)",
+   "sizes": [
+    [
+     1,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Ghost Ark",
+   "sizes": [
+    [
+     1,
+     100
+    ]
+   ]
+  }
+ ],
+ "enhancements": [
+  {
+   "name": "Eldritch Nightmare",
+   "detachment": "Annihilation Legion",
+   "pts": 10
+  },
+  {
+   "name": "Eternal Madness",
+   "detachment": "Annihilation Legion",
+   "pts": 20
+  },
+  {
+   "name": "Ingrained Superiority",
+   "detachment": "Annihilation Legion",
+   "pts": 5
+  },
+  {
+   "name": "Soulless Reaper",
+   "detachment": "Annihilation Legion",
+   "pts": 15
+  },
+  {
+   "name": "Enaegic Dermal Bond",
+   "detachment": "Awakened Dynasty",
+   "pts": 30
+  },
+  {
+   "name": "Nether-realm Casket",
+   "detachment": "Awakened Dynasty",
+   "pts": 20
+  },
+  {
+   "name": "Phasal Subjugator",
+   "detachment": "Awakened Dynasty",
+   "pts": 35
+  },
+  {
+   "name": "Veil of Darkness",
+   "detachment": "Awakened Dynasty",
+   "pts": 20
+  },
+  {
+   "name": "Autodivinator",
+   "detachment": "Canoptek Court",
+   "pts": 15
+  },
+  {
+   "name": "Dimensional Sanctum",
+   "detachment": "Canoptek Court",
+   "pts": 20
+  },
+  {
+   "name": "Hyperphasic Fulcrum",
+   "detachment": "Canoptek Court",
+   "pts": 15
+  },
+  {
+   "name": "Metalodermal Tesla Weave",
+   "detachment": "Canoptek Court",
+   "pts": 10
+  },
+  {
+   "name": "Atomic Disintegrators",
+   "detachment": "Cryptek Conclave",
+   "pts": 10
+  },
+  {
+   "name": "Gauntlet of Compression",
+   "detachment": "Cryptek Conclave",
+   "pts": 20
+  },
+  {
+   "name": "Gravitic Bolas",
+   "detachment": "Cryptek Conclave",
+   "pts": 15
+  },
+  {
+   "name": "Quantum Abacus",
+   "detachment": "Cryptek Conclave",
+   "pts": 15
+  },
+  {
+   "name": "Cursed Circlet",
+   "detachment": "Cursed Legion",
+   "pts": 25
+  },
+  {
+   "name": "Destroyer Ankh",
+   "detachment": "Cursed Legion",
+   "pts": 20
+  },
+  {
+   "name": "Mark of the Nekrosor",
+   "detachment": "Cursed Legion",
+   "pts": 20
+  },
+  {
+   "name": "Murdermind",
+   "detachment": "Cursed Legion",
+   "pts": 15
+  },
+  {
+   "name": "Arisen Tyrant",
+   "detachment": "Hypercrypt Legion",
+   "pts": 25
+  },
+  {
+   "name": "Dimensional Overseer",
+   "detachment": "Hypercrypt Legion",
+   "pts": 25
+  },
+  {
+   "name": "Hyperspatial Transfer Node",
+   "detachment": "Hypercrypt Legion",
+   "pts": 15
+  },
+  {
+   "name": "Osteoclave Fulcrum",
+   "detachment": "Hypercrypt Legion",
+   "pts": 20
+  },
+  {
+   "name": "Eternal Conqueror",
+   "detachment": "Obeisance Phalanx",
+   "pts": 25
+  },
+  {
+   "name": "Honourable Combatant",
+   "detachment": "Obeisance Phalanx",
+   "pts": 10
+  },
+  {
+   "name": "Unflinching Will",
+   "detachment": "Obeisance Phalanx",
+   "pts": 20
+  },
+  {
+   "name": "Warrior Noble",
+   "detachment": "Obeisance Phalanx",
+   "pts": 15
+  },
+  {
+   "name": "Animus Damper",
+   "detachment": "Pantheon of Woe",
+   "pts": 35
+  },
+  {
+   "name": "Quantum Goad",
+   "detachment": "Pantheon of Woe",
+   "pts": 45
+  },
+  {
+   "name": "Reletavistic Tether",
+   "detachment": "Pantheon of Woe",
+   "pts": 40
+  },
+  {
+   "name": "Singularity Matrix",
+   "detachment": "Pantheon of Woe",
+   "pts": 45
+  },
+  {
+   "name": "Chrono-impedance Fields",
+   "detachment": "Starshatter Arsenal",
+   "pts": 25
+  },
+  {
+   "name": "Demanding Leader",
+   "detachment": "Starshatter Arsenal",
+   "pts": 10
+  },
+  {
+   "name": "Dread Majesty",
+   "detachment": "Starshatter Arsenal",
+   "pts": 30
+  },
+  {
+   "name": "Miniaturised Nebuloscope",
+   "detachment": "Starshatter Arsenal",
+   "pts": 15
+  },
+  {
+   "name": "Prelocational Optimiser",
+   "detachment": "The Phaeron's Armoury",
+   "pts": 25
+  }
+ ],
+ "fetchedAt": "2026-12-20"
+}

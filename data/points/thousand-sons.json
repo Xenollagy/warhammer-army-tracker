@@ -1,0 +1,728 @@
+{
+ "faction": "Thousand Sons",
+ "updated": "2026-12-09",
+ "source": "Warmind (warmind.online), Munitorum Field Manual points",
+ "url": "https://warmind.online/factions/thousand-sons",
+ "units": [
+  {
+   "name": "Ahriman",
+   "sizes": [
+    [
+     1,
+     95
+    ]
+   ]
+  },
+  {
+   "name": "Kairos Fateweaver",
+   "sizes": [
+    [
+     1,
+     285
+    ]
+   ]
+  },
+  {
+   "name": "Magnus the Red",
+   "sizes": [
+    [
+     1,
+     440
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Lord on Disc of Tzeentch (Legends)",
+   "sizes": [
+    [
+     1,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Daemon Prince of Tzeentch",
+   "sizes": [
+    [
+     1,
+     185
+    ]
+   ]
+  },
+  {
+   "name": "Daemon Prince of Tzeentch with Wings",
+   "sizes": [
+    [
+     1,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Exalted Sorcerer",
+   "sizes": [
+    [
+     1,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Exalted Sorcerer on Disc of Tzeentch",
+   "sizes": [
+    [
+     1,
+     85
+    ]
+   ]
+  },
+  {
+   "name": "Infernal Master",
+   "sizes": [
+    [
+     1,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Lord of Change",
+   "sizes": [
+    [
+     1,
+     310
+    ]
+   ]
+  },
+  {
+   "name": "Sorcerer",
+   "sizes": [
+    [
+     1,
+     95
+    ]
+   ]
+  },
+  {
+   "name": "Sorcerer in Terminator Armour",
+   "sizes": [
+    [
+     1,
+     110
+    ]
+   ]
+  },
+  {
+   "name": "Tzaangor Shaman",
+   "sizes": [
+    [
+     1,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Blue Horrors",
+   "sizes": [
+    [
+     10,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Pink Horrors",
+   "sizes": [
+    [
+     10,
+     105
+    ]
+   ]
+  },
+  {
+   "name": "Rubric Marines",
+   "sizes": [
+    [
+     5,
+     105
+    ],
+    [
+     10,
+     190
+    ]
+   ]
+  },
+  {
+   "name": "Flamers",
+   "sizes": [
+    [
+     3,
+     65
+    ],
+    [
+     6,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Scarab Occult Terminators",
+   "sizes": [
+    [
+     5,
+     190
+    ],
+    [
+     10,
+     425
+    ]
+   ]
+  },
+  {
+   "name": "Tzaangors",
+   "sizes": [
+    [
+     10,
+     75
+    ],
+    [
+     20,
+     145
+    ]
+   ]
+  },
+  {
+   "name": "Tzaangor Enlightened",
+   "sizes": [
+    [
+     3,
+     50
+    ],
+    [
+     6,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Tzaangor Enlightened with Fatecaster Greatbows",
+   "sizes": [
+    [
+     3,
+     55
+    ],
+    [
+     6,
+     110
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Spawn",
+   "sizes": [
+    [
+     2,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Screamers",
+   "sizes": [
+    [
+     3,
+     80
+    ],
+    [
+     6,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Mutalith Vortex Beast",
+   "sizes": [
+    [
+     1,
+     170
+    ]
+   ]
+  },
+  {
+   "name": "Cerberus (Legends)",
+   "sizes": [
+    [
+     1,
+     270
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Land Raider",
+   "sizes": [
+    [
+     1,
+     220
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Predator Annihilator",
+   "sizes": [
+    [
+     1,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Predator Destructor",
+   "sizes": [
+    [
+     1,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Thunderhawk (Legends)",
+   "sizes": [
+    [
+     1,
+     840
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Vindicator",
+   "sizes": [
+    [
+     1,
+     175
+    ]
+   ]
+  },
+  {
+   "name": "Defiler",
+   "sizes": [
+    [
+     1,
+     300
+    ]
+   ]
+  },
+  {
+   "name": "Deredeo Dreadnought (Legends)",
+   "sizes": [
+    [
+     1,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Falchion (Legends)",
+   "sizes": [
+    [
+     1,
+     420
+    ]
+   ]
+  },
+  {
+   "name": "Fellblade (Legends)",
+   "sizes": [
+    [
+     1,
+     480
+    ]
+   ]
+  },
+  {
+   "name": "Fire Raptor Gunship (Legends)",
+   "sizes": [
+    [
+     1,
+     290
+    ]
+   ]
+  },
+  {
+   "name": "Forgefiend",
+   "sizes": [
+    [
+     1,
+     135
+    ]
+   ]
+  },
+  {
+   "name": "Helbrute",
+   "sizes": [
+    [
+     1,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Heldrake",
+   "sizes": [
+    [
+     1,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Hell Blade (Legends)",
+   "sizes": [
+    [
+     1,
+     115
+    ]
+   ]
+  },
+  {
+   "name": "Hell Talon (Legends)",
+   "sizes": [
+    [
+     1,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Kratos (Legends)",
+   "sizes": [
+    [
+     1,
+     240
+    ]
+   ]
+  },
+  {
+   "name": "Land Raider Achilles (Legends)",
+   "sizes": [
+    [
+     1,
+     230
+    ]
+   ]
+  },
+  {
+   "name": "Land Raider Proteus (Legends)",
+   "sizes": [
+    [
+     1,
+     220
+    ]
+   ]
+  },
+  {
+   "name": "Leviathan Dreadnought (Legends)",
+   "sizes": [
+    [
+     1,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Mastodon (Legends)",
+   "sizes": [
+    [
+     1,
+     540
+    ]
+   ]
+  },
+  {
+   "name": "Maulerfiend",
+   "sizes": [
+    [
+     1,
+     120
+    ]
+   ]
+  },
+  {
+   "name": "Rapier Carrier (Legends)",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Relic Contemptor Dreadnought (Legends)",
+   "sizes": [
+    [
+     1,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Sekhetar Robots",
+   "sizes": [
+    [
+     2,
+     85
+    ],
+    [
+     4,
+     175
+    ]
+   ]
+  },
+  {
+   "name": "Sicaran Battle Tank (Legends)",
+   "sizes": [
+    [
+     1,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Sicaran Punisher (Legends)",
+   "sizes": [
+    [
+     1,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Sicaran Venator (Legends)",
+   "sizes": [
+    [
+     1,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Sokar-Pattern Stormbird (Legends)",
+   "sizes": [
+    [
+     1,
+     900
+    ]
+   ]
+  },
+  {
+   "name": "Spartan (Legends)",
+   "sizes": [
+    [
+     1,
+     300
+    ]
+   ]
+  },
+  {
+   "name": "Storm Eagle Gunship (Legends)",
+   "sizes": [
+    [
+     1,
+     250
+    ]
+   ]
+  },
+  {
+   "name": "Terrax-Pattern Termite (Legends)",
+   "sizes": [
+    [
+     1,
+     200
+    ]
+   ]
+  },
+  {
+   "name": "Typhon (Legends)",
+   "sizes": [
+    [
+     1,
+     320
+    ]
+   ]
+  },
+  {
+   "name": "Whirlwind Scorpius (Legends)",
+   "sizes": [
+    [
+     1,
+     115
+    ]
+   ]
+  },
+  {
+   "name": "Xiphon Interceptor (Legends)",
+   "sizes": [
+    [
+     1,
+     115
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Rhino",
+   "sizes": [
+    [
+     1,
+     80
+    ]
+   ]
+  }
+ ],
+ "enhancements": [
+  {
+   "name": "Diabolic Savant",
+   "detachment": "Changehost of Deceit",
+   "pts": 15
+  },
+  {
+   "name": "Duplicitous Malediction",
+   "detachment": "Changehost of Deceit",
+   "pts": 15
+  },
+  {
+   "name": "Nethershriek Mind-Eater",
+   "detachment": "Changehost of Deceit",
+   "pts": 10
+  },
+  {
+   "name": "Tome of True Names",
+   "detachment": "Changehost of Deceit",
+   "pts": 20
+  },
+  {
+   "name": "Eldritch Vortex of E'taph",
+   "detachment": "Grand Coven",
+   "pts": 35
+  },
+  {
+   "name": "Incandaeum",
+   "detachment": "Grand Coven",
+   "pts": 15
+  },
+  {
+   "name": "Lord of Forbidden Lore",
+   "detachment": "Grand Coven",
+   "pts": 15
+  },
+  {
+   "name": "Umbralefic Crystal",
+   "detachment": "Grand Coven",
+   "pts": 30
+  },
+  {
+   "name": "Arcane Might",
+   "detachment": "Hexwarp Thrallband",
+   "pts": 20
+  },
+  {
+   "name": "Empowered Manifestation",
+   "detachment": "Hexwarp Thrallband",
+   "pts": 20
+  },
+  {
+   "name": "Empyric Onslaught",
+   "detachment": "Hexwarp Thrallband",
+   "pts": 25
+  },
+  {
+   "name": "Noctilith Mantle",
+   "detachment": "Hexwarp Thrallband",
+   "pts": 15
+  },
+  {
+   "name": "Curse of Life",
+   "detachment": "Ritual of Regeneration",
+   "pts": 30
+  },
+  {
+   "name": "Eruption of Vitality",
+   "detachment": "Ritual of Regeneration",
+   "pts": 35
+  },
+  {
+   "name": "Arcane Thralls",
+   "detachment": "Rubricae Phalanx",
+   "pts": 5
+  },
+  {
+   "name": "Lord of the Rubricae",
+   "detachment": "Rubricae Phalanx",
+   "pts": 15
+  },
+  {
+   "name": "Risen Rubricae",
+   "detachment": "Rubricae Phalanx",
+   "pts": 30
+  },
+  {
+   "name": "Stave Abominus",
+   "detachment": "Rubricae Phalanx",
+   "pts": 15
+  },
+  {
+   "name": "Occulus Infernum",
+   "detachment": "Sekhetar Cohort",
+   "pts": 20
+  },
+  {
+   "name": "Walking Rampart",
+   "detachment": "Sekhetar Cohort",
+   "pts": 30
+  },
+  {
+   "name": "Unravelled Fates",
+   "detachment": "Servants of Change",
+   "pts": 15
+  },
+  {
+   "name": "Biomechanical Mutation",
+   "detachment": "Warpforged Cabal",
+   "pts": 15
+  },
+  {
+   "name": "Perplexing Cloak",
+   "detachment": "Warpforged Cabal",
+   "pts": 20
+  },
+  {
+   "name": "Warp Syphon",
+   "detachment": "Warpforged Cabal",
+   "pts": 5
+  },
+  {
+   "name": "Warp-Cursed Runemaster",
+   "detachment": "Warpforged Cabal",
+   "pts": 10
+  },
+  {
+   "name": "Bray Lord",
+   "detachment": "Warpmeld Pact",
+   "pts": 15
+  },
+  {
+   "name": "Diamond of Distortion",
+   "detachment": "Warpmeld Pact",
+   "pts": 20
+  },
+  {
+   "name": "Flowing Flesh",
+   "detachment": "Warpmeld Pact",
+   "pts": 10
+  },
+  {
+   "name": "Warpmeld Dagger",
+   "detachment": "Warpmeld Pact",
+   "pts": 10
+  }
+ ],
+ "fetchedAt": "2026-12-20"
+}

@@ -1,0 +1,1388 @@
+{
+ "faction": "Chaos Space Marines",
+ "updated": "2026-12-09",
+ "source": "Warmind (warmind.online), Munitorum Field Manual points",
+ "url": "https://warmind.online/factions/chaos-space-marines",
+ "units": [
+  {
+   "name": "Abaddon the Despoiler",
+   "sizes": [
+    [
+     1,
+     300
+    ]
+   ]
+  },
+  {
+   "name": "Cypher",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Fabius Bile",
+   "sizes": [
+    [
+     2,
+     110
+    ]
+   ]
+  },
+  {
+   "name": "Haarken Worldclaimer",
+   "sizes": [
+    [
+     1,
+     85
+    ]
+   ]
+  },
+  {
+   "name": "Huron Blackheart",
+   "sizes": [
+    [
+     1,
+     135
+    ]
+   ]
+  },
+  {
+   "name": "Kravek Morne",
+   "sizes": [
+    [
+     1,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Masters of the Maelstrom",
+   "sizes": [
+    [
+     5,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Vashtorr the Arkifane",
+   "sizes": [
+    [
+     1,
+     220
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Lord",
+   "sizes": [
+    [
+     1,
+     95
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Lord in Terminator Armour",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Lord on Bike (Legends)",
+   "sizes": [
+    [
+     1,
+     95
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Lord on Disc of Tzeentch (Legends)",
+   "sizes": [
+    [
+     1,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Lord on Juggernaut (Legends)",
+   "sizes": [
+    [
+     1,
+     115
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Lord on Palanquin of Nurgle (Legends)",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Lord on Steed of Slaanesh (Legends)",
+   "sizes": [
+    [
+     1,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Lord with Jump Pack",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Cultist Firebrand",
+   "sizes": [
+    [
+     1,
+     45
+    ]
+   ]
+  },
+  {
+   "name": "Dark Apostle",
+   "sizes": [
+    [
+     3,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Dark Commune",
+   "sizes": [
+    [
+     5,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Exalted Champion (Legends)",
+   "sizes": [
+    [
+     1,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Heretic Astartes Daemon Prince",
+   "sizes": [
+    [
+     1,
+     155
+    ]
+   ]
+  },
+  {
+   "name": "Heretic Astartes Daemon Prince with Wings",
+   "sizes": [
+    [
+     1,
+     170
+    ]
+   ]
+  },
+  {
+   "name": "Lord Discordant on Helstalker",
+   "sizes": [
+    [
+     1,
+     155
+    ]
+   ]
+  },
+  {
+   "name": "Master of Executions",
+   "sizes": [
+    [
+     1,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Master of Possession",
+   "sizes": [
+    [
+     1,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Red Corsairs Reave-Captain",
+   "sizes": [
+    [
+     1,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Renegade Enforcer (Legends)",
+   "sizes": [
+    [
+     1,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Rogue Psyker (Legends)",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Sorcerer",
+   "sizes": [
+    [
+     1,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Sorcerer in Terminator Armour",
+   "sizes": [
+    [
+     1,
+     85
+    ]
+   ]
+  },
+  {
+   "name": "Sorcerer on Bike (Legends)",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Sorcerer on Disc of Tzeentch (Legends)",
+   "sizes": [
+    [
+     1,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Sorcerer on Palanquin of Nurgle (Legends)",
+   "sizes": [
+    [
+     1,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Sorcerer on Steed of Slaanesh (Legends)",
+   "sizes": [
+    [
+     1,
+     85
+    ]
+   ]
+  },
+  {
+   "name": "Traitor Enforcer",
+   "sizes": [
+    [
+     2,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Warpsmith",
+   "sizes": [
+    [
+     1,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Cultist Mob",
+   "sizes": [
+    [
+     10,
+     50
+    ],
+    [
+     20,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Cultist Mob with Firearms (Legends)",
+   "sizes": [
+    [
+     10,
+     50
+    ],
+    [
+     20,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Khorne Berzerkers",
+   "sizes": [
+    [
+     10,
+     180
+    ],
+    [
+     20,
+     340
+    ]
+   ]
+  },
+  {
+   "name": "Legionaries",
+   "sizes": [
+    [
+     5,
+     85
+    ],
+    [
+     10,
+     165
+    ]
+   ]
+  },
+  {
+   "name": "Plague Marines",
+   "sizes": [
+    [
+     5,
+     100
+    ],
+    [
+     7,
+     125
+    ],
+    [
+     10,
+     190
+    ]
+   ]
+  },
+  {
+   "name": "Rubric Marines",
+   "sizes": [
+    [
+     5,
+     105
+    ],
+    [
+     10,
+     190
+    ]
+   ]
+  },
+  {
+   "name": "Accursed Cultists",
+   "sizes": [
+    [
+     8,
+     90
+    ],
+    [
+     16,
+     185
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Terminator Squad",
+   "sizes": [
+    [
+     5,
+     185
+    ],
+    [
+     10,
+     390
+    ]
+   ]
+  },
+  {
+   "name": "Chosen",
+   "sizes": [
+    [
+     5,
+     130
+    ],
+    [
+     10,
+     260
+    ]
+   ]
+  },
+  {
+   "name": "Fellgor Beastmen",
+   "sizes": [
+    [
+     10,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Gellerpox Infected (Legends)",
+   "sizes": [
+    [
+     7,
+     125
+    ]
+   ]
+  },
+  {
+   "name": "Havocs",
+   "sizes": [
+    [
+     5,
+     125
+    ]
+   ]
+  },
+  {
+   "name": "Mutilators",
+   "sizes": [
+    [
+     3,
+     165
+    ]
+   ]
+  },
+  {
+   "name": "Negavolt Cultists (Legends)",
+   "sizes": [
+    [
+     4,
+     55
+    ]
+   ]
+  },
+  {
+   "name": "Nemesis Claw",
+   "sizes": [
+    [
+     5,
+     105
+    ],
+    [
+     10,
+     190
+    ]
+   ]
+  },
+  {
+   "name": "Noise Marines",
+   "sizes": [
+    [
+     6,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Obliterators",
+   "sizes": [
+    [
+     2,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Possessed",
+   "sizes": [
+    [
+     5,
+     120
+    ],
+    [
+     10,
+     260
+    ]
+   ]
+  },
+  {
+   "name": "Raptors",
+   "sizes": [
+    [
+     5,
+     105
+    ],
+    [
+     10,
+     210
+    ]
+   ]
+  },
+  {
+   "name": "Red Corsairs Raiders",
+   "sizes": [
+    [
+     5,
+     110
+    ],
+    [
+     10,
+     200
+    ]
+   ]
+  },
+  {
+   "name": "Renegade Heavy Weapons Squad (Legends)",
+   "sizes": [
+    [
+     3,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Renegade Ogryn Brutes (Legends)",
+   "sizes": [
+    [
+     3,
+     95
+    ]
+   ]
+  },
+  {
+   "name": "Renegade Plague Ogryns (Legends)",
+   "sizes": [
+    [
+     3,
+     95
+    ]
+   ]
+  },
+  {
+   "name": "Traitor Guardsmen Squad",
+   "sizes": [
+    [
+     10,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Warp Talons",
+   "sizes": [
+    [
+     5,
+     115
+    ],
+    [
+     10,
+     290
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Bikers",
+   "sizes": [
+    [
+     3,
+     75
+    ],
+    [
+     6,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Spawn",
+   "sizes": [
+    [
+     2,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Renegade Ogryn Beast Handler (Legends)",
+   "sizes": [
+    [
+     4,
+     40
+    ],
+    [
+     7,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Blood Slaughterer (Legends)",
+   "sizes": [
+    [
+     1,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Cerberus (Legends)",
+   "sizes": [
+    [
+     1,
+     270
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Deimos Predator (Legends)",
+   "sizes": [
+    [
+     1,
+     115
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Land Raider",
+   "sizes": [
+    [
+     1,
+     220
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Predator Annihilator",
+   "sizes": [
+    [
+     1,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Predator Destructor",
+   "sizes": [
+    [
+     1,
+     135
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Thunderhawk (Legends)",
+   "sizes": [
+    [
+     1,
+     840
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Vindicator",
+   "sizes": [
+    [
+     1,
+     170
+    ]
+   ]
+  },
+  {
+   "name": "Decimator (Legends)",
+   "sizes": [
+    [
+     1,
+     165
+    ]
+   ]
+  },
+  {
+   "name": "Defiler",
+   "sizes": [
+    [
+     1,
+     300
+    ]
+   ]
+  },
+  {
+   "name": "Deredeo Dreadnought (Legends)",
+   "sizes": [
+    [
+     1,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Dreadclaw Drop Pod (Legends)",
+   "sizes": [
+    [
+     1,
+     115
+    ]
+   ]
+  },
+  {
+   "name": "Falchion (Legends)",
+   "sizes": [
+    [
+     1,
+     420
+    ]
+   ]
+  },
+  {
+   "name": "Fellblade (Legends)",
+   "sizes": [
+    [
+     1,
+     480
+    ]
+   ]
+  },
+  {
+   "name": "Fire Raptor Gunship (Legends)",
+   "sizes": [
+    [
+     1,
+     290
+    ]
+   ]
+  },
+  {
+   "name": "Forgefiend",
+   "sizes": [
+    [
+     1,
+     155
+    ]
+   ]
+  },
+  {
+   "name": "Greater Blight Drone (Legends)",
+   "sizes": [
+    [
+     1,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Greater Brass Scorpion (Legends)",
+   "sizes": [
+    [
+     1,
+     500
+    ]
+   ]
+  },
+  {
+   "name": "Helbrute",
+   "sizes": [
+    [
+     1,
+     125
+    ]
+   ]
+  },
+  {
+   "name": "Heldrake",
+   "sizes": [
+    [
+     1,
+     155
+    ]
+   ]
+  },
+  {
+   "name": "Hell Blade (Legends)",
+   "sizes": [
+    [
+     1,
+     115
+    ]
+   ]
+  },
+  {
+   "name": "Hell Talon (Legends)",
+   "sizes": [
+    [
+     1,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Kharybdis Assault Claw (Legends)",
+   "sizes": [
+    [
+     1,
+     300
+    ]
+   ]
+  },
+  {
+   "name": "Khorne Lord of Skulls",
+   "sizes": [
+    [
+     1,
+     450
+    ]
+   ]
+  },
+  {
+   "name": "Kratos (Legends)",
+   "sizes": [
+    [
+     1,
+     240
+    ]
+   ]
+  },
+  {
+   "name": "Kytan Ravager (Legends)",
+   "sizes": [
+    [
+     1,
+     400
+    ]
+   ]
+  },
+  {
+   "name": "Land Raider Achilles (Legends)",
+   "sizes": [
+    [
+     1,
+     230
+    ]
+   ]
+  },
+  {
+   "name": "Land Raider Proteus (Legends)",
+   "sizes": [
+    [
+     1,
+     220
+    ]
+   ]
+  },
+  {
+   "name": "Leviathan Dreadnought (Legends)",
+   "sizes": [
+    [
+     1,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Mastodon (Legends)",
+   "sizes": [
+    [
+     1,
+     540
+    ]
+   ]
+  },
+  {
+   "name": "Maulerfiend",
+   "sizes": [
+    [
+     1,
+     125
+    ]
+   ]
+  },
+  {
+   "name": "Rapier Carrier (Legends)",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Relic Contemptor Dreadnought (Legends)",
+   "sizes": [
+    [
+     1,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Sicaran Battle Tank (Legends)",
+   "sizes": [
+    [
+     1,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Sicaran Punisher (Legends)",
+   "sizes": [
+    [
+     1,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Sicaran Venator (Legends)",
+   "sizes": [
+    [
+     1,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Sokar-Pattern Stormbird (Legends)",
+   "sizes": [
+    [
+     1,
+     900
+    ]
+   ]
+  },
+  {
+   "name": "Spartan (Legends)",
+   "sizes": [
+    [
+     1,
+     300
+    ]
+   ]
+  },
+  {
+   "name": "Storm Eagle Gunship (Legends)",
+   "sizes": [
+    [
+     1,
+     250
+    ]
+   ]
+  },
+  {
+   "name": "Terrax-Pattern Termite (Legends)",
+   "sizes": [
+    [
+     1,
+     200
+    ]
+   ]
+  },
+  {
+   "name": "Typhon (Legends)",
+   "sizes": [
+    [
+     1,
+     320
+    ]
+   ]
+  },
+  {
+   "name": "Venomcrawler",
+   "sizes": [
+    [
+     1,
+     120
+    ]
+   ]
+  },
+  {
+   "name": "Whirlwind Scorpius (Legends)",
+   "sizes": [
+    [
+     1,
+     115
+    ]
+   ]
+  },
+  {
+   "name": "Xiphon Interceptor (Legends)",
+   "sizes": [
+    [
+     1,
+     115
+    ]
+   ]
+  },
+  {
+   "name": "Mutoid Vermin (Legends)",
+   "sizes": [
+    [
+     16,
+     85
+    ]
+   ]
+  },
+  {
+   "name": "Noctilith Crown",
+   "sizes": [
+    [
+     1,
+     125
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Rhino",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  }
+ ],
+ "enhancements": [
+  {
+   "name": "Conduit of Chaos",
+   "detachment": "Cabal of Chaos",
+   "pts": 20
+  },
+  {
+   "name": "Touched by the Warp",
+   "detachment": "Cabal of Chaos",
+   "pts": 10
+  },
+  {
+   "name": "Amulet of Tainted Vigour",
+   "detachment": "Chaos Cult",
+   "pts": 20
+  },
+  {
+   "name": "Cultist's Brand",
+   "detachment": "Chaos Cult",
+   "pts": 30
+  },
+  {
+   "name": "Incendiary Goad",
+   "detachment": "Chaos Cult",
+   "pts": 25
+  },
+  {
+   "name": "Warped Foresight",
+   "detachment": "Chaos Cult",
+   "pts": 10
+  },
+  {
+   "name": "Helm of All-Seeing",
+   "detachment": "Creations of Bile",
+   "pts": 25
+  },
+  {
+   "name": "Living Carapace",
+   "detachment": "Creations of Bile",
+   "pts": 15
+  },
+  {
+   "name": "Prime Test Subject",
+   "detachment": "Creations of Bile",
+   "pts": 35
+  },
+  {
+   "name": "Surgical Precision",
+   "detachment": "Creations of Bile",
+   "pts": 10
+  },
+  {
+   "name": "Crown of Worms",
+   "detachment": "Cult of the Arkifane",
+   "pts": 15
+  },
+  {
+   "name": "Cybinfernal Font",
+   "detachment": "Cult of the Arkifane",
+   "pts": 20
+  },
+  {
+   "name": "Mark of the Soul Forges",
+   "detachment": "Cult of the Arkifane",
+   "pts": 20
+  },
+  {
+   "name": "Wyredjinn",
+   "detachment": "Cult of the Arkifane",
+   "pts": 25
+  },
+  {
+   "name": "Cursed Fang",
+   "detachment": "Deceptors",
+   "pts": 10
+  },
+  {
+   "name": "Falsehood",
+   "detachment": "Deceptors",
+   "pts": 10
+  },
+  {
+   "name": "Shroud of Obfuscation",
+   "detachment": "Deceptors",
+   "pts": 15
+  },
+  {
+   "name": "Soul Link",
+   "detachment": "Deceptors",
+   "pts": 5
+  },
+  {
+   "name": "Eye of Oblivion",
+   "detachment": "Devotees of Destruction",
+   "pts": 20
+  },
+  {
+   "name": "Pact of Destruction",
+   "detachment": "Devotees of Destruction",
+   "pts": 15
+  },
+  {
+   "name": "Eater of Dread",
+   "detachment": "Dread Talons",
+   "pts": 15
+  },
+  {
+   "name": "Night's Shroud",
+   "detachment": "Dread Talons",
+   "pts": 10
+  },
+  {
+   "name": "Warp-Fuelled Thrusters",
+   "detachment": "Dread Talons",
+   "pts": 20
+  },
+  {
+   "name": "Willbreaker",
+   "detachment": "Dread Talons",
+   "pts": 10
+  },
+  {
+   "name": "Bastion Plate",
+   "detachment": "Fellhammer Siege-Host",
+   "pts": 10
+  },
+  {
+   "name": "Iron Artifice",
+   "detachment": "Fellhammer Siege-Host",
+   "pts": 10
+  },
+  {
+   "name": "Ironbound Enmity",
+   "detachment": "Fellhammer Siege-Host",
+   "pts": 15
+  },
+  {
+   "name": "Warp Tracer",
+   "detachment": "Fellhammer Siege-Host",
+   "pts": 20
+  },
+  {
+   "name": "Dread Reputation",
+   "detachment": "Huron's Marauders",
+   "pts": 25
+  },
+  {
+   "name": "Eager for Bloodshed",
+   "detachment": "Huron's Marauders",
+   "pts": 30
+  },
+  {
+   "name": "Raid Leader",
+   "detachment": "Huron's Marauders",
+   "pts": 20
+  },
+  {
+   "name": "Voice of the Tyrant",
+   "detachment": "Huron's Marauders",
+   "pts": 25
+  },
+  {
+   "name": "Pact of Cursed Pinions",
+   "detachment": "Murdertalon Raiders",
+   "pts": 20
+  },
+  {
+   "name": "Shadowcowl Talisman",
+   "detachment": "Murdertalon Raiders",
+   "pts": 20
+  },
+  {
+   "name": "Greyveil Hex",
+   "detachment": "Nightmare Hunt",
+   "pts": 25
+  },
+  {
+   "name": "Sorrowscent Vulture",
+   "detachment": "Nightmare Hunt",
+   "pts": 35
+  },
+  {
+   "name": "Terrorglut Parasite",
+   "detachment": "Nightmare Hunt",
+   "pts": 20
+  },
+  {
+   "name": "Warp-Fuelled Thrusters",
+   "detachment": "Nightmare Hunt",
+   "pts": 20
+  },
+  {
+   "name": "Eye of Tzeentch",
+   "detachment": "Pactbound Zealots",
+   "pts": 15
+  },
+  {
+   "name": "Intoxicating Elixir",
+   "detachment": "Pactbound Zealots",
+   "pts": 15
+  },
+  {
+   "name": "Orbs of Unlife",
+   "detachment": "Pactbound Zealots",
+   "pts": 15
+  },
+  {
+   "name": "Talisman of Burning Blood",
+   "detachment": "Pactbound Zealots",
+   "pts": 15
+  },
+  {
+   "name": "Despot's Claim",
+   "detachment": "Renegade Raiders",
+   "pts": 15
+  },
+  {
+   "name": "Dread Reaver",
+   "detachment": "Renegade Raiders",
+   "pts": 15
+  },
+  {
+   "name": "Mark of the Hound",
+   "detachment": "Renegade Raiders",
+   "pts": 25
+  },
+  {
+   "name": "Tyrant's Lash",
+   "detachment": "Renegade Raiders",
+   "pts": 20
+  },
+  {
+   "name": "Empyric Symbiote",
+   "detachment": "Renegade Warband",
+   "pts": 15
+  },
+  {
+   "name": "Eyes of the Hunter",
+   "detachment": "Renegade Warband",
+   "pts": 15
+  },
+  {
+   "name": "Fratricidal Trophies",
+   "detachment": "Renegade Warband",
+   "pts": 5
+  },
+  {
+   "name": "Weaponised Hatred",
+   "detachment": "Renegade Warband",
+   "pts": 35
+  },
+  {
+   "name": "Forge's Blessing",
+   "detachment": "Soulforged Warpack",
+   "pts": 20
+  },
+  {
+   "name": "Invigorated Mechatendrils",
+   "detachment": "Soulforged Warpack",
+   "pts": 15
+  },
+  {
+   "name": "Soul Harvester",
+   "detachment": "Soulforged Warpack",
+   "pts": 15
+  },
+  {
+   "name": "Tempting Addendum",
+   "detachment": "Soulforged Warpack",
+   "pts": 40
+  },
+  {
+   "name": "Eager for Vengeance",
+   "detachment": "Veterans of the Long War",
+   "pts": 20
+  },
+  {
+   "name": "Eye of Abaddon",
+   "detachment": "Veterans of the Long War",
+   "pts": 15
+  },
+  {
+   "name": "Mark of Legend",
+   "detachment": "Veterans of the Long War",
+   "pts": 10
+  },
+  {
+   "name": "Warmaster's Gift",
+   "detachment": "Veterans of the Long War",
+   "pts": 15
+  },
+  {
+   "name": "Akshur's Binding Runes",
+   "detachment": "Warpstrike Champions",
+   "pts": 20
+  },
+  {
+   "name": "Eye of the Warp",
+   "detachment": "Warpstrike Champions",
+   "pts": 15
+  },
+  {
+   "name": "Infernal Fulgurite",
+   "detachment": "Warpstrike Champions",
+   "pts": 20
+  },
+  {
+   "name": "Tzagulla",
+   "detachment": "Warpstrike Champions",
+   "pts": 25
+  }
+ ],
+ "fetchedAt": "2026-12-20"
+}

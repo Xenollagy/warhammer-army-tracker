@@ -1,0 +1,828 @@
+{
+ "faction": "Death Guard",
+ "updated": "2026-12-09",
+ "source": "Warmind (warmind.online), Munitorum Field Manual points",
+ "url": "https://warmind.online/factions/death-guard",
+ "units": [
+  {
+   "name": "Mortarion",
+   "sizes": [
+    [
+     1,
+     390
+    ]
+   ]
+  },
+  {
+   "name": "Rotigus",
+   "sizes": [
+    [
+     1,
+     270
+    ]
+   ]
+  },
+  {
+   "name": "Typhus",
+   "sizes": [
+    [
+     1,
+     105
+    ]
+   ]
+  },
+  {
+   "name": "Biologus Putrifier",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Lord on Palanquin of Nurgle (Legends)",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Daemon Prince of Nurgle",
+   "sizes": [
+    [
+     1,
+     170
+    ]
+   ]
+  },
+  {
+   "name": "Daemon Prince of Nurgle with Wings",
+   "sizes": [
+    [
+     1,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Death Guard Chaos Lord (Legends)",
+   "sizes": [
+    [
+     1,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Death Guard Chaos Lord in Terminator Armour (Legends)",
+   "sizes": [
+    [
+     1,
+     85
+    ]
+   ]
+  },
+  {
+   "name": "Death Guard Sorcerer in Terminator Armour (Legends)",
+   "sizes": [
+    [
+     1,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Foul Blightspawn",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Great Unclean One",
+   "sizes": [
+    [
+     1,
+     255
+    ]
+   ]
+  },
+  {
+   "name": "Icon Bearer",
+   "sizes": [
+    [
+     1,
+     45
+    ]
+   ]
+  },
+  {
+   "name": "Lord of Contagion",
+   "sizes": [
+    [
+     1,
+     110
+    ]
+   ]
+  },
+  {
+   "name": "Lord of Poxes",
+   "sizes": [
+    [
+     1,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Lord of Virulence",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Malignant Plaguecaster",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Noxious Blightbringer",
+   "sizes": [
+    [
+     1,
+     50
+    ]
+   ]
+  },
+  {
+   "name": "Plague Surgeon",
+   "sizes": [
+    [
+     1,
+     50
+    ]
+   ]
+  },
+  {
+   "name": "Sorcerer on Palanquin of Nurgle (Legends)",
+   "sizes": [
+    [
+     1,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Tallyman",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Plague Marines",
+   "sizes": [
+    [
+     5,
+     100
+    ],
+    [
+     7,
+     125
+    ],
+    [
+     10,
+     190
+    ]
+   ]
+  },
+  {
+   "name": "Plaguebearers",
+   "sizes": [
+    [
+     10,
+     105
+    ]
+   ]
+  },
+  {
+   "name": "Blightlord Terminators",
+   "sizes": [
+    [
+     3,
+     115
+    ],
+    [
+     5,
+     185
+    ],
+    [
+     10,
+     390
+    ]
+   ]
+  },
+  {
+   "name": "Death Guard Cultists (Legends)",
+   "sizes": [
+    [
+     10,
+     50
+    ],
+    [
+     20,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Death Guard Possessed (Legends)",
+   "sizes": [
+    [
+     5,
+     155
+    ],
+    [
+     10,
+     310
+    ]
+   ]
+  },
+  {
+   "name": "Deathshroud Terminators",
+   "sizes": [
+    [
+     3,
+     150
+    ],
+    [
+     6,
+     305
+    ]
+   ]
+  },
+  {
+   "name": "Gellerpox Infected (Legends)",
+   "sizes": [
+    [
+     7,
+     125
+    ]
+   ]
+  },
+  {
+   "name": "Poxwalkers",
+   "sizes": [
+    [
+     10,
+     65
+    ],
+    [
+     20,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Plague Drones",
+   "sizes": [
+    [
+     3,
+     100
+    ],
+    [
+     6,
+     200
+    ]
+   ]
+  },
+  {
+   "name": "Beasts of Nurgle",
+   "sizes": [
+    [
+     1,
+     70
+    ],
+    [
+     2,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Spawn",
+   "sizes": [
+    [
+     2,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Cerberus (Legends)",
+   "sizes": [
+    [
+     1,
+     270
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Land Raider",
+   "sizes": [
+    [
+     1,
+     220
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Predator Annihilator",
+   "sizes": [
+    [
+     1,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Predator Destructor",
+   "sizes": [
+    [
+     1,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Thunderhawk (Legends)",
+   "sizes": [
+    [
+     1,
+     840
+    ]
+   ]
+  },
+  {
+   "name": "Defiler",
+   "sizes": [
+    [
+     1,
+     300
+    ]
+   ]
+  },
+  {
+   "name": "Deredeo Dreadnought (Legends)",
+   "sizes": [
+    [
+     1,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Falchion (Legends)",
+   "sizes": [
+    [
+     1,
+     420
+    ]
+   ]
+  },
+  {
+   "name": "Fellblade (Legends)",
+   "sizes": [
+    [
+     1,
+     480
+    ]
+   ]
+  },
+  {
+   "name": "Fire Raptor Gunship (Legends)",
+   "sizes": [
+    [
+     1,
+     290
+    ]
+   ]
+  },
+  {
+   "name": "Foetid Bloat-Drone",
+   "sizes": [
+    [
+     1,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Foetid Bloat-Drone with Heavy Blight Launcher",
+   "sizes": [
+    [
+     1,
+     125
+    ]
+   ]
+  },
+  {
+   "name": "Greater Blight Drone (Legends)",
+   "sizes": [
+    [
+     1,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Helbrute",
+   "sizes": [
+    [
+     1,
+     105
+    ]
+   ]
+  },
+  {
+   "name": "Hell Blade (Legends)",
+   "sizes": [
+    [
+     1,
+     115
+    ]
+   ]
+  },
+  {
+   "name": "Hell Talon (Legends)",
+   "sizes": [
+    [
+     1,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Kratos (Legends)",
+   "sizes": [
+    [
+     1,
+     240
+    ]
+   ]
+  },
+  {
+   "name": "Land Raider Achilles (Legends)",
+   "sizes": [
+    [
+     1,
+     230
+    ]
+   ]
+  },
+  {
+   "name": "Land Raider Proteus (Legends)",
+   "sizes": [
+    [
+     1,
+     220
+    ]
+   ]
+  },
+  {
+   "name": "Leviathan Dreadnought (Legends)",
+   "sizes": [
+    [
+     1,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Mastodon (Legends)",
+   "sizes": [
+    [
+     1,
+     540
+    ]
+   ]
+  },
+  {
+   "name": "Myphitic Blight-Haulers",
+   "sizes": [
+    [
+     1,
+     105
+    ],
+    [
+     2,
+     190
+    ]
+   ]
+  },
+  {
+   "name": "Plagueburst Crawler",
+   "sizes": [
+    [
+     1,
+     170
+    ]
+   ]
+  },
+  {
+   "name": "Rapier Carrier (Legends)",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Relic Contemptor Dreadnought (Legends)",
+   "sizes": [
+    [
+     1,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Sicaran Battle Tank (Legends)",
+   "sizes": [
+    [
+     1,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Sicaran Punisher (Legends)",
+   "sizes": [
+    [
+     1,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Sicaran Venator (Legends)",
+   "sizes": [
+    [
+     1,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Sokar-Pattern Stormbird (Legends)",
+   "sizes": [
+    [
+     1,
+     900
+    ]
+   ]
+  },
+  {
+   "name": "Spartan (Legends)",
+   "sizes": [
+    [
+     1,
+     300
+    ]
+   ]
+  },
+  {
+   "name": "Storm Eagle Gunship (Legends)",
+   "sizes": [
+    [
+     1,
+     250
+    ]
+   ]
+  },
+  {
+   "name": "Terrax-Pattern Termite (Legends)",
+   "sizes": [
+    [
+     1,
+     200
+    ]
+   ]
+  },
+  {
+   "name": "Typhon (Legends)",
+   "sizes": [
+    [
+     1,
+     320
+    ]
+   ]
+  },
+  {
+   "name": "Whirlwind Scorpius (Legends)",
+   "sizes": [
+    [
+     1,
+     115
+    ]
+   ]
+  },
+  {
+   "name": "Xiphon Interceptor (Legends)",
+   "sizes": [
+    [
+     1,
+     115
+    ]
+   ]
+  },
+  {
+   "name": "Mutoid Vermin (Legends)",
+   "sizes": [
+    [
+     16,
+     85
+    ]
+   ]
+  },
+  {
+   "name": "Nurglings",
+   "sizes": [
+    [
+     3,
+     40
+    ],
+    [
+     6,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Miasmic Malignifier",
+   "sizes": [
+    [
+     1,
+     105
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Rhino",
+   "sizes": [
+    [
+     1,
+     85
+    ]
+   ]
+  }
+ ],
+ "enhancements": [
+  {
+   "name": "Cornucophagus",
+   "detachment": "Champions of Contagion",
+   "pts": 20
+  },
+  {
+   "name": "Final Ingredient",
+   "detachment": "Champions of Contagion",
+   "pts": 20
+  },
+  {
+   "name": "Needle of Nurgle",
+   "detachment": "Champions of Contagion",
+   "pts": 25
+  },
+  {
+   "name": "Visions of Virulence",
+   "detachment": "Champions of Contagion",
+   "pts": 15
+  },
+  {
+   "name": "Face of Death",
+   "detachment": "Death Lord's Chosen",
+   "pts": 10
+  },
+  {
+   "name": "Helm of the Fly King",
+   "detachment": "Death Lord's Chosen",
+   "pts": 20
+  },
+  {
+   "name": "Vile Vigour",
+   "detachment": "Death Lord's Chosen",
+   "pts": 15
+  },
+  {
+   "name": "Warprot Talisman",
+   "detachment": "Death Lord's Chosen",
+   "pts": 30
+  },
+  {
+   "name": "Bilemaw Blight",
+   "detachment": "Mortarion's Hammer",
+   "pts": 10
+  },
+  {
+   "name": "Eye of Affliction",
+   "detachment": "Mortarion's Hammer",
+   "pts": 20
+  },
+  {
+   "name": "Shriekworm Familiar",
+   "detachment": "Mortarion's Hammer",
+   "pts": 15
+  },
+  {
+   "name": "Tendrilous Emissions",
+   "detachment": "Mortarion's Hammer",
+   "pts": 30
+  },
+  {
+   "name": "Host of the Hybridised Pox",
+   "detachment": "Paragons of Putrescence",
+   "pts": 25
+  },
+  {
+   "name": "Rejuvenating Swarm",
+   "detachment": "Paragons of Putrescence",
+   "pts": 30
+  },
+  {
+   "name": "Lord of the Walking Pox",
+   "detachment": "Shamblerot Vectorium",
+   "pts": 15
+  },
+  {
+   "name": "Sorrowsyphon",
+   "detachment": "Shamblerot Vectorium",
+   "pts": 10
+  },
+  {
+   "name": "Talisman of Burgeoning",
+   "detachment": "Shamblerot Vectorium",
+   "pts": 25
+  },
+  {
+   "name": "Witherbone Pipes",
+   "detachment": "Shamblerot Vectorium",
+   "pts": 25
+  },
+  {
+   "name": "Beckoning Blight",
+   "detachment": "Tallyband Summoners",
+   "pts": 20
+  },
+  {
+   "name": "Entropic Knell",
+   "detachment": "Tallyband Summoners",
+   "pts": 15
+  },
+  {
+   "name": "Fell Harvester",
+   "detachment": "Tallyband Summoners",
+   "pts": 10
+  },
+  {
+   "name": "Tome of Bounteous Blessings",
+   "detachment": "Tallyband Summoners",
+   "pts": 20
+  },
+  {
+   "name": "Arch Contaminator",
+   "detachment": "Virulent Vectorium",
+   "pts": 25
+  },
+  {
+   "name": "Daemon Weapon of Nurgle",
+   "detachment": "Virulent Vectorium",
+   "pts": 10
+  },
+  {
+   "name": "Furnace of Plagues",
+   "detachment": "Virulent Vectorium",
+   "pts": 25
+  },
+  {
+   "name": "Revolting Regeneration",
+   "detachment": "Virulent Vectorium",
+   "pts": 30
+  }
+ ],
+ "fetchedAt": "2026-12-20"
+}

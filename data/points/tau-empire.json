@@ -1,0 +1,726 @@
+{
+ "faction": "T'au Empire",
+ "updated": "2026-12-09",
+ "source": "Warmind (warmind.online), Munitorum Field Manual points",
+ "url": "https://warmind.online/factions/tau-empire",
+ "units": [
+  {
+   "name": "Aun'shi (Legends)",
+   "sizes": [
+    [
+     1,
+     50
+    ]
+   ]
+  },
+  {
+   "name": "Aun'va (Legends)",
+   "sizes": [
+    [
+     3,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Commander Farsight",
+   "sizes": [
+    [
+     1,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Commander Shadowsun",
+   "sizes": [
+    [
+     1,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Darkstrider",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Longstrike (Legends)",
+   "sizes": [
+    [
+     1,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Shas'O R'alai (Legends)",
+   "sizes": [
+    [
+     1,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "The Twin Lance",
+   "sizes": [
+    [
+     2,
+     250
+    ]
+   ]
+  },
+  {
+   "name": "Cadre Fireblade",
+   "sizes": [
+    [
+     1,
+     40
+    ]
+   ]
+  },
+  {
+   "name": "Commander in Coldstar Battlesuit",
+   "sizes": [
+    [
+     1,
+     95
+    ]
+   ]
+  },
+  {
+   "name": "Commander in Crisis Battlesuit (Legends)",
+   "sizes": [
+    [
+     1,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Commander in Enforcer Battlesuit",
+   "sizes": [
+    [
+     1,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Ethereal",
+   "sizes": [
+    [
+     1,
+     40
+    ]
+   ]
+  },
+  {
+   "name": "Firesight Team",
+   "sizes": [
+    [
+     1,
+     55
+    ]
+   ]
+  },
+  {
+   "name": "Kroot Flesh Shaper",
+   "sizes": [
+    [
+     1,
+     45
+    ]
+   ]
+  },
+  {
+   "name": "Kroot Lone-Spear",
+   "sizes": [
+    [
+     1,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Kroot Trail Shaper",
+   "sizes": [
+    [
+     1,
+     50
+    ]
+   ]
+  },
+  {
+   "name": "Kroot War Shaper",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Breacher Team",
+   "sizes": [
+    [
+     10,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Strike Team",
+   "sizes": [
+    [
+     10,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Kroot Carnivores",
+   "sizes": [
+    [
+     10,
+     65
+    ],
+    [
+     20,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Kroot Farstalkers",
+   "sizes": [
+    [
+     12,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Pathfinder Team",
+   "sizes": [
+    [
+     10,
+     85
+    ]
+   ]
+  },
+  {
+   "name": "Stealth Battlesuits",
+   "sizes": [
+    [
+     5,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Vespid Stingwings",
+   "sizes": [
+    [
+     5,
+     70
+    ],
+    [
+     10,
+     115
+    ]
+   ]
+  },
+  {
+   "name": "Knarloc Riders (Legends)",
+   "sizes": [
+    [
+     3,
+     110
+    ]
+   ]
+  },
+  {
+   "name": "Krootox Rampagers",
+   "sizes": [
+    [
+     3,
+     85
+    ],
+    [
+     6,
+     170
+    ]
+   ]
+  },
+  {
+   "name": "Krootox Riders",
+   "sizes": [
+    [
+     1,
+     45
+    ],
+    [
+     2,
+     60
+    ],
+    [
+     3,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Kroot Hounds",
+   "sizes": [
+    [
+     5,
+     45
+    ],
+    [
+     10,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Great Knarloc (Legends)",
+   "sizes": [
+    [
+     1,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "AX-1-0 Tiger Shark",
+   "sizes": [
+    [
+     1,
+     315
+    ]
+   ]
+  },
+  {
+   "name": "Barracuda (Legends)",
+   "sizes": [
+    [
+     1,
+     220
+    ]
+   ]
+  },
+  {
+   "name": "Broadside Battlesuits",
+   "sizes": [
+    [
+     1,
+     75
+    ],
+    [
+     2,
+     150
+    ],
+    [
+     3,
+     255
+    ]
+   ]
+  },
+  {
+   "name": "Crisis Battlesuits (Legends)",
+   "sizes": [
+    [
+     3,
+     200
+    ],
+    [
+     6,
+     400
+    ]
+   ]
+  },
+  {
+   "name": "Crisis Fireknife Battlesuits",
+   "sizes": [
+    [
+     3,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Crisis Starscythe Battlesuits",
+   "sizes": [
+    [
+     3,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Crisis Sunforge Battlesuits",
+   "sizes": [
+    [
+     3,
+     125
+    ]
+   ]
+  },
+  {
+   "name": "Ghostkeel Battlesuit",
+   "sizes": [
+    [
+     1,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Hammerhead Gunship",
+   "sizes": [
+    [
+     1,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Heavy Gun Drones (Legends)",
+   "sizes": [
+    [
+     2,
+     45
+    ]
+   ]
+  },
+  {
+   "name": "Manta",
+   "sizes": [
+    [
+     1,
+     2100
+    ]
+   ]
+  },
+  {
+   "name": "Orca Dropship (Legends)",
+   "sizes": [
+    [
+     1,
+     275
+    ]
+   ]
+  },
+  {
+   "name": "Piranhas",
+   "sizes": [
+    [
+     1,
+     65
+    ],
+    [
+     2,
+     110
+    ],
+    [
+     3,
+     165
+    ]
+   ]
+  },
+  {
+   "name": "R'varna Battlesuit (Legends)",
+   "sizes": [
+    [
+     1,
+     200
+    ]
+   ]
+  },
+  {
+   "name": "Razorshark Strike Fighter",
+   "sizes": [
+    [
+     1,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Remora Stealth Drones (Legends)",
+   "sizes": [
+    [
+     2,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Riptide Battlesuit",
+   "sizes": [
+    [
+     1,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Sky Ray Gunship",
+   "sizes": [
+    [
+     1,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Stormsurge",
+   "sizes": [
+    [
+     1,
+     360
+    ]
+   ]
+  },
+  {
+   "name": "Sun Shark Bomber",
+   "sizes": [
+    [
+     1,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Ta'unar Supremacy Armour",
+   "sizes": [
+    [
+     1,
+     790
+    ]
+   ]
+  },
+  {
+   "name": "Tetras (Legends)",
+   "sizes": [
+    [
+     2,
+     80
+    ],
+    [
+     4,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Tiger Shark",
+   "sizes": [
+    [
+     1,
+     395
+    ]
+   ]
+  },
+  {
+   "name": "Tx42 Piranha (Legends)",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Xv9 Hazard Battlesuits (Legends)",
+   "sizes": [
+    [
+     1,
+     55
+    ],
+    [
+     2,
+     110
+    ]
+   ]
+  },
+  {
+   "name": "Y'vahra Battlesuit (Legends)",
+   "sizes": [
+    [
+     1,
+     210
+    ]
+   ]
+  },
+  {
+   "name": "Drone Sentry Turret (Legends)",
+   "sizes": [
+    [
+     1,
+     50
+    ]
+   ]
+  },
+  {
+   "name": "Remote Sensor Tower (Legends)",
+   "sizes": [
+    [
+     1,
+     50
+    ]
+   ]
+  },
+  {
+   "name": "Tidewall Droneport",
+   "sizes": [
+    [
+     1,
+     85
+    ]
+   ]
+  },
+  {
+   "name": "Tidewall Gunrig",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Tidewall Shieldline",
+   "sizes": [
+    [
+     1,
+     85
+    ]
+   ]
+  },
+  {
+   "name": "Devilfish",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  }
+ ],
+ "enhancements": [
+  {
+   "name": "Admired Leader",
+   "detachment": "Auxiliary Cadre",
+   "pts": 20
+  },
+  {
+   "name": "Student of Kauyon",
+   "detachment": "Auxiliary Cadre",
+   "pts": 20
+  },
+  {
+   "name": "Plasma Accelerator Rifle",
+   "detachment": "Experimental Prototype Cadre",
+   "pts": 20
+  },
+  {
+   "name": "Supernova Launcher",
+   "detachment": "Experimental Prototype Cadre",
+   "pts": 15
+  },
+  {
+   "name": "Thermoneutronic Projector",
+   "detachment": "Experimental Prototype Cadre",
+   "pts": 15
+  },
+  {
+   "name": "Exemplar of the Kauyon",
+   "detachment": "Kauyon",
+   "pts": 20
+  },
+  {
+   "name": "Precision of the Patient Hunter",
+   "detachment": "Kauyon",
+   "pts": 15
+  },
+  {
+   "name": "Solid-image Projection Unit",
+   "detachment": "Kauyon",
+   "pts": 20
+  },
+  {
+   "name": "Through Unity, Devastation",
+   "detachment": "Kauyon",
+   "pts": 30
+  },
+  {
+   "name": "Borthrod Gland",
+   "detachment": "Kroot Hunting Pack",
+   "pts": 15
+  },
+  {
+   "name": "Kroothawk Flock",
+   "detachment": "Kroot Hunting Pack",
+   "pts": 10
+  },
+  {
+   "name": "Nomadic Hunter",
+   "detachment": "Kroot Hunting Pack",
+   "pts": 20
+  },
+  {
+   "name": "Root-carved Weapons",
+   "detachment": "Kroot Hunting Pack",
+   "pts": 10
+  },
+  {
+   "name": "Coordinated Exploitation",
+   "detachment": "Mont'ka",
+   "pts": 30
+  },
+  {
+   "name": "Exemplar of the Mont'ka",
+   "detachment": "Mont'ka",
+   "pts": 10
+  },
+  {
+   "name": "Strategic Conqueror",
+   "detachment": "Mont'ka",
+   "pts": 15
+  },
+  {
+   "name": "Strike Swiftly",
+   "detachment": "Mont'ka",
+   "pts": 45
+  },
+  {
+   "name": "Internal Grenade Racks",
+   "detachment": "Retaliation Cadre",
+   "pts": 20
+  },
+  {
+   "name": "Prototype Weapon System",
+   "detachment": "Retaliation Cadre",
+   "pts": 15
+  },
+  {
+   "name": "Puretide Engram Neurochip",
+   "detachment": "Retaliation Cadre",
+   "pts": 15
+  },
+  {
+   "name": "Starflare Ignition System",
+   "detachment": "Retaliation Cadre",
+   "pts": 20
+  }
+ ],
+ "fetchedAt": "2026-12-20"
+}

@@ -1,0 +1,2042 @@
+{
+ "faction": "Space Wolves",
+ "updated": "2026-12-09",
+ "source": "Warmind (warmind.online), Munitorum Field Manual points",
+ "url": "https://warmind.online/factions/space-wolves",
+ "units": [
+  {
+   "name": "Arjac Rockfist",
+   "sizes": [
+    [
+     1,
+     105
+    ]
+   ]
+  },
+  {
+   "name": "Bjorn the Fell-Handed",
+   "sizes": [
+    [
+     1,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Canis Wolfborn (Legends)",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Carab Culln the Risen (Legends)",
+   "sizes": [
+    [
+     1,
+     250
+    ]
+   ]
+  },
+  {
+   "name": "Ferren Areios (Legends)",
+   "sizes": [
+    [
+     1,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Harald Deathwolf (Legends)",
+   "sizes": [
+    [
+     1,
+     85
+    ]
+   ]
+  },
+  {
+   "name": "Krom Dragongaze (Legends)",
+   "sizes": [
+    [
+     1,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Logan Grimnar",
+   "sizes": [
+    [
+     1,
+     170
+    ]
+   ]
+  },
+  {
+   "name": "Logan Grimnar on Stormrider (Legends)",
+   "sizes": [
+    [
+     1,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Lukas the Trickster (Legends)",
+   "sizes": [
+    [
+     1,
+     50
+    ]
+   ]
+  },
+  {
+   "name": "Murderfang",
+   "sizes": [
+    [
+     1,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Njal Stormcaller",
+   "sizes": [
+    [
+     1,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Ragnar Blackmane",
+   "sizes": [
+    [
+     1,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Ulrik the Slayer",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Ancient",
+   "sizes": [
+    [
+     1,
+     40
+    ]
+   ]
+  },
+  {
+   "name": "Ancient in Terminator Armour",
+   "sizes": [
+    [
+     1,
+     95
+    ]
+   ]
+  },
+  {
+   "name": "Ancient on Bike (Legends)",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Apothecary on Bike (Legends)",
+   "sizes": [
+    [
+     1,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Bladeguard Ancient",
+   "sizes": [
+    [
+     1,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Captain",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Captain in Gravis Armour",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Captain in Phobos Armour",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Captain in Terminator Armour",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Captain on Bike",
+   "sizes": [
+    [
+     1,
+     110
+    ]
+   ]
+  },
+  {
+   "name": "Captain with Jump Pack",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Chaplain",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Chaplain in Terminator Armour",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Chaplain on Bike",
+   "sizes": [
+    [
+     1,
+     85
+    ]
+   ]
+  },
+  {
+   "name": "Chaplain with Jump Pack",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Company Champion on Bike (Legends)",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Cyberwolf (Legends)",
+   "sizes": [
+    [
+     1,
+     20
+    ]
+   ]
+  },
+  {
+   "name": "Imperial Space Marine (Legends)",
+   "sizes": [
+    [
+     1,
+     40
+    ]
+   ]
+  },
+  {
+   "name": "Iron Priest",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Judiciar",
+   "sizes": [
+    [
+     1,
+     50
+    ]
+   ]
+  },
+  {
+   "name": "Librarian",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Librarian in Phobos Armour",
+   "sizes": [
+    [
+     1,
+     85
+    ]
+   ]
+  },
+  {
+   "name": "Librarian in Terminator Armour",
+   "sizes": [
+    [
+     1,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Librarian on Bike (Legends)",
+   "sizes": [
+    [
+     1,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Librarian with Jump Pack (Legends)",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Lieutenant",
+   "sizes": [
+    [
+     1,
+     50
+    ]
+   ]
+  },
+  {
+   "name": "Lieutenant in Phobos Armour",
+   "sizes": [
+    [
+     1,
+     40
+    ]
+   ]
+  },
+  {
+   "name": "Lieutenant in Reiver Armour (Legends)",
+   "sizes": [
+    [
+     1,
+     45
+    ]
+   ]
+  },
+  {
+   "name": "Lieutenant with Combi-Weapon",
+   "sizes": [
+    [
+     1,
+     85
+    ]
+   ]
+  },
+  {
+   "name": "Primaris Company Champion (Legends)",
+   "sizes": [
+    [
+     1,
+     55
+    ]
+   ]
+  },
+  {
+   "name": "Techmarine",
+   "sizes": [
+    [
+     1,
+     55
+    ]
+   ]
+  },
+  {
+   "name": "Techmarine on Bike (Legends)",
+   "sizes": [
+    [
+     1,
+     110
+    ]
+   ]
+  },
+  {
+   "name": "Wolf Guard Battle Leader",
+   "sizes": [
+    [
+     1,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Wolf Guard Battle Leader in Terminator Armour (Legends)",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Wolf Guard Battle Leader on Thunderwolf (Legends)",
+   "sizes": [
+    [
+     1,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Wolf Guard Pack Leader (Legends)",
+   "sizes": [
+    [
+     1,
+     30
+    ]
+   ]
+  },
+  {
+   "name": "Wolf Guard Pack Leader in Terminator Armour (Legends)",
+   "sizes": [
+    [
+     1,
+     40
+    ]
+   ]
+  },
+  {
+   "name": "Wolf Guard Pack Leader with Jump Pack (Legends)",
+   "sizes": [
+    [
+     1,
+     35
+    ]
+   ]
+  },
+  {
+   "name": "Wolf Lord on Thunderwolf (Legends)",
+   "sizes": [
+    [
+     1,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Wolf Priest",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Assault Intercessor Squad",
+   "sizes": [
+    [
+     5,
+     80
+    ],
+    [
+     10,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Blood Claws",
+   "sizes": [
+    [
+     10,
+     150
+    ],
+    [
+     20,
+     290
+    ]
+   ]
+  },
+  {
+   "name": "Grey Hunters",
+   "sizes": [
+    [
+     10,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Heavy Intercessor Squad",
+   "sizes": [
+    [
+     5,
+     115
+    ],
+    [
+     10,
+     230
+    ]
+   ]
+  },
+  {
+   "name": "Intercessor Squad",
+   "sizes": [
+    [
+     5,
+     80
+    ],
+    [
+     10,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Aggressor Squad",
+   "sizes": [
+    [
+     3,
+     95
+    ],
+    [
+     6,
+     190
+    ]
+   ]
+  },
+  {
+   "name": "Assault Intercessors with Jump Packs",
+   "sizes": [
+    [
+     5,
+     90
+    ],
+    [
+     10,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Assault Squad (Legends)",
+   "sizes": [
+    [
+     5,
+     95
+    ],
+    [
+     10,
+     190
+    ]
+   ]
+  },
+  {
+   "name": "Assault Squad with Jump Packs (Legends)",
+   "sizes": [
+    [
+     5,
+     115
+    ],
+    [
+     10,
+     230
+    ]
+   ]
+  },
+  {
+   "name": "Astartes Servitors (Legends)",
+   "sizes": [
+    [
+     4,
+     55
+    ]
+   ]
+  },
+  {
+   "name": "Bladeguard Veteran Squad",
+   "sizes": [
+    [
+     3,
+     95
+    ],
+    [
+     6,
+     190
+    ]
+   ]
+  },
+  {
+   "name": "Centurion Assault Squad (Legends)",
+   "sizes": [
+    [
+     3,
+     150
+    ],
+    [
+     6,
+     300
+    ]
+   ]
+  },
+  {
+   "name": "Centurion Devastator Squad (Legends)",
+   "sizes": [
+    [
+     3,
+     175
+    ],
+    [
+     6,
+     350
+    ]
+   ]
+  },
+  {
+   "name": "Command Squad (Legends)",
+   "sizes": [
+    [
+     5,
+     165
+    ]
+   ]
+  },
+  {
+   "name": "Company Heroes",
+   "sizes": [
+    [
+     4,
+     135
+    ]
+   ]
+  },
+  {
+   "name": "Damned Legionnaires",
+   "sizes": [
+    [
+     10,
+     165
+    ]
+   ]
+  },
+  {
+   "name": "Desolation Squad",
+   "sizes": [
+    [
+     5,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Eliminator Squad",
+   "sizes": [
+    [
+     3,
+     85
+    ]
+   ]
+  },
+  {
+   "name": "Eradicator Squad with Heavy Bolters",
+   "sizes": [
+    [
+     3,
+     100
+    ],
+    [
+     6,
+     215
+    ]
+   ]
+  },
+  {
+   "name": "Eradicator Squad with Melta Rifles",
+   "sizes": [
+    [
+     3,
+     110
+    ],
+    [
+     6,
+     200
+    ]
+   ]
+  },
+  {
+   "name": "Hellblaster Squad",
+   "sizes": [
+    [
+     5,
+     115
+    ],
+    [
+     10,
+     230
+    ]
+   ]
+  },
+  {
+   "name": "Hounds of Morkai (Legends)",
+   "sizes": [
+    [
+     5,
+     95
+    ],
+    [
+     10,
+     190
+    ]
+   ]
+  },
+  {
+   "name": "Inceptor Squad",
+   "sizes": [
+    [
+     3,
+     130
+    ],
+    [
+     6,
+     260
+    ]
+   ]
+  },
+  {
+   "name": "Incursor Squad",
+   "sizes": [
+    [
+     5,
+     95
+    ],
+    [
+     10,
+     170
+    ]
+   ]
+  },
+  {
+   "name": "Infernus Squad",
+   "sizes": [
+    [
+     5,
+     95
+    ],
+    [
+     10,
+     190
+    ]
+   ]
+  },
+  {
+   "name": "Infiltrator Squad",
+   "sizes": [
+    [
+     5,
+     85
+    ],
+    [
+     10,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Long Fangs (Legends)",
+   "sizes": [
+    [
+     5,
+     120
+    ],
+    [
+     6,
+     145
+    ]
+   ]
+  },
+  {
+   "name": "Reiver Squad",
+   "sizes": [
+    [
+     5,
+     85
+    ],
+    [
+     10,
+     165
+    ]
+   ]
+  },
+  {
+   "name": "Relic Terminator Squad (Legends)",
+   "sizes": [
+    [
+     5,
+     200
+    ],
+    [
+     10,
+     400
+    ]
+   ]
+  },
+  {
+   "name": "Scout Sniper Squad (Legends)",
+   "sizes": [
+    [
+     5,
+     75
+    ],
+    [
+     10,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Scout Squad",
+   "sizes": [
+    [
+     5,
+     65
+    ],
+    [
+     10,
+     120
+    ]
+   ]
+  },
+  {
+   "name": "Skyclaws (Legends)",
+   "sizes": [
+    [
+     5,
+     90
+    ],
+    [
+     10,
+     165
+    ],
+    [
+     15,
+     240
+    ]
+   ]
+  },
+  {
+   "name": "Sternguard Veteran Squad",
+   "sizes": [
+    [
+     5,
+     105
+    ],
+    [
+     10,
+     210
+    ]
+   ]
+  },
+  {
+   "name": "Suppressor Squad (Legends)",
+   "sizes": [
+    [
+     3,
+     85
+    ]
+   ]
+  },
+  {
+   "name": "Terminator Assault Squad",
+   "sizes": [
+    [
+     5,
+     170
+    ],
+    [
+     10,
+     360
+    ]
+   ]
+  },
+  {
+   "name": "Terminator Squad",
+   "sizes": [
+    [
+     5,
+     190
+    ],
+    [
+     10,
+     400
+    ]
+   ]
+  },
+  {
+   "name": "Vanguard Veteran Squad (Legends)",
+   "sizes": [
+    [
+     5,
+     120
+    ],
+    [
+     10,
+     240
+    ]
+   ]
+  },
+  {
+   "name": "Vanguard Veteran Squad with Jump Packs",
+   "sizes": [
+    [
+     5,
+     100
+    ],
+    [
+     10,
+     210
+    ]
+   ]
+  },
+  {
+   "name": "Wolf Guard (Legends)",
+   "sizes": [
+    [
+     5,
+     85
+    ],
+    [
+     10,
+     170
+    ]
+   ]
+  },
+  {
+   "name": "Wolf Guard Terminators",
+   "sizes": [
+    [
+     5,
+     180
+    ],
+    [
+     10,
+     385
+    ]
+   ]
+  },
+  {
+   "name": "Wolf Scouts",
+   "sizes": [
+    [
+     6,
+     95
+    ],
+    [
+     12,
+     190
+    ]
+   ]
+  },
+  {
+   "name": "Wulfen",
+   "sizes": [
+    [
+     5,
+     90
+    ],
+    [
+     10,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Wulfen with Storm Shields",
+   "sizes": [
+    [
+     5,
+     130
+    ],
+    [
+     10,
+     275
+    ]
+   ]
+  },
+  {
+   "name": "Attack Bike Squad (Legends)",
+   "sizes": [
+    [
+     1,
+     55
+    ],
+    [
+     2,
+     110
+    ],
+    [
+     3,
+     165
+    ]
+   ]
+  },
+  {
+   "name": "Bike Squad (Legends)",
+   "sizes": [
+    [
+     3,
+     80
+    ],
+    [
+     6,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Company Veterans on Bikes (Legends)",
+   "sizes": [
+    [
+     2,
+     110
+    ],
+    [
+     5,
+     275
+    ]
+   ]
+  },
+  {
+   "name": "Invader ATVs",
+   "sizes": [
+    [
+     1,
+     65
+    ],
+    [
+     2,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Outrider Squad",
+   "sizes": [
+    [
+     3,
+     90
+    ],
+    [
+     6,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Scout Bike Squad (Legends)",
+   "sizes": [
+    [
+     3,
+     75
+    ],
+    [
+     6,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Thunderwolf Cavalry",
+   "sizes": [
+    [
+     3,
+     115
+    ],
+    [
+     6,
+     240
+    ]
+   ]
+  },
+  {
+   "name": "Fenrisian Wolves",
+   "sizes": [
+    [
+     5,
+     45
+    ],
+    [
+     10,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Astraeus",
+   "sizes": [
+    [
+     1,
+     550
+    ]
+   ]
+  },
+  {
+   "name": "Ballistus Dreadnought",
+   "sizes": [
+    [
+     1,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Brutalis Dreadnought",
+   "sizes": [
+    [
+     1,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Caestus Assault Ram (Legends)",
+   "sizes": [
+    [
+     1,
+     215
+    ]
+   ]
+  },
+  {
+   "name": "Cerberus (Legends)",
+   "sizes": [
+    [
+     1,
+     270
+    ]
+   ]
+  },
+  {
+   "name": "Chaplain Venerable Dreadnought (Legends)",
+   "sizes": [
+    [
+     1,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Deathstorm Drop Pod (Legends)",
+   "sizes": [
+    [
+     1,
+     95
+    ]
+   ]
+  },
+  {
+   "name": "Deimos Predator (Legends)",
+   "sizes": [
+    [
+     1,
+     115
+    ]
+   ]
+  },
+  {
+   "name": "Deredeo Dreadnought (Legends)",
+   "sizes": [
+    [
+     1,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Dreadnought (Legends)",
+   "sizes": [
+    [
+     1,
+     135
+    ]
+   ]
+  },
+  {
+   "name": "Dreadnought Drop Pod (Legends)",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Falchion (Legends)",
+   "sizes": [
+    [
+     1,
+     420
+    ]
+   ]
+  },
+  {
+   "name": "Fellblade (Legends)",
+   "sizes": [
+    [
+     1,
+     480
+    ]
+   ]
+  },
+  {
+   "name": "Fire Raptor Gunship (Legends)",
+   "sizes": [
+    [
+     1,
+     290
+    ]
+   ]
+  },
+  {
+   "name": "Firestrike Servo-turrets",
+   "sizes": [
+    [
+     1,
+     80
+    ],
+    [
+     2,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Gladiator Lancer",
+   "sizes": [
+    [
+     1,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Gladiator Reaper",
+   "sizes": [
+    [
+     1,
+     165
+    ]
+   ]
+  },
+  {
+   "name": "Gladiator Valiant",
+   "sizes": [
+    [
+     1,
+     165
+    ]
+   ]
+  },
+  {
+   "name": "Hunter (Legends)",
+   "sizes": [
+    [
+     1,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Invictor Tactical Warsuit",
+   "sizes": [
+    [
+     1,
+     145
+    ]
+   ]
+  },
+  {
+   "name": "Ironclad Dreadnought (Legends)",
+   "sizes": [
+    [
+     1,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Javelin Attack Speeder (Legends)",
+   "sizes": [
+    [
+     1,
+     110
+    ]
+   ]
+  },
+  {
+   "name": "Kratos (Legends)",
+   "sizes": [
+    [
+     1,
+     240
+    ]
+   ]
+  },
+  {
+   "name": "Land Raider",
+   "sizes": [
+    [
+     1,
+     245
+    ]
+   ]
+  },
+  {
+   "name": "Land Raider Achilles (Legends)",
+   "sizes": [
+    [
+     1,
+     230
+    ]
+   ]
+  },
+  {
+   "name": "Land Raider Crusader",
+   "sizes": [
+    [
+     1,
+     220
+    ]
+   ]
+  },
+  {
+   "name": "Land Raider Excelsior (Legends)",
+   "sizes": [
+    [
+     1,
+     250
+    ]
+   ]
+  },
+  {
+   "name": "Land Raider Helios (Legends)",
+   "sizes": [
+    [
+     1,
+     220
+    ]
+   ]
+  },
+  {
+   "name": "Land Raider Prometheus (Legends)",
+   "sizes": [
+    [
+     1,
+     250
+    ]
+   ]
+  },
+  {
+   "name": "Land Raider Proteus (Legends)",
+   "sizes": [
+    [
+     1,
+     220
+    ]
+   ]
+  },
+  {
+   "name": "Land Raider Redeemer",
+   "sizes": [
+    [
+     1,
+     260
+    ]
+   ]
+  },
+  {
+   "name": "Land Speeder",
+   "sizes": [
+    [
+     1,
+     115
+    ]
+   ]
+  },
+  {
+   "name": "Land Speeder Tempest (Legends)",
+   "sizes": [
+    [
+     1,
+     95
+    ]
+   ]
+  },
+  {
+   "name": "Land Speeder Tornado (Legends)",
+   "sizes": [
+    [
+     1,
+     95
+    ]
+   ]
+  },
+  {
+   "name": "Land Speeder Typhoon (Legends)",
+   "sizes": [
+    [
+     1,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Leviathan Dreadnought (Legends)",
+   "sizes": [
+    [
+     1,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Mastodon (Legends)",
+   "sizes": [
+    [
+     1,
+     540
+    ]
+   ]
+  },
+  {
+   "name": "Mortis Dreadnought (Legends)",
+   "sizes": [
+    [
+     1,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Predator Annihilator (Legends)",
+   "sizes": [
+    [
+     1,
+     135
+    ]
+   ]
+  },
+  {
+   "name": "Predator Destructor (Legends)",
+   "sizes": [
+    [
+     1,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Rapier Carrier (Legends)",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Redemptor Dreadnought",
+   "sizes": [
+    [
+     1,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Relic Contemptor Dreadnought (Legends)",
+   "sizes": [
+    [
+     1,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Repulsor",
+   "sizes": [
+    [
+     1,
+     200
+    ]
+   ]
+  },
+  {
+   "name": "Repulsor Executioner",
+   "sizes": [
+    [
+     1,
+     270
+    ]
+   ]
+  },
+  {
+   "name": "Rhino Primaris (Legends)",
+   "sizes": [
+    [
+     1,
+     95
+    ]
+   ]
+  },
+  {
+   "name": "Sicaran (Legends)",
+   "sizes": [
+    [
+     1,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Sokar-Pattern Stormbird (Legends)",
+   "sizes": [
+    [
+     1,
+     900
+    ]
+   ]
+  },
+  {
+   "name": "Spartan (Legends)",
+   "sizes": [
+    [
+     1,
+     300
+    ]
+   ]
+  },
+  {
+   "name": "Stalker (Legends)",
+   "sizes": [
+    [
+     1,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Storm Eagle Gunship (Legends)",
+   "sizes": [
+    [
+     1,
+     250
+    ]
+   ]
+  },
+  {
+   "name": "Storm Speeder Hailstrike",
+   "sizes": [
+    [
+     1,
+     110
+    ]
+   ]
+  },
+  {
+   "name": "Storm Speeder Hammerstrike",
+   "sizes": [
+    [
+     1,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Storm Speeder Thunderstrike",
+   "sizes": [
+    [
+     1,
+     155
+    ]
+   ]
+  },
+  {
+   "name": "Stormfang Gunship (Legends)",
+   "sizes": [
+    [
+     1,
+     300
+    ]
+   ]
+  },
+  {
+   "name": "Stormhawk Interceptor (Legends)",
+   "sizes": [
+    [
+     1,
+     155
+    ]
+   ]
+  },
+  {
+   "name": "Stormraven Gunship (Legends)",
+   "sizes": [
+    [
+     1,
+     280
+    ]
+   ]
+  },
+  {
+   "name": "Stormtalon Gunship (Legends)",
+   "sizes": [
+    [
+     1,
+     165
+    ]
+   ]
+  },
+  {
+   "name": "Stormwolf (Legends)",
+   "sizes": [
+    [
+     1,
+     250
+    ]
+   ]
+  },
+  {
+   "name": "Tarantula Air Defence Battery (Legends)",
+   "sizes": [
+    [
+     1,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Tarantula Sentry Battery (Legends)",
+   "sizes": [
+    [
+     1,
+     30
+    ],
+    [
+     2,
+     60
+    ],
+    [
+     3,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Terminus Ultra (Legends)",
+   "sizes": [
+    [
+     1,
+     285
+    ]
+   ]
+  },
+  {
+   "name": "Terrax-Pattern Termite (Legends)",
+   "sizes": [
+    [
+     1,
+     200
+    ]
+   ]
+  },
+  {
+   "name": "Thunderfire Cannon (Legends)",
+   "sizes": [
+    [
+     2,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Thunderhawk Gunship",
+   "sizes": [
+    [
+     1,
+     850
+    ]
+   ]
+  },
+  {
+   "name": "Thunderhawk Transporter (Legends)",
+   "sizes": [
+    [
+     1,
+     495
+    ]
+   ]
+  },
+  {
+   "name": "Typhon (Legends)",
+   "sizes": [
+    [
+     1,
+     320
+    ]
+   ]
+  },
+  {
+   "name": "Venerable Dreadnought",
+   "sizes": [
+    [
+     1,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Vindicator (Legends)",
+   "sizes": [
+    [
+     1,
+     185
+    ]
+   ]
+  },
+  {
+   "name": "Vindicator Laser Destroyer (Legends)",
+   "sizes": [
+    [
+     1,
+     175
+    ]
+   ]
+  },
+  {
+   "name": "Whirlwind (Legends)",
+   "sizes": [
+    [
+     1,
+     175
+    ]
+   ]
+  },
+  {
+   "name": "Whirlwind Scorpius (Legends)",
+   "sizes": [
+    [
+     1,
+     115
+    ]
+   ]
+  },
+  {
+   "name": "Wulfen Dreadnought",
+   "sizes": [
+    [
+     1,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Xiphon Interceptor (Legends)",
+   "sizes": [
+    [
+     1,
+     115
+    ]
+   ]
+  },
+  {
+   "name": "Hammerfall Bunker (Legends)",
+   "sizes": [
+    [
+     1,
+     175
+    ]
+   ]
+  },
+  {
+   "name": "Drop Pod",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Impulsor",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Land Speeder Storm (Legends)",
+   "sizes": [
+    [
+     1,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Razorback (Legends)",
+   "sizes": [
+    [
+     1,
+     95
+    ]
+   ]
+  },
+  {
+   "name": "Relic Razorback (Legends)",
+   "sizes": [
+    [
+     1,
+     105
+    ]
+   ]
+  },
+  {
+   "name": "Rhino",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  }
+ ],
+ "enhancements": [
+  {
+   "name": "A Giant Amongst Giants",
+   "detachment": "Champions of Fenris",
+   "pts": 15
+  },
+  {
+   "name": "Preyslayer",
+   "detachment": "Champions of Fenris",
+   "pts": 15
+  },
+  {
+   "name": "Hunter's Guile",
+   "detachment": "Saga of the Beastslayer",
+   "pts": 20
+  },
+  {
+   "name": "Wolf-touched",
+   "detachment": "Saga of the Beastslayer",
+   "pts": 25
+  },
+  {
+   "name": "Chariots of the Storm",
+   "detachment": "Saga of the Great Wolf",
+   "pts": 25
+  },
+  {
+   "name": "Grimnar's Mark",
+   "detachment": "Saga of the Great Wolf",
+   "pts": 15
+  },
+  {
+   "name": "Howlmaw",
+   "detachment": "Saga of the Great Wolf",
+   "pts": 15
+  },
+  {
+   "name": "Skjald's Foretelling",
+   "detachment": "Saga of the Great Wolf",
+   "pts": 20
+  },
+  {
+   "name": "Relentless Advance",
+   "detachment": "Gravis Linebreaker Force",
+   "pts": 20
+  },
+  {
+   "name": "Indefatigable Fortitude",
+   "detachment": "Gravis Linebreaker Force",
+   "pts": 20
+  },
+  {
+   "name": "Narthecis Gauntlet",
+   "detachment": "Gravis Siege Force",
+   "pts": 20
+  },
+  {
+   "name": "Adept of the Codex",
+   "detachment": "Gladius Task Force",
+   "pts": 20
+  },
+  {
+   "name": "Artificer Armour",
+   "detachment": "Gladius Task Force",
+   "pts": 15
+  },
+  {
+   "name": "Laurels of Triumph",
+   "detachment": "Gladius Task Force",
+   "pts": 20
+  },
+  {
+   "name": "Standard of the Emperor Ascendant",
+   "detachment": "Gladius Task Force",
+   "pts": 25
+  },
+  {
+   "name": "Imperium's Sword",
+   "detachment": "Assault Brethren",
+   "pts": 30
+  },
+  {
+   "name": "Tactical Insight",
+   "detachment": "Tactical Brethren",
+   "pts": 15
+  },
+  {
+   "name": "Laurels of Vigilance",
+   "detachment": "Tactical Brethren",
+   "pts": 10
+  },
+  {
+   "name": "Master-forged Firearms",
+   "detachment": "Devastator Brethren",
+   "pts": 15
+  },
+  {
+   "name": "Honour of Vigilance",
+   "detachment": "Devastator Brethren",
+   "pts": 20
+  },
+  {
+   "name": "Champion of the First Company",
+   "detachment": "Terminator Storm Force",
+   "pts": 20
+  },
+  {
+   "name": "Corporeum Reliquary",
+   "detachment": "Terminator Storm Force",
+   "pts": 25
+  },
+  {
+   "name": "Martial Paragon",
+   "detachment": "Tacticus Attack Force",
+   "pts": 10
+  },
+  {
+   "name": "Spearpoint War Leader",
+   "detachment": "Tacticus Attack Force",
+   "pts": 15
+  },
+  {
+   "name": "Cyber-familiar",
+   "detachment": "Tacticus Firestorm Force",
+   "pts": 15
+  },
+  {
+   "name": "Tempered in Battle (Aura)",
+   "detachment": "Tacticus Firestorm Force",
+   "pts": 10
+  },
+  {
+   "name": "Venator Omni-auspex",
+   "detachment": "Phobos Shadow Force",
+   "pts": 15
+  },
+  {
+   "name": "Execute and Redeploy",
+   "detachment": "Phobos Shadow Force",
+   "pts": 25
+  },
+  {
+   "name": "Seal of Shrouding",
+   "detachment": "Phobos Shock Force",
+   "pts": 15
+  },
+  {
+   "name": "Venator Omni-auspex",
+   "detachment": "Phobos Shock Force",
+   "pts": 15
+  },
+  {
+   "name": "Linebreaker Onslaught",
+   "detachment": "Gauntlet Task Force",
+   "pts": 20
+  },
+  {
+   "name": "Damocles-class Uplink",
+   "detachment": "Gauntlet Task Force",
+   "pts": 15
+  },
+  {
+   "name": "Beacon Angelis",
+   "detachment": "Deathwatch Support",
+   "pts": 25
+  }
+ ],
+ "fetchedAt": "2026-12-20"
+}

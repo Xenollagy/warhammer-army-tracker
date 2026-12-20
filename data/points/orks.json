@@ -1,0 +1,1011 @@
+{
+ "faction": "Orks",
+ "updated": "2026-12-09",
+ "source": "Warmind (warmind.online), Munitorum Field Manual points",
+ "url": "https://warmind.online/factions/orks",
+ "units": [
+  {
+   "name": "Boss Snikrot",
+   "sizes": [
+    [
+     1,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Boss Zagstruk (Legends)",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Da Red Gobbo (Legends)",
+   "sizes": [
+    [
+     1,
+     40
+    ]
+   ]
+  },
+  {
+   "name": "Da Red Gobbo's Squigmobile (Legends)",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Ghazghkull Thraka",
+   "sizes": [
+    [
+     1,
+     290
+    ]
+   ]
+  },
+  {
+   "name": "Kaptin Badrukk (Legends)",
+   "sizes": [
+    [
+     1,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Mad Dok Grotsnik (Legends)",
+   "sizes": [
+    [
+     1,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Mozrog Skragbad",
+   "sizes": [
+    [
+     1,
+     170
+    ]
+   ]
+  },
+  {
+   "name": "Nazdreg",
+   "sizes": [
+    [
+     1,
+     175
+    ]
+   ]
+  },
+  {
+   "name": "Ufthak Blackhawk (Legends)",
+   "sizes": [
+    [
+     1,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Wazdakka Gutsmek",
+   "sizes": [
+    [
+     1,
+     200
+    ]
+   ]
+  },
+  {
+   "name": "Zodgrod Wortsnagga",
+   "sizes": [
+    [
+     1,
+     50
+    ]
+   ]
+  },
+  {
+   "name": "Bannernob",
+   "sizes": [
+    [
+     1,
+     25
+    ]
+   ]
+  },
+  {
+   "name": "Beastboss",
+   "sizes": [
+    [
+     1,
+     85
+    ]
+   ]
+  },
+  {
+   "name": "Beastboss on Squigosaur",
+   "sizes": [
+    [
+     1,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Big Mek",
+   "sizes": [
+    [
+     1,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Big Mek Dakkarig",
+   "sizes": [
+    [
+     1,
+     165
+    ]
+   ]
+  },
+  {
+   "name": "Big Mek in Mega Armour",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Big Mek on Warbike (Legends)",
+   "sizes": [
+    [
+     1,
+     105
+    ]
+   ]
+  },
+  {
+   "name": "Big Mek with Kustom Force Field (Legends)",
+   "sizes": [
+    [
+     1,
+     55
+    ]
+   ]
+  },
+  {
+   "name": "Big Mek with Shokk Attack Gun",
+   "sizes": [
+    [
+     1,
+     110
+    ]
+   ]
+  },
+  {
+   "name": "Bigboss",
+   "sizes": [
+    [
+     1,
+     50
+    ]
+   ]
+  },
+  {
+   "name": "Deffkilla Wartrike",
+   "sizes": [
+    [
+     1,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Mek",
+   "sizes": [
+    [
+     1,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Painboss",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Painboy",
+   "sizes": [
+    [
+     1,
+     45
+    ]
+   ]
+  },
+  {
+   "name": "Painboy on Warbike (Legends)",
+   "sizes": [
+    [
+     1,
+     85
+    ]
+   ]
+  },
+  {
+   "name": "Runtherd",
+   "sizes": [
+    [
+     1,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "Warboss",
+   "sizes": [
+    [
+     1,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Warboss in Mega Armour",
+   "sizes": [
+    [
+     1,
+     115
+    ]
+   ]
+  },
+  {
+   "name": "Warboss on Warbike (Legends)",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Weirdboy",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Beast Snagga Boyz",
+   "sizes": [
+    [
+     10,
+     80
+    ],
+    [
+     20,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Boyz",
+   "sizes": [
+    [
+     10,
+     85
+    ],
+    [
+     20,
+     170
+    ]
+   ]
+  },
+  {
+   "name": "Breaka Boyz",
+   "sizes": [
+    [
+     6,
+     110
+    ]
+   ]
+  },
+  {
+   "name": "Burna Boyz (Legends)",
+   "sizes": [
+    [
+     5,
+     60
+    ],
+    [
+     10,
+     120
+    ]
+   ]
+  },
+  {
+   "name": "Flash Gitz",
+   "sizes": [
+    [
+     5,
+     110
+    ],
+    [
+     10,
+     220
+    ]
+   ]
+  },
+  {
+   "name": "Gretchin",
+   "sizes": [
+    [
+     10,
+     45
+    ],
+    [
+     20,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Kommandos",
+   "sizes": [
+    [
+     10,
+     115
+    ]
+   ]
+  },
+  {
+   "name": "Lootas (Legends)",
+   "sizes": [
+    [
+     5,
+     50
+    ],
+    [
+     10,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Meganobz",
+   "sizes": [
+    [
+     2,
+     70
+    ],
+    [
+     3,
+     105
+    ],
+    [
+     5,
+     175
+    ],
+    [
+     6,
+     210
+    ]
+   ]
+  },
+  {
+   "name": "Nobz",
+   "sizes": [
+    [
+     5,
+     110
+    ],
+    [
+     10,
+     220
+    ]
+   ]
+  },
+  {
+   "name": "Stormboyz",
+   "sizes": [
+    [
+     5,
+     65
+    ],
+    [
+     10,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Tankbustas",
+   "sizes": [
+    [
+     6,
+     170
+    ]
+   ]
+  },
+  {
+   "name": "Deffkoptas",
+   "sizes": [
+    [
+     3,
+     85
+    ],
+    [
+     6,
+     170
+    ]
+   ]
+  },
+  {
+   "name": "Grot Bomm Launcha (Legends)",
+   "sizes": [
+    [
+     1,
+     50
+    ]
+   ]
+  },
+  {
+   "name": "Nobz on Warbikes (Legends)",
+   "sizes": [
+    [
+     3,
+     125
+    ]
+   ]
+  },
+  {
+   "name": "Skorchas (Legends)",
+   "sizes": [
+    [
+     1,
+     45
+    ],
+    [
+     2,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Squighog Boyz",
+   "sizes": [
+    [
+     4,
+     120
+    ],
+    [
+     8,
+     240
+    ]
+   ]
+  },
+  {
+   "name": "Warbikers",
+   "sizes": [
+    [
+     3,
+     75
+    ],
+    [
+     6,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Wartrakks",
+   "sizes": [
+    [
+     1,
+     70
+    ],
+    [
+     2,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Gargantuan Squiggoth",
+   "sizes": [
+    [
+     1,
+     500
+    ]
+   ]
+  },
+  {
+   "name": "Hunta Rig",
+   "sizes": [
+    [
+     1,
+     165
+    ]
+   ]
+  },
+  {
+   "name": "Kill Rig",
+   "sizes": [
+    [
+     1,
+     185
+    ]
+   ]
+  },
+  {
+   "name": "Squiggoth (Legends)",
+   "sizes": [
+    [
+     1,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Attack Fighta (Legends)",
+   "sizes": [
+    [
+     1,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Battlewagon",
+   "sizes": [
+    [
+     1,
+     170
+    ]
+   ]
+  },
+  {
+   "name": "Big Gunz (Legends)",
+   "sizes": [
+    [
+     1,
+     20
+    ],
+    [
+     2,
+     40
+    ]
+   ]
+  },
+  {
+   "name": "Big Trakk (Legends)",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Blitza-Bommer",
+   "sizes": [
+    [
+     1,
+     115
+    ]
+   ]
+  },
+  {
+   "name": "Burna-Bommer",
+   "sizes": [
+    [
+     1,
+     125
+    ]
+   ]
+  },
+  {
+   "name": "Chinork Warkopta (Legends)",
+   "sizes": [
+    [
+     1,
+     105
+    ]
+   ]
+  },
+  {
+   "name": "Dakkajet",
+   "sizes": [
+    [
+     1,
+     125
+    ]
+   ]
+  },
+  {
+   "name": "Deff Dread",
+   "sizes": [
+    [
+     1,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Deff Rolla Battle Fortress (Legends)",
+   "sizes": [
+    [
+     1,
+     250
+    ]
+   ]
+  },
+  {
+   "name": "Deffkoptas with Big Shootas (Legends)",
+   "sizes": [
+    [
+     3,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Fighta-Bommer (Legends)",
+   "sizes": [
+    [
+     1,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Gorkanaut",
+   "sizes": [
+    [
+     1,
+     305
+    ]
+   ]
+  },
+  {
+   "name": "Grot Mega-Tank (Legends)",
+   "sizes": [
+    [
+     1,
+     110
+    ]
+   ]
+  },
+  {
+   "name": "Grot Tanks (Legends)",
+   "sizes": [
+    [
+     4,
+     155
+    ],
+    [
+     8,
+     310
+    ]
+   ]
+  },
+  {
+   "name": "Gunwagon",
+   "sizes": [
+    [
+     1,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Kannonwagon (Legends)",
+   "sizes": [
+    [
+     1,
+     115
+    ]
+   ]
+  },
+  {
+   "name": "Kill Krusha (Legends)",
+   "sizes": [
+    [
+     1,
+     230
+    ]
+   ]
+  },
+  {
+   "name": "Kill Tank (Legends)",
+   "sizes": [
+    [
+     1,
+     300
+    ]
+   ]
+  },
+  {
+   "name": "Killa Kans",
+   "sizes": [
+    [
+     3,
+     130
+    ],
+    [
+     6,
+     285
+    ]
+   ]
+  },
+  {
+   "name": "Lifta Wagon (Legends)",
+   "sizes": [
+    [
+     1,
+     135
+    ]
+   ]
+  },
+  {
+   "name": "Mega Dread (Legends)",
+   "sizes": [
+    [
+     1,
+     225
+    ]
+   ]
+  },
+  {
+   "name": "Mek Gunz",
+   "sizes": [
+    [
+     1,
+     55
+    ],
+    [
+     2,
+     110
+    ],
+    [
+     3,
+     165
+    ]
+   ]
+  },
+  {
+   "name": "Meka-Dread (Legends)",
+   "sizes": [
+    [
+     1,
+     210
+    ]
+   ]
+  },
+  {
+   "name": "Morkanaut",
+   "sizes": [
+    [
+     1,
+     325
+    ]
+   ]
+  },
+  {
+   "name": "Rukkatrukk Squigbuggies",
+   "sizes": [
+    [
+     1,
+     85
+    ],
+    [
+     2,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Stompa",
+   "sizes": [
+    [
+     1,
+     700
+    ]
+   ]
+  },
+  {
+   "name": "Warbuggies",
+   "sizes": [
+    [
+     1,
+     70
+    ],
+    [
+     2,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Wazbom Blastajet",
+   "sizes": [
+    [
+     1,
+     215
+    ]
+   ]
+  },
+  {
+   "name": "Big'ed Bossbunka",
+   "sizes": [
+    [
+     1,
+     135
+    ]
+   ]
+  },
+  {
+   "name": "Mekboy Workshop (Legends)",
+   "sizes": [
+    [
+     1,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Trukk",
+   "sizes": [
+    [
+     1,
+     70
+    ]
+   ]
+  }
+ ],
+ "enhancements": [
+  {
+   "name": "Headwoppa's Killchoppa",
+   "detachment": "War Horde",
+   "pts": 15
+  },
+  {
+   "name": "Da Boss Is Watchin'",
+   "detachment": "War Horde",
+   "pts": 25
+  },
+  {
+   "name": "Kunnin' But Brutal",
+   "detachment": "War Horde",
+   "pts": 20
+  },
+  {
+   "name": "Follow Me Ladz",
+   "detachment": "War Horde",
+   "pts": 20
+  },
+  {
+   "name": "Ferocious Show Off",
+   "detachment": "Green Tide",
+   "pts": 15
+  },
+  {
+   "name": "Tellyporta Boss",
+   "detachment": "Bully Boyz",
+   "pts": 20
+  },
+  {
+   "name": "Supa-glowy Fing",
+   "detachment": "Shoota Boyz",
+   "pts": 25
+  },
+  {
+   "name": "Targetin' Squigs",
+   "detachment": "Shoota Boyz",
+   "pts": 20
+  },
+  {
+   "name": "Cybork Boosta",
+   "detachment": "Dread Mob",
+   "pts": 10
+  },
+  {
+   "name": "Dreadherder",
+   "detachment": "Dread Mob",
+   "pts": 30
+  },
+  {
+   "name": "Kill Kommanda",
+   "detachment": "Taktikal Brigade",
+   "pts": 20
+  },
+  {
+   "name": "Kaptin's Hat",
+   "detachment": "Wreckas",
+   "pts": 35
+  },
+  {
+   "name": "Glory Hog",
+   "detachment": "Da Big Hunt",
+   "pts": 25
+  },
+  {
+   "name": "It Came From Da Drops",
+   "detachment": "Da Big Hunt",
+   "pts": 20
+  },
+  {
+   "name": "Mekwaaagh! Mastermind",
+   "detachment": "Madcap Meks",
+   "pts": 30
+  },
+  {
+   "name": "Competitive Streak",
+   "detachment": "Kult of Speed",
+   "pts": 15
+  },
+  {
+   "name": "Surly as a Squiggoth",
+   "detachment": "Brute Bosses",
+   "pts": 25
+  },
+  {
+   "name": "Brutal But Kunnin'",
+   "detachment": "Brute Bosses",
+   "pts": 30
+  },
+  {
+   "name": "Blitzboss",
+   "detachment": "Brute Bosses",
+   "pts": 20
+  },
+  {
+   "name": "Proper Killy",
+   "detachment": "Brute Bosses",
+   "pts": 15
+  },
+  {
+   "name": "Morgog's Finkin' Cap",
+   "detachment": "Brute Bosses",
+   "pts": 50
+  },
+  {
+   "name": "Da Gobshot Thunderbuss",
+   "detachment": "Brute Bosses",
+   "pts": 20
+  },
+  {
+   "name": "Da Krunch",
+   "detachment": "Wurrband",
+   "pts": 10
+  },
+  {
+   "name": "'Eadbanger",
+   "detachment": "Wurrband",
+   "pts": 15
+  },
+  {
+   "name": "Warphead",
+   "detachment": "Wurrband",
+   "pts": 25
+  }
+ ],
+ "fetchedAt": "2026-12-20"
+}

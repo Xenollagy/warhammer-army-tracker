@@ -1,0 +1,671 @@
+{
+ "faction": "World Eaters",
+ "updated": "2026-12-09",
+ "source": "Warmind (warmind.online), Munitorum Field Manual points",
+ "url": "https://warmind.online/factions/world-eaters",
+ "units": [
+  {
+   "name": "Angron",
+   "sizes": [
+    [
+     1,
+     350
+    ]
+   ]
+  },
+  {
+   "name": "Khârn the Betrayer",
+   "sizes": [
+    [
+     1,
+     115
+    ]
+   ]
+  },
+  {
+   "name": "Lord Invocatus",
+   "sizes": [
+    [
+     1,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Skarbrand",
+   "sizes": [
+    [
+     1,
+     315
+    ]
+   ]
+  },
+  {
+   "name": "Bloodthirster",
+   "sizes": [
+    [
+     1,
+     310
+    ]
+   ]
+  },
+  {
+   "name": "Daemon Prince of Khorne",
+   "sizes": [
+    [
+     1,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Daemon Prince of Khorne with Wings",
+   "sizes": [
+    [
+     1,
+     170
+    ]
+   ]
+  },
+  {
+   "name": "Lord on Juggernaut",
+   "sizes": [
+    [
+     1,
+     105
+    ]
+   ]
+  },
+  {
+   "name": "Master of Executions",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Slaughterbound",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Bloodletters",
+   "sizes": [
+    [
+     10,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Khorne Berzerkers",
+   "sizes": [
+    [
+     10,
+     180
+    ],
+    [
+     20,
+     340
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Terminators",
+   "sizes": [
+    [
+     5,
+     175
+    ],
+    [
+     10,
+     350
+    ]
+   ]
+  },
+  {
+   "name": "Eightbound",
+   "sizes": [
+    [
+     3,
+     125
+    ],
+    [
+     6,
+     250
+    ]
+   ]
+  },
+  {
+   "name": "Exalted Eightbound",
+   "sizes": [
+    [
+     3,
+     135
+    ],
+    [
+     6,
+     270
+    ]
+   ]
+  },
+  {
+   "name": "Goremongers",
+   "sizes": [
+    [
+     8,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Jakhals",
+   "sizes": [
+    [
+     10,
+     65
+    ],
+    [
+     20,
+     120
+    ]
+   ]
+  },
+  {
+   "name": "Bloodcrushers",
+   "sizes": [
+    [
+     3,
+     95
+    ],
+    [
+     6,
+     190
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Spawn",
+   "sizes": [
+    [
+     2,
+     95
+    ]
+   ]
+  },
+  {
+   "name": "Flesh Hounds",
+   "sizes": [
+    [
+     5,
+     75
+    ],
+    [
+     10,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Blood Slaughterer (Legends)",
+   "sizes": [
+    [
+     1,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Cerberus (Legends)",
+   "sizes": [
+    [
+     1,
+     270
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Land Raider",
+   "sizes": [
+    [
+     1,
+     200
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Predator Annihilator",
+   "sizes": [
+    [
+     1,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Predator Destructor",
+   "sizes": [
+    [
+     1,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Thunderhawk (Legends)",
+   "sizes": [
+    [
+     1,
+     840
+    ]
+   ]
+  },
+  {
+   "name": "Defiler",
+   "sizes": [
+    [
+     1,
+     270
+    ]
+   ]
+  },
+  {
+   "name": "Deredeo Dreadnought (Legends)",
+   "sizes": [
+    [
+     1,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Falchion (Legends)",
+   "sizes": [
+    [
+     1,
+     420
+    ]
+   ]
+  },
+  {
+   "name": "Fellblade (Legends)",
+   "sizes": [
+    [
+     1,
+     480
+    ]
+   ]
+  },
+  {
+   "name": "Fire Raptor Gunship (Legends)",
+   "sizes": [
+    [
+     1,
+     290
+    ]
+   ]
+  },
+  {
+   "name": "Forgefiend",
+   "sizes": [
+    [
+     1,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Greater Brass Scorpion (Legends)",
+   "sizes": [
+    [
+     1,
+     500
+    ]
+   ]
+  },
+  {
+   "name": "Helbrute",
+   "sizes": [
+    [
+     1,
+     120
+    ]
+   ]
+  },
+  {
+   "name": "Heldrake",
+   "sizes": [
+    [
+     1,
+     155
+    ]
+   ]
+  },
+  {
+   "name": "Hell Blade (Legends)",
+   "sizes": [
+    [
+     1,
+     115
+    ]
+   ]
+  },
+  {
+   "name": "Hell Talon (Legends)",
+   "sizes": [
+    [
+     1,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Khorne Lord of Skulls",
+   "sizes": [
+    [
+     1,
+     505
+    ]
+   ]
+  },
+  {
+   "name": "Kratos (Legends)",
+   "sizes": [
+    [
+     1,
+     240
+    ]
+   ]
+  },
+  {
+   "name": "Kytan Ravager (Legends)",
+   "sizes": [
+    [
+     1,
+     400
+    ]
+   ]
+  },
+  {
+   "name": "Land Raider Achilles (Legends)",
+   "sizes": [
+    [
+     1,
+     230
+    ]
+   ]
+  },
+  {
+   "name": "Land Raider Proteus (Legends)",
+   "sizes": [
+    [
+     1,
+     220
+    ]
+   ]
+  },
+  {
+   "name": "Leviathan Dreadnought (Legends)",
+   "sizes": [
+    [
+     1,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Mastodon (Legends)",
+   "sizes": [
+    [
+     1,
+     540
+    ]
+   ]
+  },
+  {
+   "name": "Maulerfiend",
+   "sizes": [
+    [
+     1,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Rapier Carrier (Legends)",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Relic Contemptor Dreadnought (Legends)",
+   "sizes": [
+    [
+     1,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Sicaran Battle Tank (Legends)",
+   "sizes": [
+    [
+     1,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Sicaran Punisher (Legends)",
+   "sizes": [
+    [
+     1,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Sicaran Venator (Legends)",
+   "sizes": [
+    [
+     1,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Sokar-Pattern Stormbird (Legends)",
+   "sizes": [
+    [
+     1,
+     900
+    ]
+   ]
+  },
+  {
+   "name": "Spartan (Legends)",
+   "sizes": [
+    [
+     1,
+     300
+    ]
+   ]
+  },
+  {
+   "name": "Storm Eagle Gunship (Legends)",
+   "sizes": [
+    [
+     1,
+     250
+    ]
+   ]
+  },
+  {
+   "name": "Terrax-Pattern Termite (Legends)",
+   "sizes": [
+    [
+     1,
+     200
+    ]
+   ]
+  },
+  {
+   "name": "Typhon (Legends)",
+   "sizes": [
+    [
+     1,
+     320
+    ]
+   ]
+  },
+  {
+   "name": "Whirlwind Scorpius (Legends)",
+   "sizes": [
+    [
+     1,
+     115
+    ]
+   ]
+  },
+  {
+   "name": "Xiphon Interceptor (Legends)",
+   "sizes": [
+    [
+     1,
+     115
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Rhino",
+   "sizes": [
+    [
+     1,
+     80
+    ]
+   ]
+  }
+ ],
+ "enhancements": [
+  {
+   "name": "Battle-lust",
+   "detachment": "Berzerker Warband",
+   "pts": 20
+  },
+  {
+   "name": "Berzerker Glaive",
+   "detachment": "Berzerker Warband",
+   "pts": 35
+  },
+  {
+   "name": "Favoured of Khorne",
+   "detachment": "Berzerker Warband",
+   "pts": 20
+  },
+  {
+   "name": "Helm of Brazen Ire",
+   "detachment": "Berzerker Warband",
+   "pts": 30
+  },
+  {
+   "name": "Brazen Form",
+   "detachment": "Cult of Blood",
+   "pts": 25
+  },
+  {
+   "name": "Butcher Lord",
+   "detachment": "Cult of Blood",
+   "pts": 10
+  },
+  {
+   "name": "Chosen of the Blood God",
+   "detachment": "Cult of Blood",
+   "pts": 15
+  },
+  {
+   "name": "Strategic Slaughter",
+   "detachment": "Cult of Blood",
+   "pts": 20
+  },
+  {
+   "name": "Aggressive Deployment",
+   "detachment": "Goretrack Onslaught",
+   "pts": 20
+  },
+  {
+   "name": "Infernal Infusion",
+   "detachment": "Goretrack Onslaught",
+   "pts": 25
+  },
+  {
+   "name": "Murderous Onslaught",
+   "detachment": "Goretrack Onslaught",
+   "pts": 5
+  },
+  {
+   "name": "Unleash Hell",
+   "detachment": "Goretrack Onslaught",
+   "pts": 10
+  },
+  {
+   "name": "Blade of Endless Bloodshed",
+   "detachment": "Khorne Daemonkin",
+   "pts": 30
+  },
+  {
+   "name": "Blood-Forged Armour",
+   "detachment": "Khorne Daemonkin",
+   "pts": 20
+  },
+  {
+   "name": "Disciple of Khorne",
+   "detachment": "Khorne Daemonkin",
+   "pts": 15
+  },
+  {
+   "name": "Icon of War",
+   "detachment": "Khorne Daemonkin",
+   "pts": 25
+  },
+  {
+   "name": "Frenzied Focus",
+   "detachment": "Possessed Slaughterband",
+   "pts": 20
+  },
+  {
+   "name": "Killing Clarity",
+   "detachment": "Possessed Slaughterband",
+   "pts": 15
+  },
+  {
+   "name": "Malicious Vigour",
+   "detachment": "Possessed Slaughterband",
+   "pts": 30
+  },
+  {
+   "name": "Violent Demise",
+   "detachment": "Possessed Slaughterband",
+   "pts": 10
+  },
+  {
+   "name": "Archslaughterer",
+   "detachment": "Vessels of Wrath",
+   "pts": 30
+  },
+  {
+   "name": "Gateways to Glory",
+   "detachment": "Vessels of Wrath",
+   "pts": 10
+  }
+ ],
+ "fetchedAt": "2026-12-20"
+}

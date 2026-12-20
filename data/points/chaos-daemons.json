@@ -1,0 +1,742 @@
+{
+ "faction": "Chaos Daemons",
+ "updated": "2026-12-09",
+ "source": "Warmind (warmind.online), Munitorum Field Manual points",
+ "url": "https://warmind.online/factions/chaos-daemons",
+ "units": [
+  {
+   "name": "Aetaos'rau'keres (Legends)",
+   "sizes": [
+    [
+     1,
+     315
+    ]
+   ]
+  },
+  {
+   "name": "An'ggrath the Unbound (Legends)",
+   "sizes": [
+    [
+     1,
+     415
+    ]
+   ]
+  },
+  {
+   "name": "Be'lakor",
+   "sizes": [
+    [
+     1,
+     390
+    ]
+   ]
+  },
+  {
+   "name": "Epidemius",
+   "sizes": [
+    [
+     1,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Horticulous Slimux",
+   "sizes": [
+    [
+     1,
+     120
+    ]
+   ]
+  },
+  {
+   "name": "Kairos Fateweaver",
+   "sizes": [
+    [
+     1,
+     285
+    ]
+   ]
+  },
+  {
+   "name": "Karanak",
+   "sizes": [
+    [
+     1,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Rotigus",
+   "sizes": [
+    [
+     1,
+     270
+    ]
+   ]
+  },
+  {
+   "name": "Scabeiathrax the Bloated (Legends)",
+   "sizes": [
+    [
+     1,
+     275
+    ]
+   ]
+  },
+  {
+   "name": "Shalaxi Helbane",
+   "sizes": [
+    [
+     1,
+     315
+    ]
+   ]
+  },
+  {
+   "name": "Skarbrand",
+   "sizes": [
+    [
+     1,
+     330
+    ]
+   ]
+  },
+  {
+   "name": "Skulltaker",
+   "sizes": [
+    [
+     1,
+     85
+    ]
+   ]
+  },
+  {
+   "name": "Syll'esske",
+   "sizes": [
+    [
+     1,
+     120
+    ]
+   ]
+  },
+  {
+   "name": "The Blue Scribes",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "The Changeling",
+   "sizes": [
+    [
+     1,
+     95
+    ]
+   ]
+  },
+  {
+   "name": "The Masque of Slaanesh",
+   "sizes": [
+    [
+     1,
+     85
+    ]
+   ]
+  },
+  {
+   "name": "Zarakynel (Legends)",
+   "sizes": [
+    [
+     1,
+     320
+    ]
+   ]
+  },
+  {
+   "name": "Bloodmaster",
+   "sizes": [
+    [
+     1,
+     55
+    ]
+   ]
+  },
+  {
+   "name": "Bloodthirster",
+   "sizes": [
+    [
+     1,
+     310
+    ]
+   ]
+  },
+  {
+   "name": "Changecaster",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Contorted Epitome",
+   "sizes": [
+    [
+     1,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Daemon Prince of Chaos",
+   "sizes": [
+    [
+     1,
+     190
+    ]
+   ]
+  },
+  {
+   "name": "Daemon Prince of Chaos with Wings",
+   "sizes": [
+    [
+     1,
+     175
+    ]
+   ]
+  },
+  {
+   "name": "Exalted Flamer",
+   "sizes": [
+    [
+     1,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Fateskimmer",
+   "sizes": [
+    [
+     1,
+     95
+    ]
+   ]
+  },
+  {
+   "name": "Fluxmaster",
+   "sizes": [
+    [
+     1,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Great Unclean One",
+   "sizes": [
+    [
+     1,
+     255
+    ]
+   ]
+  },
+  {
+   "name": "Herald of Slaanesh on Steed of Slaanesh (Legends)",
+   "sizes": [
+    [
+     1,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Infernal Enrapturess",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Keeper of Secrets",
+   "sizes": [
+    [
+     1,
+     265
+    ]
+   ]
+  },
+  {
+   "name": "Lord of Change",
+   "sizes": [
+    [
+     1,
+     310
+    ]
+   ]
+  },
+  {
+   "name": "Poxbringer",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Rendmaster on Blood Throne",
+   "sizes": [
+    [
+     1,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Skullmaster",
+   "sizes": [
+    [
+     1,
+     85
+    ]
+   ]
+  },
+  {
+   "name": "Sloppity Bilepiper",
+   "sizes": [
+    [
+     1,
+     55
+    ]
+   ]
+  },
+  {
+   "name": "Spoilpox Scrivener",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Tormentbringer",
+   "sizes": [
+    [
+     1,
+     135
+    ]
+   ]
+  },
+  {
+   "name": "Tranceweaver",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Bloodletters",
+   "sizes": [
+    [
+     10,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Blue Horrors",
+   "sizes": [
+    [
+     10,
+     115
+    ]
+   ]
+  },
+  {
+   "name": "Daemonettes",
+   "sizes": [
+    [
+     10,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Nurglings",
+   "sizes": [
+    [
+     3,
+     40
+    ],
+    [
+     6,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Pink Horrors",
+   "sizes": [
+    [
+     10,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Plaguebearers",
+   "sizes": [
+    [
+     10,
+     105
+    ]
+   ]
+  },
+  {
+   "name": "Flamers",
+   "sizes": [
+    [
+     3,
+     65
+    ],
+    [
+     6,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Furies (Legends)",
+   "sizes": [
+    [
+     5,
+     40
+    ],
+    [
+     10,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Bloodcrushers",
+   "sizes": [
+    [
+     3,
+     95
+    ],
+    [
+     6,
+     210
+    ]
+   ]
+  },
+  {
+   "name": "Burning Chariot",
+   "sizes": [
+    [
+     1,
+     105
+    ]
+   ]
+  },
+  {
+   "name": "Hellflayers",
+   "sizes": [
+    [
+     1,
+     80
+    ],
+    [
+     2,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Plague Drones",
+   "sizes": [
+    [
+     3,
+     100
+    ],
+    [
+     6,
+     200
+    ]
+   ]
+  },
+  {
+   "name": "Pox Riders (Legends)",
+   "sizes": [
+    [
+     3,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Seekers",
+   "sizes": [
+    [
+     5,
+     85
+    ],
+    [
+     10,
+     155
+    ]
+   ]
+  },
+  {
+   "name": "Skull Cannon",
+   "sizes": [
+    [
+     1,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Beasts of Nurgle",
+   "sizes": [
+    [
+     1,
+     80
+    ],
+    [
+     2,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Fiends",
+   "sizes": [
+    [
+     3,
+     90
+    ],
+    [
+     6,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Flesh Hounds",
+   "sizes": [
+    [
+     5,
+     80
+    ],
+    [
+     10,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Plague Toads (Legends)",
+   "sizes": [
+    [
+     3,
+     120
+    ]
+   ]
+  },
+  {
+   "name": "Screamers",
+   "sizes": [
+    [
+     3,
+     80
+    ],
+    [
+     6,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Giant Chaos Spawn (Legends)",
+   "sizes": [
+    [
+     1,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Spined Chaos Beast (Legends)",
+   "sizes": [
+    [
+     1,
+     145
+    ]
+   ]
+  },
+  {
+   "name": "Soul Grinder",
+   "sizes": [
+    [
+     1,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Feculent Gnarlmaw",
+   "sizes": [
+    [
+     1,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Skull Altar",
+   "sizes": [
+    [
+     1,
+     105
+    ]
+   ]
+  }
+ ],
+ "enhancements": [
+  {
+   "name": "Brazenmaw",
+   "detachment": "Blood Legion",
+   "pts": 15
+  },
+  {
+   "name": "Fury's Cage",
+   "detachment": "Blood Legion",
+   "pts": 20
+  },
+  {
+   "name": "Gateway Unto Damnation",
+   "detachment": "Blood Legion",
+   "pts": 10
+  },
+  {
+   "name": "Slaughterthirst",
+   "detachment": "Blood Legion",
+   "pts": 25
+  },
+  {
+   "name": "A'rgath, the King of Blades",
+   "detachment": "Daemonic Incursion",
+   "pts": 20
+  },
+  {
+   "name": "Soulstealer",
+   "detachment": "Daemonic Incursion",
+   "pts": 15
+  },
+  {
+   "name": "The Endless Gift",
+   "detachment": "Daemonic Incursion",
+   "pts": 30
+  },
+  {
+   "name": "The Everstave",
+   "detachment": "Daemonic Incursion",
+   "pts": 25
+  },
+  {
+   "name": "Avatar of Perfection",
+   "detachment": "Legion of Excess",
+   "pts": 15
+  },
+  {
+   "name": "Dreaming Crown",
+   "detachment": "Legion of Excess",
+   "pts": 30
+  },
+  {
+   "name": "False Majesty",
+   "detachment": "Legion of Excess",
+   "pts": 30
+  },
+  {
+   "name": "Soul Glutton",
+   "detachment": "Legion of Excess",
+   "pts": 10
+  },
+  {
+   "name": "Cankerblight",
+   "detachment": "Plague Legion",
+   "pts": 15
+  },
+  {
+   "name": "Droning Shroud",
+   "detachment": "Plague Legion",
+   "pts": 35
+  },
+  {
+   "name": "Font of Spores",
+   "detachment": "Plague Legion",
+   "pts": 20
+  },
+  {
+   "name": "Maggot Maws",
+   "detachment": "Plague Legion",
+   "pts": 15
+  },
+  {
+   "name": "Improbable Shield",
+   "detachment": "Scintillating Legion",
+   "pts": 30
+  },
+  {
+   "name": "Inescapable Eye",
+   "detachment": "Scintillating Legion",
+   "pts": 15
+  },
+  {
+   "name": "Infernal Puppeteer",
+   "detachment": "Scintillating Legion",
+   "pts": 20
+  },
+  {
+   "name": "Neverblade",
+   "detachment": "Scintillating Legion",
+   "pts": 25
+  },
+  {
+   "name": "Fade to Darkness",
+   "detachment": "Shadow Legion",
+   "pts": 30
+  },
+  {
+   "name": "Leaping Shadows",
+   "detachment": "Shadow Legion",
+   "pts": 25
+  },
+  {
+   "name": "Malice Made Manifest",
+   "detachment": "Shadow Legion",
+   "pts": 25
+  },
+  {
+   "name": "Mantle of Gloom",
+   "detachment": "Shadow Legion",
+   "pts": 20
+  }
+ ],
+ "fetchedAt": "2026-12-20"
+}

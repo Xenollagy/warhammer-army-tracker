@@ -1,0 +1,1279 @@
+{
+ "faction": "Aeldari",
+ "updated": "2026-12-09",
+ "source": "Warmind (warmind.online), Munitorum Field Manual points",
+ "url": "https://warmind.online/factions/aeldari",
+ "units": [
+  {
+   "name": "Amallyn Shadowguide (Legends)",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Asurmen",
+   "sizes": [
+    [
+     1,
+     125
+    ]
+   ]
+  },
+  {
+   "name": "Avatar of Khaine",
+   "sizes": [
+    [
+     1,
+     250
+    ]
+   ]
+  },
+  {
+   "name": "Baharroth",
+   "sizes": [
+    [
+     1,
+     125
+    ]
+   ]
+  },
+  {
+   "name": "Eldrad Ulthran",
+   "sizes": [
+    [
+     1,
+     110
+    ]
+   ]
+  },
+  {
+   "name": "Fuegan",
+   "sizes": [
+    [
+     1,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Illic Nightspear (Legends)",
+   "sizes": [
+    [
+     1,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Irillyth (Legends)",
+   "sizes": [
+    [
+     1,
+     105
+    ]
+   ]
+  },
+  {
+   "name": "Jain Zar",
+   "sizes": [
+    [
+     1,
+     105
+    ]
+   ]
+  },
+  {
+   "name": "Karandras (Legends)",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Kharseth",
+   "sizes": [
+    [
+     1,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Lhykhis",
+   "sizes": [
+    [
+     1,
+     135
+    ]
+   ]
+  },
+  {
+   "name": "Maugan Ra",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Prince Yriel",
+   "sizes": [
+    [
+     1,
+     95
+    ]
+   ]
+  },
+  {
+   "name": "Solitaire",
+   "sizes": [
+    [
+     1,
+     95
+    ]
+   ]
+  },
+  {
+   "name": "The Visarch",
+   "sizes": [
+    [
+     1,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "The Yncarne",
+   "sizes": [
+    [
+     1,
+     230
+    ]
+   ]
+  },
+  {
+   "name": "Yvraine",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Autarch",
+   "sizes": [
+    [
+     1,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Autarch Skyrunner (Legends)",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Autarch Wayleaper",
+   "sizes": [
+    [
+     1,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Bonesinger (Legends)",
+   "sizes": [
+    [
+     1,
+     45
+    ]
+   ]
+  },
+  {
+   "name": "Clanblade",
+   "sizes": [
+    [
+     1,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Death Jester",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Farseer",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Farseer Skyrunner",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Leystalker",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Shadowseer",
+   "sizes": [
+    [
+     1,
+     50
+    ]
+   ]
+  },
+  {
+   "name": "Spiritseer",
+   "sizes": [
+    [
+     1,
+     50
+    ]
+   ]
+  },
+  {
+   "name": "Stonesinger",
+   "sizes": [
+    [
+     1,
+     55
+    ]
+   ]
+  },
+  {
+   "name": "Troupe Master",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Warlock",
+   "sizes": [
+    [
+     1,
+     40
+    ]
+   ]
+  },
+  {
+   "name": "Ynnari Archon",
+   "sizes": [
+    [
+     1,
+     85
+    ]
+   ]
+  },
+  {
+   "name": "Ynnari Succubus",
+   "sizes": [
+    [
+     1,
+     45
+    ]
+   ]
+  },
+  {
+   "name": "Corsair Voidreavers",
+   "sizes": [
+    [
+     5,
+     65
+    ],
+    [
+     10,
+     110
+    ]
+   ]
+  },
+  {
+   "name": "Guardian Defenders",
+   "sizes": [
+    [
+     11,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Storm Guardians",
+   "sizes": [
+    [
+     11,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Ynnari Kabalite Warriors",
+   "sizes": [
+    [
+     10,
+     110
+    ]
+   ]
+  },
+  {
+   "name": "Ynnari Wyches",
+   "sizes": [
+    [
+     10,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Corsair Reaver Band (Legends)",
+   "sizes": [
+    [
+     5,
+     125
+    ],
+    [
+     6,
+     150
+    ],
+    [
+     10,
+     250
+    ],
+    [
+     11,
+     275
+    ]
+   ]
+  },
+  {
+   "name": "Corsair Skyreavers",
+   "sizes": [
+    [
+     5,
+     70
+    ],
+    [
+     10,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Corsair Voidscarred",
+   "sizes": [
+    [
+     5,
+     70
+    ],
+    [
+     10,
+     125
+    ]
+   ]
+  },
+  {
+   "name": "D-Cannon Platform",
+   "sizes": [
+    [
+     1,
+     110
+    ]
+   ]
+  },
+  {
+   "name": "Dark Reapers",
+   "sizes": [
+    [
+     5,
+     95
+    ],
+    [
+     10,
+     200
+    ]
+   ]
+  },
+  {
+   "name": "Dire Avengers",
+   "sizes": [
+    [
+     5,
+     70
+    ],
+    [
+     10,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Fire Dragons",
+   "sizes": [
+    [
+     5,
+     110
+    ],
+    [
+     10,
+     240
+    ]
+   ]
+  },
+  {
+   "name": "Howling Banshees",
+   "sizes": [
+    [
+     5,
+     85
+    ],
+    [
+     10,
+     165
+    ]
+   ]
+  },
+  {
+   "name": "Rangers",
+   "sizes": [
+    [
+     5,
+     60
+    ],
+    [
+     10,
+     110
+    ]
+   ]
+  },
+  {
+   "name": "Shadow Spectres (Legends)",
+   "sizes": [
+    [
+     5,
+     115
+    ],
+    [
+     10,
+     230
+    ]
+   ]
+  },
+  {
+   "name": "Shadow Weaver Platform",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Striking Scorpions",
+   "sizes": [
+    [
+     5,
+     70
+    ],
+    [
+     10,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Swooping Hawks",
+   "sizes": [
+    [
+     5,
+     90
+    ],
+    [
+     10,
+     190
+    ]
+   ]
+  },
+  {
+   "name": "Troupe",
+   "sizes": [
+    [
+     5,
+     75
+    ],
+    [
+     6,
+     90
+    ],
+    [
+     11,
+     175
+    ],
+    [
+     12,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Vibro Cannon Platform",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Warlock Conclave",
+   "sizes": [
+    [
+     2,
+     55
+    ],
+    [
+     4,
+     110
+    ]
+   ]
+  },
+  {
+   "name": "Warp Spiders",
+   "sizes": [
+    [
+     5,
+     100
+    ],
+    [
+     10,
+     190
+    ]
+   ]
+  },
+  {
+   "name": "Wraithblades",
+   "sizes": [
+    [
+     5,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Wraithguard",
+   "sizes": [
+    [
+     5,
+     145
+    ]
+   ]
+  },
+  {
+   "name": "Ynnari Incubi",
+   "sizes": [
+    [
+     5,
+     80
+    ],
+    [
+     10,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Corsair Cloud Dancer Band (Legends)",
+   "sizes": [
+    [
+     3,
+     125
+    ],
+    [
+     4,
+     150
+    ],
+    [
+     6,
+     210
+    ],
+    [
+     7,
+     245
+    ]
+   ]
+  },
+  {
+   "name": "Dragon Knights",
+   "sizes": [
+    [
+     3,
+     85
+    ],
+    [
+     6,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Shining Spears",
+   "sizes": [
+    [
+     3,
+     100
+    ],
+    [
+     6,
+     200
+    ]
+   ]
+  },
+  {
+   "name": "Shroud Runners",
+   "sizes": [
+    [
+     3,
+     85
+    ],
+    [
+     6,
+     165
+    ]
+   ]
+  },
+  {
+   "name": "Skyweavers",
+   "sizes": [
+    [
+     2,
+     80
+    ],
+    [
+     4,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Warlock Skyrunners",
+   "sizes": [
+    [
+     1,
+     45
+    ],
+    [
+     2,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Windriders",
+   "sizes": [
+    [
+     3,
+     80
+    ],
+    [
+     6,
+     170
+    ]
+   ]
+  },
+  {
+   "name": "Ynnari Reavers",
+   "sizes": [
+    [
+     3,
+     65
+    ],
+    [
+     6,
+     120
+    ]
+   ]
+  },
+  {
+   "name": "Phantom Titan",
+   "sizes": [
+    [
+     1,
+     2100
+    ]
+   ]
+  },
+  {
+   "name": "Revenant Titan",
+   "sizes": [
+    [
+     1,
+     1100
+    ]
+   ]
+  },
+  {
+   "name": "Skathach Wraithknight (Legends)",
+   "sizes": [
+    [
+     1,
+     490
+    ]
+   ]
+  },
+  {
+   "name": "Wraithknight",
+   "sizes": [
+    [
+     1,
+     385
+    ]
+   ]
+  },
+  {
+   "name": "Wraithknight with Ghostglaive",
+   "sizes": [
+    [
+     1,
+     380
+    ]
+   ]
+  },
+  {
+   "name": "Wraithlord",
+   "sizes": [
+    [
+     1,
+     125
+    ]
+   ]
+  },
+  {
+   "name": "Wraithseer (Legends)",
+   "sizes": [
+    [
+     1,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Cobra (Legends)",
+   "sizes": [
+    [
+     1,
+     415
+    ]
+   ]
+  },
+  {
+   "name": "Crimson Hunter",
+   "sizes": [
+    [
+     1,
+     145
+    ]
+   ]
+  },
+  {
+   "name": "Falcon",
+   "sizes": [
+    [
+     1,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Fire Prism",
+   "sizes": [
+    [
+     1,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Firestorm (Legends)",
+   "sizes": [
+    [
+     1,
+     115
+    ]
+   ]
+  },
+  {
+   "name": "Hemlock Wraithfighter",
+   "sizes": [
+    [
+     1,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Hornet (Legends)",
+   "sizes": [
+    [
+     1,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Lynx (Legends)",
+   "sizes": [
+    [
+     1,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Night Spinner",
+   "sizes": [
+    [
+     1,
+     155
+    ]
+   ]
+  },
+  {
+   "name": "Nightwing (Legends)",
+   "sizes": [
+    [
+     1,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Phoenix (Legends)",
+   "sizes": [
+    [
+     1,
+     175
+    ]
+   ]
+  },
+  {
+   "name": "Scorpion (Legends)",
+   "sizes": [
+    [
+     1,
+     410
+    ]
+   ]
+  },
+  {
+   "name": "Starfangs",
+   "sizes": [
+    [
+     1,
+     70
+    ],
+    [
+     2,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Vampire Hunter (Legends)",
+   "sizes": [
+    [
+     1,
+     460
+    ]
+   ]
+  },
+  {
+   "name": "Vampire Raider (Legends)",
+   "sizes": [
+    [
+     1,
+     430
+    ]
+   ]
+  },
+  {
+   "name": "Voidweaver",
+   "sizes": [
+    [
+     1,
+     105
+    ]
+   ]
+  },
+  {
+   "name": "Vyper",
+   "sizes": [
+    [
+     1,
+     75
+    ],
+    [
+     2,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "War Walkers",
+   "sizes": [
+    [
+     1,
+     80
+    ],
+    [
+     2,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Warp Hunter (Legends)",
+   "sizes": [
+    [
+     1,
+     145
+    ]
+   ]
+  },
+  {
+   "name": "Wasp Assault Walker (Legends)",
+   "sizes": [
+    [
+     1,
+     95
+    ]
+   ]
+  },
+  {
+   "name": "Webway Gate (Legends)",
+   "sizes": [
+    [
+     2,
+     105
+    ]
+   ]
+  },
+  {
+   "name": "Starweaver",
+   "sizes": [
+    [
+     1,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Wave Serpent",
+   "sizes": [
+    [
+     1,
+     115
+    ]
+   ]
+  },
+  {
+   "name": "Ynnari Raider",
+   "sizes": [
+    [
+     1,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Ynnari Venom",
+   "sizes": [
+    [
+     1,
+     65
+    ]
+   ]
+  }
+ ],
+ "enhancements": [
+  {
+   "name": "Guiding Presence",
+   "detachment": "Armoured Warhost",
+   "pts": 25
+  },
+  {
+   "name": "Spirit Stone of Raelyth",
+   "detachment": "Armoured Warhost",
+   "pts": 20
+  },
+  {
+   "name": "Aspect of Murder",
+   "detachment": "Aspect Host",
+   "pts": 15
+  },
+  {
+   "name": "Mantle of Wisdom",
+   "detachment": "Aspect Host",
+   "pts": 20
+  },
+  {
+   "name": "Shimmerstone",
+   "detachment": "Aspect Host",
+   "pts": 10
+  },
+  {
+   "name": "Strategic Savant",
+   "detachment": "Aspect Host",
+   "pts": 10
+  },
+  {
+   "name": "Archraider",
+   "detachment": "Corsair Coterie",
+   "pts": 35
+  },
+  {
+   "name": "Infamy",
+   "detachment": "Corsair Coterie",
+   "pts": 25
+  },
+  {
+   "name": "Voidstone",
+   "detachment": "Corsair Coterie",
+   "pts": 15
+  },
+  {
+   "name": "Webway Pathstone",
+   "detachment": "Corsair Coterie",
+   "pts": 25
+  },
+  {
+   "name": "Borrowed Vigour",
+   "detachment": "Devoted of Ynnead",
+   "pts": 10
+  },
+  {
+   "name": "Gaze of Ynnead",
+   "detachment": "Devoted of Ynnead",
+   "pts": 15
+  },
+  {
+   "name": "Morbid Might",
+   "detachment": "Devoted of Ynnead",
+   "pts": 15
+  },
+  {
+   "name": "Storm of Whispers",
+   "detachment": "Devoted of Ynnead",
+   "pts": 10
+  },
+  {
+   "name": "Adrenal Infusions",
+   "detachment": "Eldritch Raiders",
+   "pts": 20
+  },
+  {
+   "name": "Alacritous Assault",
+   "detachment": "Eldritch Raiders",
+   "pts": 20
+  },
+  {
+   "name": "Exotic Munitions",
+   "detachment": "Eldritch Raiders",
+   "pts": 15
+  },
+  {
+   "name": "Pirate Prince",
+   "detachment": "Eldritch Raiders",
+   "pts": 15
+  },
+  {
+   "name": "A Foot in the Future",
+   "detachment": "Fateful Performance",
+   "pts": 15
+  },
+  {
+   "name": "Mistweave",
+   "detachment": "Fateful Performance",
+   "pts": 20
+  },
+  {
+   "name": "Cegorach's Coil",
+   "detachment": "Ghosts of the Webway",
+   "pts": 25
+  },
+  {
+   "name": "Mask of Secrets",
+   "detachment": "Ghosts of the Webway",
+   "pts": 15
+  },
+  {
+   "name": "Mistweave",
+   "detachment": "Ghosts of the Webway",
+   "pts": 15
+  },
+  {
+   "name": "Murder's Jest",
+   "detachment": "Ghosts of the Webway",
+   "pts": 20
+  },
+  {
+   "name": "Breath of Vaul",
+   "detachment": "Guardian Battlehost",
+   "pts": 10
+  },
+  {
+   "name": "Craftworld's Champion",
+   "detachment": "Guardian Battlehost",
+   "pts": 25
+  },
+  {
+   "name": "Ethereal Pathway",
+   "detachment": "Guardian Battlehost",
+   "pts": 30
+  },
+  {
+   "name": "Protector of the Paths",
+   "detachment": "Guardian Battlehost",
+   "pts": 20
+  },
+  {
+   "name": "Lucid Eye",
+   "detachment": "Seer Council",
+   "pts": 30
+  },
+  {
+   "name": "Runes of Warding",
+   "detachment": "Seer Council",
+   "pts": 25
+  },
+  {
+   "name": "Stone of Eldritch Fury",
+   "detachment": "Seer Council",
+   "pts": 15
+  },
+  {
+   "name": "Torc of Morai-Heg",
+   "detachment": "Seer Council",
+   "pts": 20
+  },
+  {
+   "name": "Fanged Leer",
+   "detachment": "Serpent's Brood",
+   "pts": 10
+  },
+  {
+   "name": "Key of Ghosts",
+   "detachment": "Serpent's Brood",
+   "pts": 20
+  },
+  {
+   "name": "Shedskin Raiment",
+   "detachment": "Serpent's Brood",
+   "pts": 25
+  },
+  {
+   "name": "Weavers' Wail",
+   "detachment": "Serpent's Brood",
+   "pts": 20
+  },
+  {
+   "name": "Higher Duty",
+   "detachment": "Spirit Conclave",
+   "pts": 25
+  },
+  {
+   "name": "Light of Clarity",
+   "detachment": "Spirit Conclave",
+   "pts": 30
+  },
+  {
+   "name": "Rune of Mists",
+   "detachment": "Spirit Conclave",
+   "pts": 10
+  },
+  {
+   "name": "Stave of Kurnous",
+   "detachment": "Spirit Conclave",
+   "pts": 15
+  },
+  {
+   "name": "Prelude Performer",
+   "detachment": "Twilight Flickers",
+   "pts": 20
+  },
+  {
+   "name": "Gift of Foresight",
+   "detachment": "Warhost",
+   "pts": 15
+  },
+  {
+   "name": "Phoenix Gem",
+   "detachment": "Warhost",
+   "pts": 35
+  },
+  {
+   "name": "Psychic Destroyer",
+   "detachment": "Warhost",
+   "pts": 30
+  },
+  {
+   "name": "Timeless Strategist",
+   "detachment": "Warhost",
+   "pts": 15
+  },
+  {
+   "name": "Echoes of Ulthanesh",
+   "detachment": "Windrider Host",
+   "pts": 20
+  },
+  {
+   "name": "Firstdrawn Blade",
+   "detachment": "Windrider Host",
+   "pts": 10
+  },
+  {
+   "name": "Mirage Field",
+   "detachment": "Windrider Host",
+   "pts": 25
+  },
+  {
+   "name": "Seersight Strike",
+   "detachment": "Windrider Host",
+   "pts": 15
+  }
+ ],
+ "fetchedAt": "2026-12-20"
+}

@@ -1,0 +1,499 @@
+{
+ "faction": "Adeptus Sororitas",
+ "updated": "2026-12-09",
+ "source": "Warmind (warmind.online), Munitorum Field Manual points",
+ "url": "https://warmind.online/factions/adepta-sororitas",
+ "units": [
+  {
+   "name": "Aestred Thurga and Agathae Dolan",
+   "sizes": [
+    [
+     2,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Celestian Sacresant Aveline (Legends)",
+   "sizes": [
+    [
+     1,
+     45
+    ]
+   ]
+  },
+  {
+   "name": "Daemonifuge",
+   "sizes": [
+    [
+     2,
+     85
+    ]
+   ]
+  },
+  {
+   "name": "Intranzia Fraye",
+   "sizes": [
+    [
+     1,
+     155
+    ]
+   ]
+  },
+  {
+   "name": "Junith Eruita",
+   "sizes": [
+    [
+     1,
+     105
+    ]
+   ]
+  },
+  {
+   "name": "Morvenn Vahl",
+   "sizes": [
+    [
+     1,
+     245
+    ]
+   ]
+  },
+  {
+   "name": "Saint Celestine",
+   "sizes": [
+    [
+     3,
+     125
+    ]
+   ]
+  },
+  {
+   "name": "Triumph of Saint Katherine",
+   "sizes": [
+    [
+     1,
+     260
+    ]
+   ]
+  },
+  {
+   "name": "Canoness",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Canoness with Jump Pack",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Dialogus",
+   "sizes": [
+    [
+     1,
+     30
+    ]
+   ]
+  },
+  {
+   "name": "Dogmata",
+   "sizes": [
+    [
+     1,
+     35
+    ]
+   ]
+  },
+  {
+   "name": "Hospitaller",
+   "sizes": [
+    [
+     1,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Imagifier",
+   "sizes": [
+    [
+     1,
+     45
+    ]
+   ]
+  },
+  {
+   "name": "Ministorum Priest",
+   "sizes": [
+    [
+     1,
+     50
+    ]
+   ]
+  },
+  {
+   "name": "Palatine",
+   "sizes": [
+    [
+     1,
+     50
+    ]
+   ]
+  },
+  {
+   "name": "Battle Sisters Squad",
+   "sizes": [
+    [
+     10,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Arco-Flagellants",
+   "sizes": [
+    [
+     3,
+     50
+    ],
+    [
+     10,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Celestian Insidiants",
+   "sizes": [
+    [
+     10,
+     115
+    ]
+   ]
+  },
+  {
+   "name": "Celestian Sacresants",
+   "sizes": [
+    [
+     5,
+     75
+    ],
+    [
+     10,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Crusaders (Legends)",
+   "sizes": [
+    [
+     2,
+     40
+    ],
+    [
+     4,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Death Cult Assassins (Legends)",
+   "sizes": [
+    [
+     2,
+     55
+    ],
+    [
+     4,
+     110
+    ]
+   ]
+  },
+  {
+   "name": "Dominion Squad",
+   "sizes": [
+    [
+     10,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Repentia Squad",
+   "sizes": [
+    [
+     5,
+     70
+    ],
+    [
+     10,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Retributor Squad",
+   "sizes": [
+    [
+     5,
+     105
+    ]
+   ]
+  },
+  {
+   "name": "Sanctifiers",
+   "sizes": [
+    [
+     9,
+     110
+    ]
+   ]
+  },
+  {
+   "name": "Seraphim Squad",
+   "sizes": [
+    [
+     5,
+     75
+    ],
+    [
+     10,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Sisters Novitiate Squad",
+   "sizes": [
+    [
+     10,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Zephyrim Squad",
+   "sizes": [
+    [
+     5,
+     75
+    ],
+    [
+     10,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Castigator",
+   "sizes": [
+    [
+     1,
+     175
+    ]
+   ]
+  },
+  {
+   "name": "Exorcist",
+   "sizes": [
+    [
+     1,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Mortifiers",
+   "sizes": [
+    [
+     1,
+     70
+    ],
+    [
+     2,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Paragon Warsuits",
+   "sizes": [
+    [
+     3,
+     185
+    ]
+   ]
+  },
+  {
+   "name": "Penitent Engines",
+   "sizes": [
+    [
+     1,
+     70
+    ],
+    [
+     2,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Battle Sanctum (Legends)",
+   "sizes": [
+    [
+     1,
+     170
+    ]
+   ]
+  },
+  {
+   "name": "Immolator",
+   "sizes": [
+    [
+     1,
+     110
+    ]
+   ]
+  },
+  {
+   "name": "Repressor (Legends)",
+   "sizes": [
+    [
+     1,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Sororitas Rhino",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  }
+ ],
+ "enhancements": [
+  {
+   "name": "Blade of Saint Ellynor",
+   "detachment": "Army of Faith",
+   "pts": 15
+  },
+  {
+   "name": "Divine Aspect",
+   "detachment": "Army of Faith",
+   "pts": 5
+  },
+  {
+   "name": "Litanies of Faith",
+   "detachment": "Army of Faith",
+   "pts": 10
+  },
+  {
+   "name": "Triptych of the Macharian Crusade",
+   "detachment": "Army of Faith",
+   "pts": 20
+  },
+  {
+   "name": "Fire and Fury",
+   "detachment": "Bringers of Flame",
+   "pts": 30
+  },
+  {
+   "name": "Iron Surplice of Saint Istalela",
+   "detachment": "Bringers of Flame",
+   "pts": 10
+  },
+  {
+   "name": "Manual of Saint Griselda",
+   "detachment": "Bringers of Flame",
+   "pts": 20
+  },
+  {
+   "name": "Righteous Rage",
+   "detachment": "Bringers of Flame",
+   "pts": 15
+  },
+  {
+   "name": "Eyes of the Oracle",
+   "detachment": "Champions of Faith",
+   "pts": 10
+  },
+  {
+   "name": "Mark of Devotion",
+   "detachment": "Champions of Faith",
+   "pts": 30
+  },
+  {
+   "name": "Sanctified Amulet",
+   "detachment": "Champions of Faith",
+   "pts": 25
+  },
+  {
+   "name": "Triptych of Judgement",
+   "detachment": "Champions of Faith",
+   "pts": 15
+  },
+  {
+   "name": "Clarion of Urgency",
+   "detachment": "Chorus of Condemnation",
+   "pts": 15
+  },
+  {
+   "name": "Chaplet of Sacrifice",
+   "detachment": "Hallowed Martyrs",
+   "pts": 25
+  },
+  {
+   "name": "Mantle of Ophelia",
+   "detachment": "Hallowed Martyrs",
+   "pts": 20
+  },
+  {
+   "name": "Saintly Example",
+   "detachment": "Hallowed Martyrs",
+   "pts": 10
+  },
+  {
+   "name": "Through Suffering, Strength",
+   "detachment": "Hallowed Martyrs",
+   "pts": 25
+  },
+  {
+   "name": "Catechism of Divine Penitence",
+   "detachment": "Penitent Host",
+   "pts": 15
+  },
+  {
+   "name": "Psalm of Righteous Judgement",
+   "detachment": "Penitent Host",
+   "pts": 20
+  },
+  {
+   "name": "Refrain of Enduring Faith",
+   "detachment": "Penitent Host",
+   "pts": 15
+  },
+  {
+   "name": "Verse of Holy Piety",
+   "detachment": "Penitent Host",
+   "pts": 15
+  },
+  {
+   "name": "Perfervid Haste",
+   "detachment": "Sacred Champions",
+   "pts": 10
+  }
+ ],
+ "fetchedAt": "2026-12-20"
+}

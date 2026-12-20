@@ -1,0 +1,387 @@
+{
+ "faction": "Leagues of Votann",
+ "updated": "2026-12-09",
+ "source": "Warmind (warmind.online), Munitorum Field Manual points",
+ "url": "https://warmind.online/factions/leagues-of-votann",
+ "units": [
+  {
+   "name": "Berehk Stornbröw",
+   "sizes": [
+    [
+     1,
+     85
+    ]
+   ]
+  },
+  {
+   "name": "Buri Aegnirssen",
+   "sizes": [
+    [
+     1,
+     85
+    ]
+   ]
+  },
+  {
+   "name": "ûthar the Destined",
+   "sizes": [
+    [
+     1,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Arkanyst Evaluator",
+   "sizes": [
+    [
+     1,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Brôkhyr Iron-Master",
+   "sizes": [
+    [
+     5,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Einhyr Champion",
+   "sizes": [
+    [
+     1,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Grimnyr",
+   "sizes": [
+    [
+     3,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Kâhl",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Memnyr Strategist",
+   "sizes": [
+    [
+     1,
+     45
+    ]
+   ]
+  },
+  {
+   "name": "Hearthkyn Warriors",
+   "sizes": [
+    [
+     10,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Brôkhyr Thunderkyn",
+   "sizes": [
+    [
+     3,
+     80
+    ],
+    [
+     6,
+     170
+    ]
+   ]
+  },
+  {
+   "name": "Cthonian Beserks",
+   "sizes": [
+    [
+     5,
+     90
+    ],
+    [
+     10,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Cthonian Earthshakers",
+   "sizes": [
+    [
+     2,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Einhyr Hearthguard",
+   "sizes": [
+    [
+     5,
+     130
+    ],
+    [
+     10,
+     270
+    ]
+   ]
+  },
+  {
+   "name": "Hernkyn Yaegirs",
+   "sizes": [
+    [
+     10,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Ironkin Steeljacks with Heavy Volkanite Disintegrators",
+   "sizes": [
+    [
+     3,
+     80
+    ],
+    [
+     6,
+     170
+    ]
+   ]
+  },
+  {
+   "name": "Ironkin Steeljacks with Melee Weapons",
+   "sizes": [
+    [
+     3,
+     75
+    ],
+    [
+     6,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Hernkyn Pioneers",
+   "sizes": [
+    [
+     3,
+     85
+    ],
+    [
+     6,
+     170
+    ]
+   ]
+  },
+  {
+   "name": "Hekaton Land Fortress",
+   "sizes": [
+    [
+     1,
+     250
+    ]
+   ]
+  },
+  {
+   "name": "Kapricus Defenders",
+   "sizes": [
+    [
+     1,
+     75
+    ],
+    [
+     2,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Kapricus Carrier",
+   "sizes": [
+    [
+     1,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Sagitaur",
+   "sizes": [
+    [
+     1,
+     85
+    ]
+   ]
+  }
+ ],
+ "enhancements": [
+  {
+   "name": "Precursive Judgement",
+   "detachment": "Brandfast Oathband",
+   "pts": 15
+  },
+  {
+   "name": "Signature Restoration",
+   "detachment": "Brandfast Oathband",
+   "pts": 5
+  },
+  {
+   "name": "Tactical Alchemy",
+   "detachment": "Brandfast Oathband",
+   "pts": 10
+  },
+  {
+   "name": "Trivärg Cyber Implant",
+   "detachment": "Brandfast Oathband",
+   "pts": 40
+  },
+  {
+   "name": "Dêlvewerke Navigator",
+   "detachment": "Dêlve Assault Shift",
+   "pts": 25
+  },
+  {
+   "name": "Multiwave System Jammer",
+   "detachment": "Dêlve Assault Shift",
+   "pts": 10
+  },
+  {
+   "name": "Piledriver",
+   "detachment": "Dêlve Assault Shift",
+   "pts": 15
+  },
+  {
+   "name": "Quake Supervisor",
+   "detachment": "Dêlve Assault Shift",
+   "pts": 20
+  },
+  {
+   "name": "Bastion Shield",
+   "detachment": "Hearthband",
+   "pts": 25
+  },
+  {
+   "name": "High Kâhl",
+   "detachment": "Hearthband",
+   "pts": 30
+  },
+  {
+   "name": "Ironskein",
+   "detachment": "Hearthband",
+   "pts": 10
+  },
+  {
+   "name": "Quake Multigenerator",
+   "detachment": "Hearthband",
+   "pts": 15
+  },
+  {
+   "name": "Calculated Tenacity",
+   "detachment": "Hearthfyre Arsenal",
+   "pts": 15
+  },
+  {
+   "name": "Fârstrydr Node",
+   "detachment": "Hearthfyre Arsenal",
+   "pts": 20
+  },
+  {
+   "name": "Graviton Vault",
+   "detachment": "Hearthfyre Arsenal",
+   "pts": 10
+  },
+  {
+   "name": "Mantle of Elders",
+   "detachment": "Hearthfyre Arsenal",
+   "pts": 15
+  },
+  {
+   "name": "High Kâhl",
+   "detachment": "Hearthguard Covenant",
+   "pts": 30
+  },
+  {
+   "name": "Ironskein",
+   "detachment": "Hearthguard Covenant",
+   "pts": 10
+  },
+  {
+   "name": "Asset Manipulator",
+   "detachment": "Mercenary Oathband",
+   "pts": 25
+  },
+  {
+   "name": "Etacarn SB9 Targeting Implant",
+   "detachment": "Mercenary Oathband",
+   "pts": 15
+  },
+  {
+   "name": "Mercenary Prospector",
+   "detachment": "Mercenary Oathband",
+   "pts": 20
+  },
+  {
+   "name": "Metaphysical Brokerage",
+   "detachment": "Mercenary Oathband",
+   "pts": 20
+  },
+  {
+   "name": "Ancestral Crest",
+   "detachment": "Needgaârd Oathband",
+   "pts": 15
+  },
+  {
+   "name": "Dead Reckoning",
+   "detachment": "Needgaârd Oathband",
+   "pts": 10
+  },
+  {
+   "name": "Iron Ambassador",
+   "detachment": "Needgaârd Oathband",
+   "pts": 5
+  },
+  {
+   "name": "Oathbound Speculator",
+   "detachment": "Needgaârd Oathband",
+   "pts": 30
+  },
+  {
+   "name": "Eye for Weakness",
+   "detachment": "Persecution Prospect",
+   "pts": 25
+  },
+  {
+   "name": "Nomad Strategist",
+   "detachment": "Persecution Prospect",
+   "pts": 20
+  },
+  {
+   "name": "Surgical Saboteur",
+   "detachment": "Persecution Prospect",
+   "pts": 10
+  },
+  {
+   "name": "Writ of Acquisition",
+   "detachment": "Persecution Prospect",
+   "pts": 20
+  }
+ ],
+ "fetchedAt": "2026-12-20"
+}

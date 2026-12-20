@@ -1,0 +1,594 @@
+{
+ "faction": "Adeptus Mechanicus",
+ "updated": "2026-12-09",
+ "source": "Warmind (warmind.online), Munitorum Field Manual points",
+ "url": "https://warmind.online/factions/adeptus-mechanicus",
+ "units": [
+  {
+   "name": "Belisarius Cawl",
+   "sizes": [
+    [
+     1,
+     245
+    ]
+   ]
+  },
+  {
+   "name": "Thulia Ghuld",
+   "sizes": [
+    [
+     1,
+     205
+    ]
+   ]
+  },
+  {
+   "name": "X-101 (Legends)",
+   "sizes": [
+    [
+     1,
+     40
+    ]
+   ]
+  },
+  {
+   "name": "Cybernetica Datasmith",
+   "sizes": [
+    [
+     1,
+     20
+    ]
+   ]
+  },
+  {
+   "name": "Skitarii Marshal",
+   "sizes": [
+    [
+     1,
+     30
+    ]
+   ]
+  },
+  {
+   "name": "Sydonian Skatros",
+   "sizes": [
+    [
+     1,
+     45
+    ]
+   ]
+  },
+  {
+   "name": "Tech-Priest Dominus",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Tech-Priest Enginseer",
+   "sizes": [
+    [
+     1,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Tech-Priest Manipulus",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Technoarcheologist",
+   "sizes": [
+    [
+     1,
+     45
+    ]
+   ]
+  },
+  {
+   "name": "Skitarii Rangers",
+   "sizes": [
+    [
+     10,
+     85
+    ]
+   ]
+  },
+  {
+   "name": "Skitarii Vanguard",
+   "sizes": [
+    [
+     10,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Corpuscarii Electro-Priests",
+   "sizes": [
+    [
+     5,
+     50
+    ],
+    [
+     10,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Fulgurite Electro-Priests",
+   "sizes": [
+    [
+     5,
+     55
+    ],
+    [
+     10,
+     110
+    ]
+   ]
+  },
+  {
+   "name": "Hastarii Exterminators",
+   "sizes": [
+    [
+     5,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Hastarii Fusiliers",
+   "sizes": [
+    [
+     5,
+     105
+    ]
+   ]
+  },
+  {
+   "name": "Kataphron Breachers",
+   "sizes": [
+    [
+     3,
+     130
+    ],
+    [
+     6,
+     260
+    ]
+   ]
+  },
+  {
+   "name": "Kataphron Destroyers",
+   "sizes": [
+    [
+     3,
+     100
+    ],
+    [
+     6,
+     200
+    ]
+   ]
+  },
+  {
+   "name": "Pteraxii Skystalkers",
+   "sizes": [
+    [
+     5,
+     75
+    ],
+    [
+     10,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Pteraxii Sterylizors",
+   "sizes": [
+    [
+     5,
+     75
+    ],
+    [
+     10,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Secutarii Hoplites (Legends)",
+   "sizes": [
+    [
+     5,
+     65
+    ],
+    [
+     10,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Secutarii Peltasts (Legends)",
+   "sizes": [
+    [
+     5,
+     50
+    ],
+    [
+     10,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Servitor Battleclade",
+   "sizes": [
+    [
+     9,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Sicarian Infiltrators",
+   "sizes": [
+    [
+     5,
+     75
+    ],
+    [
+     10,
+     155
+    ]
+   ]
+  },
+  {
+   "name": "Sicarian Ruststalkers",
+   "sizes": [
+    [
+     5,
+     75
+    ],
+    [
+     10,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Serberys Raiders",
+   "sizes": [
+    [
+     3,
+     60
+    ],
+    [
+     6,
+     105
+    ]
+   ]
+  },
+  {
+   "name": "Serberys Sulphurhounds",
+   "sizes": [
+    [
+     3,
+     55
+    ],
+    [
+     6,
+     95
+    ]
+   ]
+  },
+  {
+   "name": "Archaeopter Fusilave",
+   "sizes": [
+    [
+     1,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Archaeopter Stratoraptor",
+   "sizes": [
+    [
+     1,
+     185
+    ]
+   ]
+  },
+  {
+   "name": "Archaeopter Transvector",
+   "sizes": [
+    [
+     1,
+     145
+    ]
+   ]
+  },
+  {
+   "name": "Ironstrider Ballistarii",
+   "sizes": [
+    [
+     1,
+     85
+    ],
+    [
+     2,
+     170
+    ],
+    [
+     3,
+     265
+    ]
+   ]
+  },
+  {
+   "name": "Kastelan Robots",
+   "sizes": [
+    [
+     2,
+     150
+    ],
+    [
+     4,
+     320
+    ]
+   ]
+  },
+  {
+   "name": "Onager Dunecrawler",
+   "sizes": [
+    [
+     1,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Skorpius Disintegrator",
+   "sizes": [
+    [
+     1,
+     170
+    ]
+   ]
+  },
+  {
+   "name": "Sydonian Dragoons with Radium Jezzails",
+   "sizes": [
+    [
+     1,
+     50
+    ],
+    [
+     2,
+     90
+    ],
+    [
+     3,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Sydonian Dragoons with Taser Lances",
+   "sizes": [
+    [
+     1,
+     60
+    ],
+    [
+     2,
+     120
+    ],
+    [
+     3,
+     170
+    ]
+   ]
+  },
+  {
+   "name": "Terrax-Pattern Termite (Legends)",
+   "sizes": [
+    [
+     1,
+     200
+    ]
+   ]
+  },
+  {
+   "name": "Skorpius Dunerider",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  }
+ ],
+ "enhancements": [
+  {
+   "name": "Explorator Dispensation",
+   "detachment": "Cohort Acquisitus",
+   "pts": 20
+  },
+  {
+   "name": "Arch-negator",
+   "detachment": "Cohort Cybernetica",
+   "pts": 5
+  },
+  {
+   "name": "Emotionless Clarity",
+   "detachment": "Cohort Cybernetica",
+   "pts": 10
+  },
+  {
+   "name": "Lord of Machines",
+   "detachment": "Cohort Cybernetica",
+   "pts": 15
+  },
+  {
+   "name": "Necromechanic",
+   "detachment": "Cohort Cybernetica",
+   "pts": 40
+  },
+  {
+   "name": "Data-blessed Autosermon",
+   "detachment": "Data-Psalm Conclave",
+   "pts": 15
+  },
+  {
+   "name": "Mantle of the Gnosticarch",
+   "detachment": "Data-Psalm Conclave",
+   "pts": 10
+  },
+  {
+   "name": "Mechanicus Locum",
+   "detachment": "Data-Psalm Conclave",
+   "pts": 5
+  },
+  {
+   "name": "Temporcopia",
+   "detachment": "Data-Psalm Conclave",
+   "pts": 20
+  },
+  {
+   "name": "Belicosa-class Capacitor Vanes",
+   "detachment": "Eradication Cohort",
+   "pts": 25
+  },
+  {
+   "name": "Martial Signatum Amplificator",
+   "detachment": "Eradication Cohort",
+   "pts": 15
+  },
+  {
+   "name": "Omnicogitator",
+   "detachment": "Eradication Cohort",
+   "pts": 25
+  },
+  {
+   "name": "Omnissiah's Fury",
+   "detachment": "Eradication Cohort",
+   "pts": 10
+  },
+  {
+   "name": "Artisan",
+   "detachment": "Explorator Maniple",
+   "pts": 10
+  },
+  {
+   "name": "Genetor",
+   "detachment": "Explorator Maniple",
+   "pts": 20
+  },
+  {
+   "name": "Logis",
+   "detachment": "Explorator Maniple",
+   "pts": 15
+  },
+  {
+   "name": "Magos",
+   "detachment": "Explorator Maniple",
+   "pts": 10
+  },
+  {
+   "name": "Cognitive Reinforcement",
+   "detachment": "Haloscreed Battle Clade",
+   "pts": 30
+  },
+  {
+   "name": "Inloaded Lethality",
+   "detachment": "Haloscreed Battle Clade",
+   "pts": 15
+  },
+  {
+   "name": "Sanctified Ordnance",
+   "detachment": "Haloscreed Battle Clade",
+   "pts": 10
+  },
+  {
+   "name": "Transoracular Dyad Wafers",
+   "detachment": "Haloscreed Battle Clade",
+   "pts": 15
+  },
+  {
+   "name": "TL-4ø9",
+   "detachment": "Lords of the Forge",
+   "pts": 30
+  },
+  {
+   "name": "Vingh's Wafers of Dynamism",
+   "detachment": "Lords of the Forge",
+   "pts": 25
+  },
+  {
+   "name": "Electromiasmic Brazier",
+   "detachment": "Luminen Auto-Choir",
+   "pts": 10
+  },
+  {
+   "name": "Voltagheist Reliquary",
+   "detachment": "Luminen Auto-Choir",
+   "pts": 15
+  },
+  {
+   "name": "Autoclavic Denunciation",
+   "detachment": "Rad-Zone Corps",
+   "pts": 15
+  },
+  {
+   "name": "Malphonic Susurrus",
+   "detachment": "Rad-Zone Corps",
+   "pts": 20
+  },
+  {
+   "name": "Peerless Eradicator",
+   "detachment": "Rad-Zone Corps",
+   "pts": 20
+  },
+  {
+   "name": "Radial Suffusion",
+   "detachment": "Rad-Zone Corps",
+   "pts": 25
+  },
+  {
+   "name": "Battle-sphere Uplink",
+   "detachment": "Skitarii Hunter Cohort",
+   "pts": 25
+  },
+  {
+   "name": "Cantic Thrallnet",
+   "detachment": "Skitarii Hunter Cohort",
+   "pts": 25
+  },
+  {
+   "name": "Clandestine Infiltrator",
+   "detachment": "Skitarii Hunter Cohort",
+   "pts": 15
+  },
+  {
+   "name": "Veiled Hunter",
+   "detachment": "Skitarii Hunter Cohort",
+   "pts": 10
+  }
+ ],
+ "fetchedAt": "2026-12-20"
+}

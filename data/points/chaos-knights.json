@@ -1,0 +1,357 @@
+{
+ "faction": "Chaos Knights",
+ "updated": "2026-12-09",
+ "source": "Warmind (warmind.online), Munitorum Field Manual points",
+ "url": "https://warmind.online/factions/chaos-knights",
+ "units": [
+  {
+   "name": "Chaos Cerastus Knight Acheron",
+   "sizes": [
+    [
+     1,
+     370
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Cerastus Knight Atrapos",
+   "sizes": [
+    [
+     1,
+     385
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Cerastus Knight Castigator",
+   "sizes": [
+    [
+     1,
+     370
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Cerastus Knight Lancer",
+   "sizes": [
+    [
+     1,
+     385
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Questoris Knight Magaera",
+   "sizes": [
+    [
+     1,
+     375
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Questoris Knight Styrix",
+   "sizes": [
+    [
+     1,
+     365
+    ]
+   ]
+  },
+  {
+   "name": "Knight Abominant",
+   "sizes": [
+    [
+     1,
+     350
+    ]
+   ]
+  },
+  {
+   "name": "Knight Desecrator",
+   "sizes": [
+    [
+     1,
+     350
+    ]
+   ]
+  },
+  {
+   "name": "Knight Despoiler",
+   "sizes": [
+    [
+     1,
+     360
+    ]
+   ]
+  },
+  {
+   "name": "Knight Rampager",
+   "sizes": [
+    [
+     1,
+     350
+    ]
+   ]
+  },
+  {
+   "name": "Knight Ruinator",
+   "sizes": [
+    [
+     1,
+     325
+    ]
+   ]
+  },
+  {
+   "name": "Knight Tyrant",
+   "sizes": [
+    [
+     1,
+     400
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Acastus Knight Asterius",
+   "sizes": [
+    [
+     1,
+     785
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Acastus Knight Porphyrion",
+   "sizes": [
+    [
+     1,
+     725
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Reaver Titan",
+   "sizes": [
+    [
+     1,
+     2200
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Warbringer Nemesis Titan",
+   "sizes": [
+    [
+     1,
+     2600
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Warhound Titan",
+   "sizes": [
+    [
+     1,
+     1100
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Warlord Titan",
+   "sizes": [
+    [
+     1,
+     3500
+    ]
+   ]
+  },
+  {
+   "name": "War Dog Brigand",
+   "sizes": [
+    [
+     1,
+     135
+    ]
+   ]
+  },
+  {
+   "name": "War Dog Executioner",
+   "sizes": [
+    [
+     1,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "War Dog Huntsman",
+   "sizes": [
+    [
+     1,
+     135
+    ]
+   ]
+  },
+  {
+   "name": "War Dog Karnivore",
+   "sizes": [
+    [
+     1,
+     145
+    ]
+   ]
+  },
+  {
+   "name": "War Dog Moirax",
+   "sizes": [
+    [
+     1,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "War Dog Stalker",
+   "sizes": [
+    [
+     1,
+     135
+    ]
+   ]
+  }
+ ],
+ "enhancements": [
+  {
+   "name": "Hate-filled Dominion",
+   "detachment": "Bastions of Tyranny",
+   "pts": 20
+  },
+  {
+   "name": "Pterrorshade Rookery",
+   "detachment": "Bastions of Tyranny",
+   "pts": 20
+  },
+  {
+   "name": "Aspect of the Beast",
+   "detachment": "Helhunt Lance",
+   "pts": 30
+  },
+  {
+   "name": "Hunter's Helm",
+   "detachment": "Helhunt Lance",
+   "pts": 15
+  },
+  {
+   "name": "Octagram of Conjuration",
+   "detachment": "Helhunt Lance",
+   "pts": 40
+  },
+  {
+   "name": "Throne Tyrannicus",
+   "detachment": "Helhunt Lance",
+   "pts": 25
+  },
+  {
+   "name": "Final Howl",
+   "detachment": "Houndpack Lance",
+   "pts": 20
+  },
+  {
+   "name": "Loping Predator",
+   "detachment": "Houndpack Lance",
+   "pts": 10
+  },
+  {
+   "name": "Panoply of the Cursed Knights",
+   "detachment": "Houndpack Lance",
+   "pts": 15
+  },
+  {
+   "name": "Preyslayer's Mantle",
+   "detachment": "Houndpack Lance",
+   "pts": 15
+  },
+  {
+   "name": "Cruel Lashmaster (Aura)",
+   "detachment": "Iconoclast Fiefdom",
+   "pts": 25
+  },
+  {
+   "name": "Iconoclast Idol (Aura)",
+   "detachment": "Iconoclast Fiefdom",
+   "pts": 20
+  },
+  {
+   "name": "Bestial Aspect",
+   "detachment": "Infernal Lance",
+   "pts": 30
+  },
+  {
+   "name": "Blasphemous Engine",
+   "detachment": "Infernal Lance",
+   "pts": 25
+  },
+  {
+   "name": "Fleshmetal Fusion",
+   "detachment": "Infernal Lance",
+   "pts": 35
+  },
+  {
+   "name": "Knight Diabolus",
+   "detachment": "Infernal Lance",
+   "pts": 25
+  },
+  {
+   "name": "Blade of Celerity",
+   "detachment": "Lords of Dread",
+   "pts": 25
+  },
+  {
+   "name": "Blessing of the Dark Master",
+   "detachment": "Lords of Dread",
+   "pts": 30
+  },
+  {
+   "name": "Mirror of Fates",
+   "detachment": "Lords of Dread",
+   "pts": 30
+  },
+  {
+   "name": "Putrid Carapace",
+   "detachment": "Lords of Dread",
+   "pts": 30
+  },
+  {
+   "name": "Throne Mechanicum of Skulls",
+   "detachment": "Lords of Dread",
+   "pts": 25
+  },
+  {
+   "name": "Warp-borne Stalker",
+   "detachment": "Lords of Dread",
+   "pts": 25
+  },
+  {
+   "name": "Malevolent Heraldry",
+   "detachment": "Traitoris Lance",
+   "pts": 20
+  },
+  {
+   "name": "Nightmare's Master",
+   "detachment": "Traitoris Lance",
+   "pts": 20
+  },
+  {
+   "name": "Tyrant's Shadow",
+   "detachment": "Traitoris Lance",
+   "pts": 25
+  },
+  {
+   "name": "Veil of Medrengard",
+   "detachment": "Traitoris Lance",
+   "pts": 35
+  }
+ ],
+ "fetchedAt": "2026-12-20"
+}

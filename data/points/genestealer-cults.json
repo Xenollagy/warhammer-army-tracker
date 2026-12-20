@@ -1,0 +1,408 @@
+{
+ "faction": "Genestealer Cults",
+ "updated": "2026-12-09",
+ "source": "Warmind (warmind.online), Munitorum Field Manual points",
+ "url": "https://warmind.online/factions/genestealer-cults",
+ "units": [
+  {
+   "name": "Abominant",
+   "sizes": [
+    [
+     1,
+     95
+    ]
+   ]
+  },
+  {
+   "name": "Acolyte Iconward",
+   "sizes": [
+    [
+     1,
+     50
+    ]
+   ]
+  },
+  {
+   "name": "Benefictus",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Biophagus",
+   "sizes": [
+    [
+     1,
+     50
+    ]
+   ]
+  },
+  {
+   "name": "Clamavus",
+   "sizes": [
+    [
+     1,
+     50
+    ]
+   ]
+  },
+  {
+   "name": "Jackal Alphus",
+   "sizes": [
+    [
+     1,
+     55
+    ]
+   ]
+  },
+  {
+   "name": "Kelermorph",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Locus",
+   "sizes": [
+    [
+     1,
+     35
+    ]
+   ]
+  },
+  {
+   "name": "Magus",
+   "sizes": [
+    [
+     1,
+     50
+    ]
+   ]
+  },
+  {
+   "name": "Nexos",
+   "sizes": [
+    [
+     1,
+     50
+    ]
+   ]
+  },
+  {
+   "name": "Patriarch",
+   "sizes": [
+    [
+     1,
+     85
+    ]
+   ]
+  },
+  {
+   "name": "Primus",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Reductus Saboteur",
+   "sizes": [
+    [
+     1,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Sanctus",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Acolyte Hybrids with Autopistols",
+   "sizes": [
+    [
+     5,
+     65
+    ],
+    [
+     10,
+     120
+    ]
+   ]
+  },
+  {
+   "name": "Acolyte Hybrids with Hand Flamers",
+   "sizes": [
+    [
+     5,
+     75
+    ],
+    [
+     10,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Neophyte Hybrids",
+   "sizes": [
+    [
+     10,
+     70
+    ],
+    [
+     20,
+     135
+    ]
+   ]
+  },
+  {
+   "name": "Aberrants",
+   "sizes": [
+    [
+     5,
+     150
+    ],
+    [
+     10,
+     300
+    ]
+   ]
+  },
+  {
+   "name": "Hybrid Metamorphs",
+   "sizes": [
+    [
+     5,
+     75
+    ],
+    [
+     10,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Purestrain Genestealers",
+   "sizes": [
+    [
+     5,
+     80
+    ],
+    [
+     10,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Atalan Jackals",
+   "sizes": [
+    [
+     5,
+     85
+    ],
+    [
+     10,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Achilles Ridgerunners",
+   "sizes": [
+    [
+     1,
+     95
+    ],
+    [
+     2,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Goliath Rockgrinder",
+   "sizes": [
+    [
+     1,
+     110
+    ]
+   ]
+  },
+  {
+   "name": "Tectonic Fragdrill (Legends)",
+   "sizes": [
+    [
+     1,
+     125
+    ]
+   ]
+  },
+  {
+   "name": "Goliath Truck",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  }
+ ],
+ "enhancements": [
+  {
+   "name": "Alien Majesty",
+   "detachment": "Biosanctic Broodsurge",
+   "pts": 15
+  },
+  {
+   "name": "Biomorph Adaptation",
+   "detachment": "Biosanctic Broodsurge",
+   "pts": 25
+  },
+  {
+   "name": "Mutagenic Regeneration",
+   "detachment": "Biosanctic Broodsurge",
+   "pts": 10
+  },
+  {
+   "name": "Predatory Instincts",
+   "detachment": "Biosanctic Broodsurge",
+   "pts": 20
+  },
+  {
+   "name": "Adaptive Reprisal",
+   "detachment": "Brood Brothers Auxilia",
+   "pts": 15
+  },
+  {
+   "name": "Fire-point Commander",
+   "detachment": "Brood Brothers Auxilia",
+   "pts": 10
+  },
+  {
+   "name": "Martial Espionage",
+   "detachment": "Brood Brothers Auxilia",
+   "pts": 25
+  },
+  {
+   "name": "The Hero Returned",
+   "detachment": "Brood Brothers Auxilia",
+   "pts": 20
+  },
+  {
+   "name": "Enraptured Damnation",
+   "detachment": "Final Day",
+   "pts": 10
+  },
+  {
+   "name": "Inhuman Integration",
+   "detachment": "Final Day",
+   "pts": 20
+  },
+  {
+   "name": "Synaptic Auger",
+   "detachment": "Final Day",
+   "pts": 15
+  },
+  {
+   "name": "Vanguard Tyrant",
+   "detachment": "Final Day",
+   "pts": 25
+  },
+  {
+   "name": "Contraband Munitions",
+   "detachment": "Heroes of the Uprising",
+   "pts": 20
+  },
+  {
+   "name": "Gene-tailored Toxins",
+   "detachment": "Heroes of the Uprising",
+   "pts": 35
+  },
+  {
+   "name": "A Chink in Their Armour",
+   "detachment": "Host of Ascension",
+   "pts": 20
+  },
+  {
+   "name": "Assassination Edict",
+   "detachment": "Host of Ascension",
+   "pts": 15
+  },
+  {
+   "name": "Our Time is Nigh",
+   "detachment": "Host of Ascension",
+   "pts": 20
+  },
+  {
+   "name": "Prowling Agitant",
+   "detachment": "Host of Ascension",
+   "pts": 15
+  },
+  {
+   "name": "Assault Commando",
+   "detachment": "Outlander Claw",
+   "pts": 15
+  },
+  {
+   "name": "Cartographic Data-leech",
+   "detachment": "Outlander Claw",
+   "pts": 10
+  },
+  {
+   "name": "Serpentine Tactics",
+   "detachment": "Outlander Claw",
+   "pts": 10
+  },
+  {
+   "name": "Starfall Shells",
+   "detachment": "Outlander Claw",
+   "pts": 10
+  },
+  {
+   "name": "Talons of the Sire",
+   "detachment": "Purestrain Broodswarm",
+   "pts": 15
+  },
+  {
+   "name": "Deeds that Speak to the Masses",
+   "detachment": "Xenocreed Congregation",
+   "pts": 25
+  },
+  {
+   "name": "Denunciator of Tyrants",
+   "detachment": "Xenocreed Congregation",
+   "pts": 25
+  },
+  {
+   "name": "Gene-sire's Reliquant",
+   "detachment": "Xenocreed Congregation",
+   "pts": 5
+  },
+  {
+   "name": "Incendiary Inspiration",
+   "detachment": "Xenocreed Congregation",
+   "pts": 15
+  },
+  {
+   "name": "Inspired to Greatness",
+   "detachment": "Xenocult Masses",
+   "pts": 15
+  }
+ ],
+ "fetchedAt": "2026-12-20"
+}

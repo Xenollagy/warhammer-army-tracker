@@ -1,0 +1,393 @@
+{
+ "faction": "Emperor's Children",
+ "updated": "2026-12-09",
+ "source": "Warmind (warmind.online), Munitorum Field Manual points",
+ "url": "https://warmind.online/factions/emperors-children",
+ "units": [
+  {
+   "name": "Fulgrim",
+   "sizes": [
+    [
+     1,
+     315
+    ]
+   ]
+  },
+  {
+   "name": "Lucius the Eternal",
+   "sizes": [
+    [
+     1,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Shalaxi Helbane",
+   "sizes": [
+    [
+     1,
+     315
+    ]
+   ]
+  },
+  {
+   "name": "Daemon Prince of Slaanesh",
+   "sizes": [
+    [
+     1,
+     165
+    ]
+   ]
+  },
+  {
+   "name": "Daemon Prince of Slaanesh with Wings",
+   "sizes": [
+    [
+     1,
+     190
+    ]
+   ]
+  },
+  {
+   "name": "Keeper of Secrets",
+   "sizes": [
+    [
+     1,
+     265
+    ]
+   ]
+  },
+  {
+   "name": "Lord Exultant",
+   "sizes": [
+    [
+     1,
+     95
+    ]
+   ]
+  },
+  {
+   "name": "Lord Kakophonist",
+   "sizes": [
+    [
+     1,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Sorcerer",
+   "sizes": [
+    [
+     1,
+     55
+    ]
+   ]
+  },
+  {
+   "name": "Daemonettes",
+   "sizes": [
+    [
+     10,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Infractors",
+   "sizes": [
+    [
+     5,
+     90
+    ],
+    [
+     10,
+     175
+    ]
+   ]
+  },
+  {
+   "name": "Tormentors",
+   "sizes": [
+    [
+     5,
+     85
+    ],
+    [
+     10,
+     170
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Terminators",
+   "sizes": [
+    [
+     5,
+     155
+    ]
+   ]
+  },
+  {
+   "name": "Flawless Blades",
+   "sizes": [
+    [
+     3,
+     95
+    ],
+    [
+     6,
+     190
+    ]
+   ]
+  },
+  {
+   "name": "Noise Marines",
+   "sizes": [
+    [
+     6,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Seekers",
+   "sizes": [
+    [
+     5,
+     85
+    ],
+    [
+     10,
+     155
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Spawn",
+   "sizes": [
+    [
+     2,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Fiends",
+   "sizes": [
+    [
+     3,
+     90
+    ],
+    [
+     6,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Land Raider",
+   "sizes": [
+    [
+     1,
+     210
+    ]
+   ]
+  },
+  {
+   "name": "Defiler",
+   "sizes": [
+    [
+     1,
+     300
+    ]
+   ]
+  },
+  {
+   "name": "Heldrake",
+   "sizes": [
+    [
+     1,
+     155
+    ]
+   ]
+  },
+  {
+   "name": "Maulerfiend",
+   "sizes": [
+    [
+     1,
+     120
+    ]
+   ]
+  },
+  {
+   "name": "Chaos Rhino",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  }
+ ],
+ "enhancements": [
+  {
+   "name": "Dark Blessings",
+   "detachment": "Carnival of Excess",
+   "pts": 10
+  },
+  {
+   "name": "Empyric Suffusion",
+   "detachment": "Carnival of Excess",
+   "pts": 15
+  },
+  {
+   "name": "Possessed Blade",
+   "detachment": "Carnival of Excess",
+   "pts": 35
+  },
+  {
+   "name": "Warp Walker",
+   "detachment": "Carnival of Excess",
+   "pts": 35
+  },
+  {
+   "name": "Pledge of Dark Glory",
+   "detachment": "Coterie of the Conceited",
+   "pts": 25
+  },
+  {
+   "name": "Pledge of Eternal Servitude",
+   "detachment": "Coterie of the Conceited",
+   "pts": 25
+  },
+  {
+   "name": "Pledge of Mortal Pain",
+   "detachment": "Coterie of the Conceited",
+   "pts": 15
+  },
+  {
+   "name": "Pledge of Unholy Fortune",
+   "detachment": "Coterie of the Conceited",
+   "pts": 30
+  },
+  {
+   "name": "Exalted Patron",
+   "detachment": "Court of the Phoenician",
+   "pts": 15
+  },
+  {
+   "name": "Soulstain Made Manifest",
+   "detachment": "Court of the Phoenician",
+   "pts": 15
+  },
+  {
+   "name": "Spiritsliver",
+   "detachment": "Court of the Phoenician",
+   "pts": 20
+  },
+  {
+   "name": "Tears of the Phoenix",
+   "detachment": "Court of the Phoenician",
+   "pts": 25
+  },
+  {
+   "name": "Cacophonic Accompaniment",
+   "detachment": "Elegant Brutes",
+   "pts": 20
+  },
+  {
+   "name": "Euphoric Crown",
+   "detachment": "Frenzied Host",
+   "pts": 20
+  },
+  {
+   "name": "Howling Plate",
+   "detachment": "Frenzied Host",
+   "pts": 20
+  },
+  {
+   "name": "Intoxicating Musk",
+   "detachment": "Mercurial Host",
+   "pts": 20
+  },
+  {
+   "name": "Loathsome Dexterity",
+   "detachment": "Mercurial Host",
+   "pts": 10
+  },
+  {
+   "name": "Steeped in Suffering",
+   "detachment": "Mercurial Host",
+   "pts": 20
+  },
+  {
+   "name": "Tactical Perfection",
+   "detachment": "Mercurial Host",
+   "pts": 15
+  },
+  {
+   "name": "Blinding Speed",
+   "detachment": "Peerless Bladesmen",
+   "pts": 25
+  },
+  {
+   "name": "Distortion",
+   "detachment": "Peerless Bladesmen",
+   "pts": 25
+  },
+  {
+   "name": "Faultless Opportunist",
+   "detachment": "Peerless Bladesmen",
+   "pts": 15
+  },
+  {
+   "name": "Rise to the Challenge",
+   "detachment": "Peerless Bladesmen",
+   "pts": 30
+  },
+  {
+   "name": "Accomplished Tactician",
+   "detachment": "Rapid Evisceration",
+   "pts": 35
+  },
+  {
+   "name": "Heretek Adept",
+   "detachment": "Rapid Evisceration",
+   "pts": 35
+  },
+  {
+   "name": "Spearhead Striker",
+   "detachment": "Rapid Evisceration",
+   "pts": 20
+  },
+  {
+   "name": "Sublime Prescience",
+   "detachment": "Rapid Evisceration",
+   "pts": 25
+  },
+  {
+   "name": "Eager to Prove",
+   "detachment": "Slaanesh's Chosen",
+   "pts": 15
+  },
+  {
+   "name": "Proud and Vainglorious",
+   "detachment": "Slaanesh's Chosen",
+   "pts": 20
+  },
+  {
+   "name": "Repulsed by Weakness",
+   "detachment": "Slaanesh's Chosen",
+   "pts": 25
+  },
+  {
+   "name": "Slayer of Champions",
+   "detachment": "Slaanesh's Chosen",
+   "pts": 15
+  }
+ ],
+ "fetchedAt": "2026-12-20"
+}

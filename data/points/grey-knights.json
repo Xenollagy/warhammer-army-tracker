@@ -1,0 +1,460 @@
+{
+ "faction": "Grey Knights",
+ "updated": "2026-12-09",
+ "source": "Warmind (warmind.online), Munitorum Field Manual points",
+ "url": "https://warmind.online/factions/grey-knights",
+ "units": [
+  {
+   "name": "Brother-Captain Stern (Legends)",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Castellan Crowe",
+   "sizes": [
+    [
+     1,
+     105
+    ]
+   ]
+  },
+  {
+   "name": "Grand Master Voldus",
+   "sizes": [
+    [
+     1,
+     120
+    ]
+   ]
+  },
+  {
+   "name": "Kaldor Draigo (Legends)",
+   "sizes": [
+    [
+     1,
+     125
+    ]
+   ]
+  },
+  {
+   "name": "Brother-Captain",
+   "sizes": [
+    [
+     1,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Brotherhood Champion",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Brotherhood Chaplain",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Brotherhood Librarian",
+   "sizes": [
+    [
+     1,
+     85
+    ]
+   ]
+  },
+  {
+   "name": "Brotherhood Techmarine",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Grand Master",
+   "sizes": [
+    [
+     1,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Grand Master in Nemesis Dreadknight",
+   "sizes": [
+    [
+     1,
+     210
+    ]
+   ]
+  },
+  {
+   "name": "Venerable Dreadnought",
+   "sizes": [
+    [
+     1,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Brotherhood Terminator Squad",
+   "sizes": [
+    [
+     4,
+     150
+    ],
+    [
+     5,
+     185
+    ],
+    [
+     8,
+     315
+    ],
+    [
+     10,
+     380
+    ]
+   ]
+  },
+  {
+   "name": "Strike Squad",
+   "sizes": [
+    [
+     5,
+     125
+    ],
+    [
+     10,
+     250
+    ]
+   ]
+  },
+  {
+   "name": "Interceptor Squad",
+   "sizes": [
+    [
+     5,
+     135
+    ],
+    [
+     10,
+     270
+    ]
+   ]
+  },
+  {
+   "name": "Paladin Squad",
+   "sizes": [
+    [
+     4,
+     185
+    ],
+    [
+     5,
+     230
+    ],
+    [
+     8,
+     370
+    ],
+    [
+     10,
+     460
+    ]
+   ]
+  },
+  {
+   "name": "Purgation Squad",
+   "sizes": [
+    [
+     5,
+     115
+    ],
+    [
+     10,
+     230
+    ]
+   ]
+  },
+  {
+   "name": "Purifier Squad",
+   "sizes": [
+    [
+     5,
+     145
+    ],
+    [
+     10,
+     290
+    ]
+   ]
+  },
+  {
+   "name": "Servitors (Legends)",
+   "sizes": [
+    [
+     4,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Grey Knights Dreadnought (Legends)",
+   "sizes": [
+    [
+     1,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Grey Knights Thunderhawk Gunship",
+   "sizes": [
+    [
+     1,
+     805
+    ]
+   ]
+  },
+  {
+   "name": "Land Raider",
+   "sizes": [
+    [
+     1,
+     220
+    ]
+   ]
+  },
+  {
+   "name": "Land Raider Crusader",
+   "sizes": [
+    [
+     1,
+     220
+    ]
+   ]
+  },
+  {
+   "name": "Land Raider Redeemer",
+   "sizes": [
+    [
+     1,
+     260
+    ]
+   ]
+  },
+  {
+   "name": "Nemesis Dreadknight",
+   "sizes": [
+    [
+     1,
+     195
+    ]
+   ]
+  },
+  {
+   "name": "Stormhawk Interceptor",
+   "sizes": [
+    [
+     1,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Stormraven Gunship",
+   "sizes": [
+    [
+     1,
+     280
+    ]
+   ]
+  },
+  {
+   "name": "Stormtalon Gunship",
+   "sizes": [
+    [
+     1,
+     170
+    ]
+   ]
+  },
+  {
+   "name": "Grey Knights Relic Razorback (Legends)",
+   "sizes": [
+    [
+     1,
+     95
+    ]
+   ]
+  },
+  {
+   "name": "Razorback",
+   "sizes": [
+    [
+     1,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Rhino",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  }
+ ],
+ "enhancements": [
+  {
+   "name": "Psychic Celerity",
+   "detachment": "Argent Assault",
+   "pts": 15
+  },
+  {
+   "name": "Vigilance of Titan",
+   "detachment": "Argent Assault",
+   "pts": 20
+  },
+  {
+   "name": "Doomseer's Amulet",
+   "detachment": "Augurium Task Force",
+   "pts": 25
+  },
+  {
+   "name": "Grimoire of Conjunctions",
+   "detachment": "Augurium Task Force",
+   "pts": 10
+  },
+  {
+   "name": "One Foot in the Future",
+   "detachment": "Augurium Task Force",
+   "pts": 15
+  },
+  {
+   "name": "Shield of Prophecy",
+   "detachment": "Augurium Task Force",
+   "pts": 20
+  },
+  {
+   "name": "Ephemeral Tome",
+   "detachment": "Banishers",
+   "pts": 15
+  },
+  {
+   "name": "Pyresoul",
+   "detachment": "Banishers",
+   "pts": 20
+  },
+  {
+   "name": "Sigil of the Hunt",
+   "detachment": "Banishers",
+   "pts": 10
+  },
+  {
+   "name": "Sixty-sixth Seal",
+   "detachment": "Banishers",
+   "pts": 25
+  },
+  {
+   "name": "Banishing Wave",
+   "detachment": "Brotherhood Strike",
+   "pts": 20
+  },
+  {
+   "name": "Blinding Aura",
+   "detachment": "Brotherhood Strike",
+   "pts": 10
+  },
+  {
+   "name": "Purity of Purpose",
+   "detachment": "Brotherhood Strike",
+   "pts": 15
+  },
+  {
+   "name": "Tome of Forbidden Ways",
+   "detachment": "Brotherhood Strike",
+   "pts": 25
+  },
+  {
+   "name": "Eye of the Augurium",
+   "detachment": "Hallowed Conclave",
+   "pts": 25
+  },
+  {
+   "name": "Inescapable Judgement",
+   "detachment": "Hallowed Conclave",
+   "pts": 20
+  },
+  {
+   "name": "Nemesis Rounds",
+   "detachment": "Hallowed Conclave",
+   "pts": 10
+  },
+  {
+   "name": "Sanctic Reaper",
+   "detachment": "Hallowed Conclave",
+   "pts": 15
+  },
+  {
+   "name": "Driven by Duty",
+   "detachment": "Sanctic Spearhead",
+   "pts": 10
+  },
+  {
+   "name": "Quickening Foci",
+   "detachment": "Sanctic Spearhead",
+   "pts": 15
+  },
+  {
+   "name": "Sigil of Exigence",
+   "detachment": "Sanctic Spearhead",
+   "pts": 30
+  },
+  {
+   "name": "Spiritus Machina",
+   "detachment": "Sanctic Spearhead",
+   "pts": 25
+  },
+  {
+   "name": "Mandulian Reliquary",
+   "detachment": "Warpbane Task Force",
+   "pts": 20
+  },
+  {
+   "name": "Paragon of Sanctity",
+   "detachment": "Warpbane Task Force",
+   "pts": 10
+  },
+  {
+   "name": "Phial of the Abyss",
+   "detachment": "Warpbane Task Force",
+   "pts": 15
+  },
+  {
+   "name": "Radiant Champion",
+   "detachment": "Warpbane Task Force",
+   "pts": 15
+  }
+ ],
+ "fetchedAt": "2026-12-20"
+}
