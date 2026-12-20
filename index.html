@@ -143,6 +143,20 @@ button.chip:hover{background:linear-gradient(180deg,#f0d48a,#b88f3a);color:#1a12
 .bnotes{grid-column:1/-1}.bnotes input{min-height:36px;padding:6px 10px;font-size:14px}
 @media(max-width:1100px){.bgrid{grid-template-columns:1fr}.roster{position:static;max-height:60vh}}
 @media(max-width:800px){.burow{grid-template-columns:1fr 1fr}.burow .bname{grid-column:1/-1}.burow>button{grid-column:2;justify-self:end}}
+/* datasheets */
+.dsbtn{all:unset;cursor:pointer;font-weight:700;display:inline-flex;gap:8px;align-items:baseline}.dsbtn:hover{color:var(--gold2)}.dsbtn:focus-visible{outline:2px solid var(--gold)}
+.dsi{color:var(--gold);font-size:12px;transition:transform .15s;display:inline-block}.dsbtn[aria-expanded=true] .dsi{transform:rotate(90deg)}
+tr.dsx>td{padding:0 0 14px;background:light-dark(#00000008,#00000040)}tr.dsx:hover td{background:light-dark(#00000008,#00000040)}
+.dsbody{padding:12px 14px;border-left:3px solid var(--gold)}
+.dsbody h4{font-family:Cinzel,serif;letter-spacing:.08em;text-transform:uppercase;font-size:13px;color:var(--gold2);margin:14px 0 6px}
+.dsbody h4:first-child{margin-top:0}
+.dstab{width:100%;font-size:14px;table-layout:auto}.dstab th,.dstab td{padding:5px 8px}.dstab th{font-size:11px}
+.kw{display:inline-block;font-size:12px;padding:1px 7px;margin:1px 2px;border:1px solid var(--line);border-radius:2px;color:var(--gold2);white-space:nowrap}
+.dsab{margin:0 0 10px;font-size:14px}.dsab b{color:var(--ink);display:block;margin-bottom:2px}.dsab div{color:var(--mute)}
+.dsgear{margin:0;padding-left:18px;font-size:14px;color:var(--mute)}.dsgear b{color:var(--ink)}
+.dscomp{margin:6px 0 0;font-size:14px}.dskw{margin:12px 0 0;font-size:14px}
+#armyRules .dsbody{border-left:0}
+@media(max-width:600px){.stack tr.dsx{padding-block:0}.stack tr.dsx>td{padding-inline-start:0!important}.stack tr.dsx>td::before{display:none}.dstab{font-size:12px}.dstab th,.dstab td{padding:4px}}
 /* ===== Imperial gothic theme ===== */
 input[type=checkbox]{accent-color:var(--gold)}.chk{font-family:Inter,system-ui,sans-serif;text-transform:none;letter-spacing:0;font-size:14px;color:var(--mute)}
 body{background:
@@ -332,15 +346,38 @@ let h='<div class="lsum">'+
 '<div class="card"><div class="mute">Detachments</div>'+(l.detachments?String(l.detachments).split(/\s*\+\s*/).map(x=>'<div class="lval">'+esc(x)+'</div>').join(''):'<div class="lval mute">Not set</div>')+'</div>'+
 '<div class="card"><div class="mute">Force disposition</div><div class="lval">'+(l.disposition?esc(l.disposition):'<span class="mute">Not set</span>')+'</div></div>'+
 '</div>';
-h+='<h3 class="dsec">Units · '+(l.units||[]).length+'</h3><div class="scroll"><table class="stack ltab"><colgroup><col style="width:26%"><col style="width:18%"><col style="width:13%"><col><col style="width:70px"><col style="width:'+(cu?70:0)+'px"></colgroup><thead><tr><th>Unit</th><th>Enhancement</th><th class="c">Source</th><th>Notes</th><th class="c">Pts</th>'+(cu?'<th class="c">Now</th>':'<th></th>')+'</tr></thead><tbody>'+
-(l.units||[]).map((u,i)=>{const r=cu&&cu.rows[i];return '<tr><td><b>'+esc(u.name)+'</b></td><td>'+esc(u.enh||'')+(u.enh&&u.enhPts?' <span class="mute">+'+esc(u.enhPts)+'</span>':'')+'</td><td class="c">'+srcTag(u.source)+'</td><td class="mute">'+esc(u.notes||'')+'</td><td class="c">'+esc(u.pts)+'</td>'+(cu?'<td class="c" title="'+esc(r.note)+'">'+(r.now==null?'<span class="mute">?</span>':(r.now!==num(u.pts)?'<b style="color:var(--red)">'+r.now+'</b>':r.now))+'</td>':'<td></td>')+'</tr>'}).join('')+
+h+='<h3 class="dsec">Units · '+(l.units||[]).length+'<span class="row" style="gap:6px;margin-left:auto;order:3"><button class="sm" data-dsall>Show all datasheets</button><button class="sm" data-dsnone>Hide all</button></span></h3><p class="mute" style="margin:-4px 0 8px">Tap a unit to see its datasheet: stats, weapons, abilities, wargear and keywords.</p><div class="scroll"><table class="stack ltab"><colgroup><col style="width:26%"><col style="width:18%"><col style="width:13%"><col><col style="width:70px"><col style="width:'+(cu?70:0)+'px"></colgroup><thead><tr><th>Unit</th><th>Enhancement</th><th class="c">Source</th><th>Notes</th><th class="c">Pts</th>'+(cu?'<th class="c">Now</th>':'<th></th>')+'</tr></thead><tbody>'+
+(l.units||[]).map((u,i)=>{const r=cu&&cu.rows[i];return '<tr data-dsrow="'+i+'"><td><button class="dsbtn" data-ds="'+i+'" aria-expanded="false" title="Show datasheet"><span class="dsi">▸</span>'+esc(u.name)+'</button></td><td>'+esc(u.enh||'')+(u.enh&&u.enhPts?' <span class="mute">+'+esc(u.enhPts)+'</span>':'')+'</td><td class="c">'+srcTag(u.source)+'</td><td class="mute">'+esc(u.notes||'')+'</td><td class="c">'+esc(u.pts)+'</td>'+(cu?'<td class="c" title="'+esc(r.note)+'">'+(r.now==null?'<span class="mute">?</span>':(r.now!==num(u.pts)?'<b style="color:var(--red)">'+r.now+'</b>':r.now))+'</td>':'<td></td>')+'</tr>'}).join('')+
 '</tbody></table></div>'+(cu?'<p class="mute" style="margin:8px 0 0">“Now” uses current points. Wargear costs and extra costs for repeat units aren’t included'+(cu.miss?'; '+cu.miss+' unit'+(cu.miss===1?'':'s')+' couldn’t be matched, so their saved points are used':'')+'.</p>':'');
 if(shop.length){h+='<h3 class="dsec">Shopping list · '+gbp(shopT)+'</h3><div class="scroll"><table class="stack"><colgroup><col><col style="width:120px"><col style="width:120px"></colgroup><thead><tr><th>Kit</th><th class="c">Price</th><th class="c">Link</th></tr></thead><tbody>'+
 shop.map(s=>{const u=safeUrl(s.url);return '<tr><td>'+esc(s.item)+'</td><td class="c">'+gbp(s.price)+'</td><td class="c">'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">Shop</a>':'')+'</td></tr>'}).join('')+'</tbody></table></div>'+
 '<div class="row" style="margin-top:10px;align-items:center"><button data-towish="'+esc(l._id)+'">Add shopping list to wishlist</button><span id="towishMsg" class="mute"></span></div>'}
+h+='<div id="armyRules" style="margin-top:18px"></div>';
 if(l.notes)h+='<h3 class="dsec">Notes</h3><div class="notes">'+esc(l.notes)+'</div>';
 h+='<div class="row lacts"><button class="pri" data-edit="'+esc(l._id)+'">Edit in builder</button><button data-dup="'+esc(l._id)+'">Duplicate</button><button data-copy="'+esc(l._id)+'">Copy as text</button><button class="danger" data-del="'+esc(l._id)+'">Delete</button><span id="actMsg" class="mute"></span></div>';
-$('dlgB').innerHTML=h;if(!$('dlg').open)$('dlg').showModal()}
+$('dlgB').innerHTML=h;if(!$('dlg').open)$('dlg').showModal();S.curList=l;loadDS(l.faction).then(D=>{const el=$('armyRules');if(el&&D&&D.armyRules&&D.armyRules.length)el.innerHTML='<details class="army"><summary><span class="aname">Army rules · '+esc(l.faction)+'</span></summary><div class="dsbody">'+D.armyRules.map(r=>'<div class="dsab"><b>'+esc(r.name)+'</b><div>'+fmtTxt(r.text)+'</div></div>').join('')+'</div></details>'})}
+async function loadDS(f){S.ds=S.ds||{};if(S.ds[f])return S.ds[f];const get=async fa=>{const d=ptsDoc(fa);if(!d||!d._slug)return null;try{return await ghGet('data/datasheets/'+d._slug+'.json')}catch(e){return null}};
+let D=await get(f);if(SM_BASED.includes(f)){const sm=await get('Space Marines');if(sm){D=D||{faction:f,armyRules:[],units:[]};const have=new Set(D.units.map(u=>nrm(u.name)));sm.units.forEach(u=>{if(!have.has(nrm(u.name)))D.units.push(u)})}}
+if(f!=='Imperial Agents'){const ia=await get('Imperial Agents');if(ia&&D)D.allies=ia.units}
+S.ds[f]=D;return D}
+function dsFind(D,f,name){if(!D)return null;const r=findUnit(f,name);const pool=[...D.units,...(D.allies||[])];const key=nrm(r?r.unit.name:String(name).replace(/\s*\(.*?\)/g,'').replace(/[×x]\s*\d+.*$/,''));return pool.find(u=>nrm(u.name)===key)||null}
+const fmtTxt=t=>esc(t||'').replace(/\n/g,'<br>');
+function dsHTML(u){if(!u)return '<p class="mute">No datasheet found for this unit.</p>';
+const st=u.statlines||[];const cols=['M','T','Sv','W','Ld','OC'];const hasInv=st.some(x=>x.inv||x.InSv);
+let h='<div class="dsbody"><div class="dsgrid"><div><h4>Profile</h4><table class="dstab"><thead><tr><th>Model</th>'+cols.map(c=>'<th class="c">'+c+'</th>').join('')+'<th class="c">Base</th></tr></thead><tbody>'+
+st.map(x=>'<tr><td>'+esc(x.label||u.name)+'</td>'+cols.map(c=>'<td class="c">'+esc(x[c]||'')+'</td>').join('')+'<td class="c">'+esc(x.base||'')+'</td></tr>').join('')+'</tbody></table>';
+if(u.composition&&u.composition.length)h+='<p class="mute dscomp"><b>Unit composition:</b> '+u.composition.map(m=>esc((m.min===m.max?m.min:m.min+'–'+m.max)+' × '+m.name)).join(', ')+'</p>';
+if(u.leads&&u.leads.length)h+='<p class="mute dscomp"><b>Can lead:</b> '+u.leads.map(esc).join(', ')+'</p>';
+h+='</div></div>';
+const wt=(kind,lab,sk)=>{const W=(u.weapons||[]).filter(w=>w.kind===kind);if(!W.length)return '';return '<h4>'+lab+'</h4><table class="dstab"><thead><tr><th>Weapon</th><th class="c">Range</th><th class="c">A</th><th class="c">'+sk+'</th><th class="c">S</th><th class="c">AP</th><th class="c">D</th><th>Keywords</th></tr></thead><tbody>'+
+W.map(w=>'<tr><td>'+esc(w.name)+'</td><td class="c">'+esc(w.range||'')+'</td><td class="c">'+esc(w.a||'')+'</td><td class="c">'+esc(w.skill||'')+'</td><td class="c">'+esc(w.s||'')+'</td><td class="c">'+esc(w.ap||'')+'</td><td class="c">'+esc(w.d||'')+'</td><td>'+(w.keywords||[]).map(k=>'<span class="kw">'+esc(k)+'</span>').join(' ')+'</td></tr>').join('')+'</tbody></table>'};
+h+=wt('ranged','Ranged weapons','BS')+wt('melee','Melee weapons','WS');
+if(u.abilities&&u.abilities.length)h+='<h4>Abilities</h4>'+u.abilities.map(a=>'<div class="dsab"><b>'+esc(a.name)+'</b><div>'+fmtTxt(a.text)+'</div></div>').join('');
+if(u.wargear&&u.wargear.length)h+='<h4>Wargear options</h4><ul class="dsgear">'+u.wargear.map(g=>'<li><b>'+esc(g.model)+'</b> – '+esc(g.group)+(g.max>1?' (up to '+g.max+')':'')+': '+g.options.map(esc).join(', ')+'</li>').join('')+'</ul>';
+h+='<p class="dskw"><b>Keywords:</b> '+(u.keywords||[]).map(k=>'<span class="kw">'+esc(k)+'</span>').join(' ')+((u.factionKeywords||[]).length?' <b style="margin-left:8px">Faction:</b> '+u.factionKeywords.map(k=>'<span class="kw">'+esc(k)+'</span>').join(' '):'')+'</p></div>';return h}
+async function toggleDS(i,force){const l=S.curList;if(!l)return;const tr=document.querySelector('#dlgB tr[data-dsrow="'+i+'"]');if(!tr)return;const btn=tr.querySelector('.dsbtn');const nx=tr.nextElementSibling;const open=nx&&nx.classList.contains('dsx');
+if(open&&force!==true){nx.remove();btn.setAttribute('aria-expanded','false');return}if(open)return;
+const D=await loadDS(l.faction);const u=(l.units||[])[i];const x=document.createElement('tr');x.className='dsx';x.innerHTML='<td colspan="'+tr.children.length+'">'+dsHTML(dsFind(D,l.faction,u.name))+'</td>';tr.after(x);btn.setAttribute('aria-expanded','true')}
 
 function listText(l){return l.name+' ('+l.faction+') – '+listTotal(l)+'/'+(l.limit||2000)+' pts\n'+(l.detachments?'Detachments: '+l.detachments+'\n':'')+'\n'+(l.units||[]).map(u=>'- '+u.name+(u.enh?' + '+u.enh:'')+' – '+u.pts).join('\n')}
 
@@ -630,6 +667,9 @@ if('repno' in ds){$('repMsg').textContent='';return}
 if('repyes' in ds){const m=$('repMsg');m.textContent='Updating…';let n=0;
 try{await mutate('lists',a=>{n=0;a.forEach((l,i)=>{const d=repriced(l);if(d){a[i]=d;n++}})},'Update all lists to current points');m.textContent='Updated '+n+' list'+(n===1?'':'s')+' to the latest points.'}catch(er){m.textContent='Couldn’t update: '+(er&&er.message||'error')}return}
 if(ds.open){openList(ds.open);return}
+if(ds.ds!=null){toggleDS(+ds.ds);return}
+if('dsall' in ds){(S.curList.units||[]).forEach((u,i)=>toggleDS(i,true));return}
+if('dsnone' in ds){document.querySelectorAll('#dlgB tr.dsx').forEach(x=>x.remove());document.querySelectorAll('#dlgB .dsbtn').forEach(b=>b.setAttribute('aria-expanded','false'));return}
 if(ds.edit){editList(ds.edit);return}
 if('newlist' in ds){draft=newDraft(ds.newlist||S.fac);if(cur()!=='builder')location.hash='#builder';else vBuilder();return}
 if(ds.goto){S.fac=ds.f||'';location.hash='#'+ds.goto;return}
@@ -724,7 +764,7 @@ delete:()=>mutate(col,a=>{const i=a.findIndex(x=>x._id===id);if(i>=0)a.splice(i,
 async function loadAll(){const st=$('status');st.textContent='Loading…';st.classList.remove('warn');
 try{const res=await Promise.all(COLS.map(c=>ghGet('data/'+c+'.json')));COLS.forEach((c,i)=>S[c]=fromFile(res[i]));
 const idx=await ghGet('data/points/index.json');const slugs=Array.isArray(idx)?idx:[];
-S.points=(await Promise.all(slugs.map(s=>ghGet('data/points/'+String(s).replace(/[^a-z0-9-]/g,'')+'.json').catch(()=>null)))).filter(Boolean);
+S.points=(await Promise.all(slugs.map(s=>{const sl=String(s).replace(/[^a-z0-9-]/g,'');return ghGet('data/points/'+sl+'.json').then(d=>(d&&(d._slug=sl),d)).catch(()=>null)}))).filter(Boolean);
 S.dets=await ghGet('data/detachments.json').catch(()=>null);
 S.db=cfg().token?DB:null;
 st.innerHTML=cfg().token?'':'Read-only on this device. <a href="#settings">Connect GitHub</a> to add and edit.';
