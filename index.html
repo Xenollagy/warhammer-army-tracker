@@ -121,6 +121,28 @@ details.army tr:last-child td{border-bottom:0}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td .chk{justify-content:flex-start;min-height:36px}.stack td:has(>.chk,>button){display:flex;align-items:center;gap:.5em;padding-inline-start:0}.stack td:has(>.chk,>button)::before{float:none;margin:0;flex:none;width:7.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
+/* builder step 2 */
+.steps{display:flex;gap:8px;font-family:Cinzel,serif;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}.steps>*{padding:6px 12px;border:1px solid var(--line);border-radius:2px}.steps b{color:#1a1206;background:linear-gradient(180deg,#f0d48a,#b88f3a);border-color:#7a5a1a}
+.bsum{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:16px}.bsum h3{margin:2px 0}
+.bgrid{display:grid;grid-template-columns:minmax(280px,380px) minmax(0,1fr);gap:20px;align-items:start}
+.roster{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;padding:12px;border:1px solid var(--line);border-radius:3px;background:var(--plate)}
+.rhd{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
+button.sm{min-height:32px;padding:4px 10px;font-size:12px}
+.rgrp{border-top:1px solid var(--line)}.rgrp summary{display:flex;justify-content:space-between;align-items:center;cursor:pointer;padding:10px 4px;font-family:Cinzel,serif;font-weight:700;letter-spacing:.06em;color:var(--gold2);list-style:none}.rgrp summary::-webkit-details-marker{display:none}
+.rgrp summary::before{content:'◆';font-size:10px;margin-right:8px;opacity:.5}.rgrp[open] summary::before{opacity:1}.rgrp summary>span:first-child{flex:1}
+.rgrp .cnt{font-family:Inter,system-ui,sans-serif;font-size:13px;color:var(--mute)}
+.runit{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 4px;border-top:1px dashed light-dark(#0001,#ffffff0d)}
+.rname{font-size:14px;font-weight:500}.rsz{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end;flex:none;max-width:55%}
+button.chip{min-height:30px;padding:3px 8px;font-family:Inter,system-ui,sans-serif;font-size:12px;letter-spacing:0;text-transform:none;font-weight:500;white-space:nowrap}
+button.chip span{font-weight:700;color:var(--gold2)}
+button.chip:hover{background:linear-gradient(180deg,#f0d48a,#b88f3a);color:#1a1206}button.chip:hover span{color:#1a1206}
+.burow{display:grid;grid-template-columns:minmax(0,2fr) 130px 84px minmax(0,2fr) 80px 130px 44px;gap:8px;align-items:end;padding:10px 12px;margin-bottom:8px;border:1px solid var(--line);border-radius:3px;background:var(--plate)}
+.burow .lbl{font-size:11px}.burow .bname{align-self:center}.burow .bname b{font-size:15px}
+.burow .fixed{min-height:44px;display:flex;align-items:center;color:var(--mute);font-size:14px}
+.burow .wl{min-height:28px;font-size:13px}.burow>button{align-self:end}
+.bnotes{grid-column:1/-1}.bnotes input{min-height:36px;padding:6px 10px;font-size:14px}
+@media(max-width:1100px){.bgrid{grid-template-columns:1fr}.roster{position:static;max-height:60vh}}
+@media(max-width:800px){.burow{grid-template-columns:1fr 1fr}.burow .bname{grid-column:1/-1}.burow>button{grid-column:2;justify-self:end}}
 /* ===== Imperial gothic theme ===== */
 input[type=checkbox]{accent-color:var(--gold)}.chk{font-family:Inter,system-ui,sans-serif;text-transform:none;letter-spacing:0;font-size:14px;color:var(--mute)}
 body{background:
@@ -170,6 +192,7 @@ button.pri{background:linear-gradient(180deg,#f0d48a 0%,#c9a24a 50%,#9a7428 100%
 button.pri:hover{filter:brightness(1.08)}
 button.danger{background:linear-gradient(180deg,#8e1b17,#5e0f0c);color:#f3d9c9;border-color:#3e0806}
 button.ghost{background:none;box-shadow:none}
+button.ghost.danger{background:none;color:var(--red);border-color:var(--line);font-size:18px}button.ghost.danger:hover{border-color:var(--red);background:light-dark(#8e1b1712,#cf3b2f1a)}
 .facs button,.sidenav button,.seg button,.unitrow button,.ubtn,dialog .hd button{text-transform:none;letter-spacing:.02em}
 .facs button.on,.seg button[aria-checked=true]{background:linear-gradient(180deg,#f0d48a,#b88f3a);color:#1a1206;border-color:#7a5a1a}
 .ubtn{font-family:Inter,system-ui,sans-serif;font-weight:500;font-size:15px;background:var(--plate)}
@@ -350,6 +373,7 @@ else if(sizes.length===1){pts=sizes[0][1]}
 else if(sizes.length){pts=sizes[0][1];desc='assumed '+sizes[0][0]+' models'}
 return pts==null?null:{unit:u,pts,desc}}
 const DP_CAP=3;
+const ROLES=['Epic Hero','Character','Battleline','Infantry','Mounted','Vehicle','Dedicated Transport','Monster','Fortification'];const ROLE_ALL=[...ROLES,'Other'];const roleOf=u=>ROLES.includes(u&&u.role)?u.role:'Other';
 function detsOf(f){return (S.dets&&S.dets.factions&&S.dets.factions[f])||[]}
 function detFind(f,n){return detsOf(f).find(x=>x.name===n)}
 function parseDets(f,v){const out=[];(Array.isArray(v)?v:String(v||'').split(/\s*\+\s*/)).forEach(p=>{const n=nrm(String(p).replace(/\(.*?\)/g,''));const x=detsOf(f).find(y=>nrm(y.name)===n);if(x&&!out.includes(x.name))out.push(x.name)});return out}
@@ -381,7 +405,6 @@ $('v-points').innerHTML=h;pBody()}
 function pBody(){const q=nrm(S.pq||'');const U=ptsUnits(S.pfac).filter(u=>!q||nrm(u.name).includes(q)).sort((a,b)=>a.name.localeCompare(b.name));
 const E=ptsEnh(S.pfac).filter(e=>!q||nrm(e.name).includes(q)||nrm(e.detachment).includes(q));
 const det=[...new Set(E.map(e=>e.detachment))].sort();
-const ROLES=['Epic Hero','Character','Battleline','Infantry','Mounted','Vehicle','Dedicated Transport','Monster','Fortification'];const roleOf=u=>ROLES.includes(u.role)?u.role:'Other';
 let h=U.length?'':'<div class="empty">No units match.</div>';
 h+=[...ROLES,'Other'].map(r=>{const G=U.filter(u=>roleOf(u)===r);if(!G.length)return '';
 return '<details class="army" open><summary><span class="aname">'+esc(r)+'</span><span class="mute">'+G.length+' unit'+(G.length===1?'':'s')+'</span></summary><div class="scroll"><table class="stack"><colgroup><col style="width:40%"><col></colgroup><thead><tr><th>Unit</th><th>Sizes and points</th></tr></thead><tbody>'+
@@ -390,7 +413,7 @@ if(det.length)h+='<h3 style="margin:22px 0 8px">Enhancements</h3><div class="gri
 $('p-body').innerHTML=h}
 
 /* ---------- builder ---------- */
-function newDraft(f){return {_id:null,faction:f||S.fac||FACTIONS[0],name:'',limit:2000,date:today(),dets:[],disposition:'',notes:'',units:[{name:'',pts:'',enh:'',source:'',notes:''}],shopping:[]}}
+function newDraft(f){return {_id:null,step:1,faction:f||S.fac||FACTIONS[0],name:'',limit:2000,dets:[],disposition:'',notes:'',units:[],shopping:[],rq:'',ropen:[]}}
 function suggestions(f){const m=new Map();const pd=ptsDoc(f)||ptsDoc('Space Marines')||{};
 ptsUnits(f).forEach(u=>(u.sizes||[]).forEach(z=>m.set((u.sizes.length>1||z[0]>1)?u.name+' ('+z[0]+' models)':u.name,{pts:z[1],from:'current '+(pd.updated||'')})));
 const fromTable=new Set(m.keys());
@@ -398,23 +421,37 @@ S.lists.filter(l=>l.faction===f).sort((a,b)=>String(a.date).localeCompare(b.date
 S.models.filter(x=>x.faction===f&&x.pts&&!m.has(x.name)).forEach(x=>m.set(x.name,{pts:num(x.pts),from:'Collection'}));
 return m}
 function ownedMatch(f,name){const n=String(name).toLowerCase().replace(/[×x]\s*\d+.*$/,'').trim();return n&&S.models.some(m=>m.faction===f&&(String(m.name).toLowerCase().includes(n)||n.includes(String(m.name).toLowerCase())))}
-function vBuilder(){if(!draft)draft=newDraft();const d=draft;const sug=suggestions(d.faction);
-let h='<div class="sec"><h2>'+(d._id?'Edit list':'New list')+'</h2></div>'+
-'<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))">'+
+function vBuilder(){if(!draft)draft=newDraft();if(draft.step===2)return vBuilder2();const d=draft;
+let h='<div class="sec"><h2>'+(d._id?'Edit list':'New list')+'</h2><span class="steps"><b>1 · Details</b><span>2 · Units</span></span></div>'+
+'<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))">'+
 '<div><label for="b-fac">Faction</label><select id="b-fac">'+facOpts(d.faction)+'</select></div>'+
-'<div><label for="b-name">List name *</label><input id="b-name" value="'+esc(d.name)+'" placeholder="e.g. Tyranids 2000pts"></div>'+
+'<div><label for="b-name">List name *</label><input id="b-name" value="'+esc(d.name)+'" placeholder="e.g. '+esc(d.faction)+' 2000pts"></div>'+
 '<div><label for="b-limit">Points limit</label><input id="b-limit" type="number" inputmode="numeric" value="'+esc(d.limit)+'"></div>'+
-'<div><label for="b-date">Date</label><input id="b-date" type="date" value="'+esc(d.date)+'"></div>'+
 '</div>'+detBlock(d)+
-'<h3 style="margin:20px 0 4px">Units</h3><p class="mute" style="margin:0 0 10px">Start typing a unit name to pick from the points table and earlier lists for this faction; points fill in automatically.'+(sug.size?'':' No saved points for this faction yet, so enter them by hand.')+'</p>'+
-'<datalist id="b-sug">'+[...sug].map(([n,v])=>'<option value="'+esc(n)+'">'+esc(v.pts+' pts · '+v.from)+'</option>').join('')+'</datalist>'+
-'<div class="unitrow mute" aria-hidden="true" style="font-size:13px"><span>Unit</span><span>Pts</span><span>Enhancement</span><span>Enh pts</span><span>Source</span><span></span></div>'+
-'<div id="b-units">'+d.units.map((u,i)=>unitRow(u,i)).join('')+'</div>'+
-'<div class="row"><button id="b-add">Add unit</button></div>'+
-'<div style="margin-top:16px"><label for="b-notes">Notes (how it plays, swaps, things to check)</label><textarea id="b-notes" rows="4">'+esc(d.notes)+'</textarea></div>'+
+'<div class="row" style="margin-top:22px;align-items:center"><button class="pri" id="b-next">Next: choose units</button><button id="b-clear">Start over</button><span id="b-msg" class="mute"></span></div>';
+$('v-builder').innerHTML=h}
+function unitInfo(f,name){return ptsUnits(f).find(x=>x.name===name)}
+function dispName(f,u){if(u.custom)return u.name;const pu=unitInfo(f,u.name);const sz=pu&&pu.sizes||[];return u.name+(sz.length>1&&u.size?' ('+u.size+' models)':'')}
+function vBuilder2(){const d=draft;
+let h='<div class="sec"><h2>'+(d._id?'Edit list':'New list')+'</h2><span class="steps"><span>1 · Details</span><b>2 · Units</b></span></div>'+
+'<div class="card bsum"><div><div class="mute">'+esc(d.faction)+' · '+esc(d.limit)+' pts</div><h3>'+esc(d.name)+'</h3><div class="mute">'+esc(detStr(d.faction,d.dets))+' · '+esc(d.disposition)+'</div></div><button id="b-back">Edit details</button></div>'+
+'<div class="bgrid"><aside class="roster"><div class="rhd"><span class="sidehd" style="padding:0">Units</span><span class="row" style="gap:6px"><button class="ghost sm" data-rexp>Expand all</button><button class="ghost sm" data-rcol>Collapse all</button></span></div>'+
+'<input id="b-rq" placeholder="Search units" value="'+esc(d.rq||'')+'" aria-label="Search units"><div id="b-roster"></div>'+
+'<button class="ghost sm" id="b-custom" style="margin-top:8px;width:100%">Unit not listed? Add it by hand</button></aside>'+
+'<div class="bright"><div id="b-units"></div>'+
+'<div style="margin-top:16px"><label for="b-notes">Notes (how it plays, swaps, things to check)</label><textarea id="b-notes" rows="3">'+esc(d.notes)+'</textarea></div>'+
 '<div class="total" id="b-total"></div>'+
-'<div class="row" style="margin-top:14px"><button class="pri" id="b-save">Save list</button><button id="b-clear">Start over</button><span id="b-msg" class="mute"></span></div>';
-$('v-builder').innerHTML=h;updTotal()}
+'<div class="row" style="margin-top:14px;align-items:center"><button class="pri" id="b-save">Save list</button><button id="b-back2">Back to details</button><button id="b-clear">Start over</button><span id="b-msg" class="mute"></span></div></div></div>';
+$('v-builder').innerHTML=h;renderRoster();renderUnits()}
+function renderRoster(){const d=draft;const q=nrm(d.rq||'');const U=ptsUnits(d.faction).filter(u=>!q||nrm(u.name).includes(q)).sort((a,b)=>a.name.localeCompare(b.name));const el=$('b-roster');if(!el)return;
+el.innerHTML=U.length?ROLE_ALL.map(r=>{const G=U.filter(u=>roleOf(u)===r);if(!G.length)return '';
+return '<details class="rgrp" data-role="'+esc(r)+'"'+(q||d.ropen.includes(r)?' open':'')+'><summary><span>'+esc(r)+'</span><span class="cnt">'+G.length+'</span></summary>'+
+G.map(u=>'<div class="runit"><span class="rname">'+esc(u.name)+'</span><span class="rsz">'+(u.sizes||[]).map(z=>'<button class="chip" data-addu="'+esc(u.name)+'" data-z="'+z[0]+'" title="Add '+esc(u.name)+' ('+z[0]+(z[0]===1?' model':' models')+')"><span>'+z[0]+'</span> · '+z[1]+'</button>').join('')+'</span></div>').join('')+'</details>'}).join(''):'<p class="mute">'+(q?'No units match.':'No points data for this faction.')+'</p>'}
+function renderUnits(){const d=draft;const el=$('b-units');if(!el)return;
+if(!d.units.length){el.innerHTML='<div class="empty">No units yet. Pick units from the list on the left, choosing the unit size with the buttons, and they’ll appear here.</div>';updTotal();return}
+el.innerHTML=ROLE_ALL.map(r=>{const idx=d.units.map((u,i)=>i).filter(i=>(d.units[i].role||'Other')===r);if(!idx.length)return '';
+const pts=idx.reduce((a,i)=>a+num(d.units[i].pts)+num(d.units[i].enhPts),0);
+return '<div class="ugrp"><h3 class="dsec">'+esc(r)+' <span class="mute" style="font-family:Inter,system-ui,sans-serif;font-size:14px;letter-spacing:0">'+idx.length+' · '+pts+' pts</span></h3>'+idx.map(i=>unitRow(d.units[i],i)).join('')+'</div>'}).join('');updTotal()}
 function detBlock(d){const all=detsOf(d.faction);const ch=d.dets;const dp=ch.reduce((a,n)=>a+num((detFind(d.faction,n)||{}).dp),0);
 const opts=(cur)=>{const others=ch.filter(n=>n!==cur);const uq=new Set(others.map(n=>(detFind(d.faction,n)||{}).unique).filter(Boolean));
 const left=DP_CAP-others.reduce((a,n)=>a+num((detFind(d.faction,n)||{}).dp),0);
@@ -434,31 +471,42 @@ const groups=[...new Set(E.map(e=>e.detachment))];const known=E.some(e=>e.name==
 return '<select aria-label="Enhancement" data-k="enh"><option value="">'+(E.length?'No enhancement':(d.dets.length?'None available':'Pick a detachment first'))+'</option>'+
 groups.map(g=>'<optgroup label="'+esc(g)+'">'+E.filter(e=>e.detachment===g).map(e=>'<option value="'+esc(e.name)+'"'+(e.name===u.enh?' selected':'')+(used.has(e.name)&&e.name!==u.enh?' disabled':'')+'>'+esc(e.name+(e.upgrade?' (upgrade)':'')+' · '+e.pts+' pts')+'</option>').join('')+'</optgroup>').join('')+
 (u.enh&&!known?'<optgroup label="Other"><option selected value="'+esc(u.enh)+'">'+esc(u.enh)+'</option></optgroup>':'')+'</select>'}
-function unitRow(u,i){return '<div class="unitrow" data-i="'+i+'">'+
-'<input aria-label="Unit name" list="b-sug" data-k="name" value="'+esc(u.name)+'" placeholder="Unit">'+
-'<input aria-label="Points" type="number" inputmode="numeric" data-k="pts" value="'+esc(u.pts)+'" placeholder="Pts">'+
-enhSelect(u)+
-'<input aria-label="Enhancement points" type="number" inputmode="numeric" data-k="enhPts" value="'+esc(u.enhPts||'')+'" placeholder="+0">'+
-'<select aria-label="Source" data-k="source">'+['','Owned','Buy','Part owned'].concat(u.source&&!['','Owned','Buy','Part owned'].includes(u.source)?[u.source]:[]).map(s=>'<option'+(s===u.source?' selected':'')+'>'+esc(s)+'</option>').join('')+'</select>'+
-'<button class="ghost danger" data-rm="'+i+'" aria-label="Remove unit">✕</button></div>'}
-function refreshEnh(){document.querySelectorAll('#b-units .unitrow').forEach(r=>{const u=draft.units[+r.dataset.i];const s=r.querySelector('[data-k=enh]');if(s)s.outerHTML=enhSelect(u)})}
+function unitRow(u,i){const d=draft;const pu=u.custom?null:unitInfo(d.faction,u.name);const sz=pu&&pu.sizes||[];
+return '<div class="burow" data-i="'+i+'">'+
+'<div class="bname">'+(u.custom?'<input aria-label="Unit name" data-k="name" value="'+esc(u.name)+'" placeholder="Unit name">':'<b>'+esc(u.name)+'</b>')+
+'<label class="chk wl"><input type="checkbox" data-k="warlord"'+(u.warlord?' checked':'')+'> Warlord</label></div>'+
+'<div><span class="lbl">Size</span>'+(sz.length>1?'<select data-k="size" aria-label="Unit size">'+sz.map(z=>'<option value="'+z[0]+'"'+(String(z[0])===String(u.size)?' selected':'')+'>'+z[0]+(z[0]===1?' model':' models')+'</option>').join('')+'</select>':'<div class="fixed">'+(sz.length?sizeTxt(sz[0][0]):(u.size?sizeTxt(+u.size):'—'))+'</div>')+'</div>'+
+'<div><span class="lbl">Pts</span><input aria-label="Points" type="number" inputmode="numeric" data-k="pts" value="'+esc(u.pts)+'"></div>'+
+'<div><span class="lbl">Enhancement</span>'+enhSelect(u)+'</div>'+
+'<div><span class="lbl">Enh pts</span><input aria-label="Enhancement points" type="number" inputmode="numeric" data-k="enhPts" value="'+esc(u.enhPts||'')+'" placeholder="+0"></div>'+
+'<div><span class="lbl">Source</span><select aria-label="Source" data-k="source">'+['','Owned','Buy','Part owned'].concat(u.source&&!['','Owned','Buy','Part owned'].includes(u.source)?[u.source]:[]).map(x=>'<option'+(x===u.source?' selected':'')+'>'+esc(x)+'</option>').join('')+'</select></div>'+
+'<button class="ghost danger" data-rm="'+i+'" aria-label="Remove '+esc(u.name||'unit')+'">✕</button>'+
+'<div class="bnotes"><input aria-label="Unit notes" data-k="notes" value="'+esc(u.notes||'')+'" placeholder="Notes (wargear, who it leads…)"></div></div>'}
+function refreshEnh(){document.querySelectorAll('#b-units .burow').forEach(r=>{const u=draft.units[+r.dataset.i];const s=r.querySelector('[data-k=enh]');if(s)s.outerHTML=enhSelect(u)})}
 function updTotal(){if(!draft)return;const t=draft.units.reduce((a,u)=>a+num(u.pts)+num(u.enhPts),0),lim=num(draft.limit)||2000;const el=$('b-total');if(!el)return;
 el.innerHTML='<div class="row" style="justify-content:space-between;align-items:baseline"><span><span class="big">'+t+'</span> / '+lim+' pts</span><span>'+(t>lim?'<b style="color:#ff8a80">'+(t-lim)+' over</b>':(lim-t)+' left')+'</span></div>'+bar(t,lim)}
 function fixDisp(){const d=draft,o=dispOpts(d.faction,d.dets);if(!o.includes(d.disposition))d.disposition='';if(!d.disposition&&o.length===1)d.disposition=o[0]}
-function readMeta(){const d=draft;d.faction=$('b-fac').value;d.name=$('b-name').value;d.limit=num($('b-limit').value)||2000;d.date=$('b-date').value;d.disposition=$('b-disp')?$('b-disp').value:'';d.notes=$('b-notes').value}
+function readMeta(){const d=draft;if($('b-fac'))d.faction=$('b-fac').value;if($('b-name'))d.name=$('b-name').value;if($('b-limit'))d.limit=num($('b-limit').value)||2000;if($('b-disp'))d.disposition=$('b-disp').value;if($('b-notes'))d.notes=$('b-notes').value}
+function metaMissing(){const d=draft,miss=[];if(!String(d.name).trim())miss.push('a list name');if(!d.dets.length)miss.push('at least one detachment');if(!d.disposition)miss.push('a force disposition');return miss}
 async function saveDraft(){readMeta();const d=draft;const msg=$('b-msg');
-const units=d.units.filter(u=>String(u.name).trim()).map(u=>({name:u.name.trim(),pts:num(u.pts)+num(u.enhPts),basePts:num(u.pts),enh:u.enh||'',enhPts:num(u.enhPts),source:u.source||'',notes:u.notes||''}));
+const units=d.units.filter(u=>String(u.name).trim()).map(u=>({name:dispName(d.faction,{...u,name:String(u.name).trim()})+(u.warlord?' (Warlord)':''),role:u.role||'Other',size:u.size?num(u.size):undefined,pts:num(u.pts)+num(u.enhPts),basePts:num(u.pts),enh:u.enh||'',enhPts:num(u.enhPts),source:u.source||'',notes:u.notes||''}));
 const miss=[];if(!d.name.trim())miss.push('a list name');if(!d.dets.length)miss.push('at least one detachment');if(!d.disposition)miss.push('a force disposition');const dpT=d.dets.reduce((a,n)=>a+num((detFind(d.faction,n)||{}).dp),0);if(dpT>DP_CAP){msg.innerHTML='<b style="color:var(--red)">Detachments come to '+dpT+' DP. The cap is '+DP_CAP+' DP.</b>';return}if(!units.length)miss.push('at least one unit');
 if(miss.length){msg.innerHTML='<b style="color:var(--red)">Add '+esc(joinAnd(miss))+' before saving.</b>';return}
 if(!S.db){msg.innerHTML='To save, <a href="#settings">connect GitHub</a> on this device first.';return}
 const id=d._id||uid('list');const prev=S.lists.find(l=>l._id===id)||{};
-const doc={...strip(prev),faction:d.faction,name:d.name.trim(),limit:d.limit,date:d.date||today(),detachments:detStr(d.faction,d.dets),disposition:d.disposition,notes:d.notes,units,shopping:prev.shopping||d.shopping||[],points:units.reduce((a,u)=>a+u.pts,0),origin:prev.origin||'app',updatedAt:new Date().toISOString()};
+const doc={...strip(prev),faction:d.faction,name:d.name.trim(),limit:d.limit,date:prev.date||today(),detachments:detStr(d.faction,d.dets),disposition:d.disposition,notes:d.notes,units,shopping:prev.shopping||d.shopping||[],points:units.reduce((a,u)=>a+u.pts,0),origin:prev.origin||'app',updatedAt:new Date().toISOString()};
 msg.textContent='Saving…';
 try{await S.db.doc('lists/'+id).set(doc);draft=null;msg.textContent='';location.hash='#armies';setTimeout(()=>openList(id),50)}catch(e){msg.textContent='Couldn’t save: '+(e&&e.message||'error')}}
 const strip=o=>{const c={...o};delete c._id;return c};
+function legacyUnit(f,u){let name=String(u.name||'');const wl=/\(warlord\)/i.test(name);name=name.replace(/\s*\(warlord\)/i,'').trim();
+const base={pts:u.basePts!=null?u.basePts:u.pts,enh:u.enh||'',enhPts:u.basePts!=null?(u.enhPts||''):'',source:u.source||'',notes:u.notes||'',warlord:wl};
+const pu=u.role&&u.size!=null?null:null;const r=findUnit(f,name);const role=u.role||(r?roleOf(r.unit):'Other');
+if(r&&unitInfo(f,r.unit.name)){const sz=r.unit.sizes||[];const m=name.match(/\((\d+)\s*models?\)/i);const exact=name===r.unit.name||(m&&sz.length>1&&name===r.unit.name+' ('+m[1]+' models)');
+if(exact)return {...base,name:r.unit.name,size:m?+m[1]:(sz[0]?sz[0][0]:''),role,custom:false}}
+return {...base,name,role,custom:true,size:''}}
 function editList(id){const l=S.lists.find(x=>x._id===id);if(!l)return;
-draft={_id:l._id,faction:l.faction,name:l.name,limit:l.limit||2000,date:l.date||today(),dets:parseDets(l.faction,l.detachments),disposition:matchDisp(dispOpts(l.faction,parseDets(l.faction,l.detachments)),l.disposition),notes:l.notes||'',shopping:l.shopping||[],
-units:(l.units||[]).map(u=>({name:u.name,pts:u.basePts!=null?u.basePts:u.pts,enh:u.enh||'',enhPts:u.basePts!=null?(u.enhPts||''):'',source:u.source||'',notes:u.notes||''}))};
+draft={_id:l._id,step:1,rq:'',ropen:[],faction:l.faction,name:l.name,limit:l.limit||2000,dets:parseDets(l.faction,l.detachments),disposition:matchDisp(dispOpts(l.faction,parseDets(l.faction,l.detachments)),l.disposition),notes:l.notes||'',shopping:l.shopping||[],
+units:(l.units||[]).map(u=>legacyUnit(l.faction,u))};
 if($('dlg').open)$('dlg').close();location.hash='#builder';if(cur()==='builder')vBuilder()}
 
 /* ---------- collection ---------- */
@@ -597,8 +645,14 @@ if(ds.towish){const l=S.lists.find(x=>x._id===ds.towish);let n=0;
 for(const s of l.shopping||[]){if(S.wishlist.some(w=>!w.bought&&w.name===s.item&&w.faction===l.faction))continue;const id=uid('w');
 try{await S.db.doc('wishlist/'+id).set({faction:l.faction,name:s.item,qty:1,price:s.price??null,url:s.url||'',retailer:/elementgames/.test(s.url||'')?'Element Games':(s.url?hostOf(s.url):''),notes:'From list: '+l.name,bought:false,updatedAt:new Date().toISOString()});n++}catch(er){}}
 $('towishMsg').textContent=n?n+' kit'+(n===1?'':'s')+' added.':'Already on your wishlist.';return}
-if(t.id==='b-add'){draft.units.push({name:'',pts:'',enh:'',source:'',notes:''});$('b-units').insertAdjacentHTML('beforeend',unitRow(draft.units.at(-1),draft.units.length-1));$('b-units').lastElementChild.querySelector('input').focus();return}
-if(ds.rm!=null){draft.units.splice(+ds.rm,1);if(!draft.units.length)draft.units.push({name:'',pts:''});$('b-units').innerHTML=draft.units.map((u,i)=>unitRow(u,i)).join('');updTotal();return}
+if(ds.addu&&draft){const f=draft.faction,pu=unitInfo(f,ds.addu);if(!pu)return;const z=(pu.sizes||[]).find(x=>String(x[0])===ds.z)||(pu.sizes||[])[0]||[null,0];
+draft.units.push({name:pu.name,size:z[0],pts:z[1],enh:'',enhPts:'',source:ownedMatch(f,pu.name)?'Owned':'',notes:'',role:roleOf(pu),custom:false,warlord:false});renderUnits();
+const m=$('b-msg');if(m)m.textContent='Added '+pu.name+'.';return}
+if(t.id==='b-custom'&&draft){draft.units.push({name:'',size:'',pts:'',enh:'',enhPts:'',source:'',notes:'',role:'Other',custom:true});renderUnits();const r=document.querySelector('#b-units .burow[data-i="'+(draft.units.length-1)+'"] input');if(r)r.focus();return}
+if(t.id==='b-next'&&draft){readMeta();const miss=metaMissing();if(miss.length){$('b-msg').innerHTML='<b style="color:var(--red)">Add '+esc(joinAnd(miss))+' first.</b>';return}draft.step=2;vBuilder();window.scrollTo(0,0);return}
+if((t.id==='b-back'||t.id==='b-back2')&&draft){readMeta();draft.step=1;vBuilder();window.scrollTo(0,0);return}
+if(('rexp' in ds||'rcol' in ds)&&draft){const op='rexp' in ds;draft.ropen=op?[...ROLE_ALL]:[];document.querySelectorAll('#b-roster details').forEach(x=>x.open=op);return}
+if(ds.rm!=null&&draft){draft.units.splice(+ds.rm,1);renderUnits();return}
 if(t.id==='b-save'){saveDraft();return}
 if(t.id==='b-clear'){draft=newDraft();vBuilder();return}
 if(t.id==='m-new'){openPicker('m');return}
@@ -614,7 +668,7 @@ if(ds.wedit){wishForm(S.wishlist.find(w=>w._id===ds.wedit));return}
 if(ds.wdel){confirmIn('w-msg','Delete this kit?',async()=>{await S.db.doc('wishlist/'+ds.wdel).delete();$('dlg').close()});return}
 if(ds.wtoc){const w=S.wishlist.find(x=>x._id===ds.wtoc);try{await S.db.doc('models/'+uid('m')).set({faction:w.faction,name:w.name,qty:w.qty||1,pts:null,built:false,painted:false,notes:'',updatedAt:new Date().toISOString()});await S.db.doc('wishlist/'+w._id).set({...strip(w),bought:true,updatedAt:new Date().toISOString()});$('dlg').close()}catch(er){$('w-msg').textContent='Couldn’t move it.'}return}
 });
-document.addEventListener('toggle',e=>{const d=e.target;if(!d.dataset||!d.dataset.army)return;const f=d.dataset.army;let a=armyShut().filter(x=>x!==f);if(!d.open)a.push(f);try{localStorage.setItem(ARMY_KEY,JSON.stringify(a))}catch(er){}},true);
+document.addEventListener('toggle',e=>{const d=e.target;if(d.classList&&d.classList.contains('rgrp')&&draft&&!draft.rq){const r=d.dataset.role;draft.ropen=draft.ropen.filter(x=>x!==r);if(d.open)draft.ropen.push(r);return}if(!d.dataset||!d.dataset.army)return;const f=d.dataset.army;let a=armyShut().filter(x=>x!==f);if(!d.open)a.push(f);try{localStorage.setItem(ARMY_KEY,JSON.stringify(a))}catch(er){}},true);
 document.addEventListener('change',async e=>{const t=e.target;
 if(t.dataset.mt){const m=S.models.find(x=>x._id===t.dataset.id);try{await S.db.doc('models/'+m._id).set({...strip(m),[t.dataset.mt]:t.checked,updatedAt:new Date().toISOString()})}catch(er){t.checked=!t.checked}return}
 if(t.dataset.wb){const w=S.wishlist.find(x=>x._id===t.dataset.wb);try{await S.db.doc('wishlist/'+w._id).set({...strip(w),bought:t.checked,updatedAt:new Date().toISOString()})}catch(er){t.checked=!t.checked}return}
@@ -625,10 +679,13 @@ if(t.classList.contains('side-sel')){S.fac=t.value;render(cur());return}
 if(t.id==='pk-fac'){S.pick.fac=t.value;pickList();return}
 });
 document.addEventListener('input',e=>{const t=e.target;if(t.id==='p-q'){S.pq=t.value;pBody();return}if(t.id==='pk-q'){S.pick.q=t.value;pickList();return}if(!draft||!$('v-builder').contains(t))return;
-const row=t.closest('.unitrow');if(row&&t.dataset.k){const u=draft.units[+row.dataset.i];u[t.dataset.k]=t.value;
+if(t.id==='b-rq'){draft.rq=t.value;renderRoster();return}
+const row=t.closest('.burow');if(row&&t.dataset.k){const u=draft.units[+row.dataset.i];
+if(t.dataset.k==='warlord'){draft.units.forEach(x=>x.warlord=false);u.warlord=t.checked;renderUnits();return}
+u[t.dataset.k]=t.value;
+if(t.dataset.k==='size'){const pu=unitInfo(draft.faction,u.name);const z=pu&&(pu.sizes||[]).find(x=>String(x[0])===t.value);if(z){u.pts=z[1];row.querySelector('[data-k=pts]').value=z[1]}}
 if(t.dataset.k==='enh'){const e=enhOpts(draft.faction,draft.dets).find(x=>x.name===t.value)||findEnh(draft.faction,t.value);const v=t.value?(e?e.pts:u.enhPts):'';u.enhPts=v;row.querySelector('[data-k=enhPts]').value=v;refreshEnh()}
-if(t.dataset.k==='name'){const s=suggestions(draft.faction).get(t.value);if(s){u.pts=s.pts;row.querySelector('[data-k=pts]').value=s.pts}
-if(!u.source&&ownedMatch(draft.faction,t.value)){u.source='Owned';row.querySelector('[data-k=source]').value='Owned'}}
+
 updTotal();return}
 if(t.id==='b-limit'){draft.limit=num(t.value)||2000;updTotal()}
 });
