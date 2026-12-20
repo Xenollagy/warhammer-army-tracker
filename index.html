@@ -73,6 +73,11 @@ dialog .bd{padding:16px}
 .total{position:sticky;bottom:0;background:var(--band);color:#ece8de;padding:12px 16px;border-radius:12px;margin-top:14px}
 .total .big{color:#d4af37}
 .empty{padding:28px;text-align:center;color:var(--mute);border:1px dashed var(--line);border-radius:12px}
+.ubtns{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:8px;max-height:55vh;overflow:auto;padding:2px}
+.ubtn{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;background:var(--panel);padding:10px 12px}
+.ubtn:hover{border-color:var(--gold)}
+.seg{display:flex;gap:0;margin-top:4px}.seg button{flex:1;border-radius:0}.seg button:first-child{border-radius:8px 0 0 8px}.seg button:last-child{border-radius:0 8px 8px 0}.seg button[aria-checked=true]{background:var(--gold);color:#111;border-color:var(--gold);font-weight:600}
+.lbl{display:block;font-size:14px;color:var(--mute)}
 .chk{display:flex;gap:8px;align-items:center;min-height:44px}
 .chk input{width:22px;min-height:22px}
 @media(max-width:700px){.unitrow{grid-template-columns:1fr 1fr;padding:8px;border:1px solid var(--line);border-radius:8px}.unitrow>*:first-child{grid-column:1/-1}}
@@ -296,8 +301,8 @@ function vCollection(){
 const M=S.models.filter(m=>!S.fac||m.faction===S.fac).sort((a,b)=>String(a.faction).localeCompare(b.faction)||String(a.name).localeCompare(b.name));
 let h='<div class="sec"><h2>Collection</h2><button class="pri" id="m-new">Add model</button></div>'+facFilter(false);
 if(!M.length)h+='<div class="empty">Nothing here yet. Add the units you own; they’ll be used to mark list units as owned.</div>';
-else h+='<div class="scroll"><table class="stack"><thead><tr><th>Unit</th><th>Faction</th><th class="n">Qty</th><th>Built</th><th>Painted</th><th class="n">Pts each</th><th></th></tr></thead><tbody>'+
-M.map(m=>'<tr><td><b>'+esc(m.name)+'</b>'+(m.notes?'<div class="mute">'+esc(m.notes)+'</div>':'')+'</td><td>'+esc(m.faction)+'</td><td class="n">'+esc(m.qty||1)+'</td>'+
+else h+='<div class="scroll"><table class="stack"><thead><tr><th>Unit</th><th>Faction</th><th>Unit size</th><th class="n">Units</th><th>Built</th><th>Painted</th><th class="n">Pts each</th><th></th></tr></thead><tbody>'+
+M.map(m=>'<tr><td><b>'+esc(m.name)+'</b>'+(m.notes?'<div class="mute">'+esc(m.notes)+'</div>':'')+'</td><td>'+esc(m.faction)+'</td><td>'+(m.size?esc(sizeTxt(num(m.size))):'')+'</td><td class="n">'+esc(m.qty||1)+'</td>'+
 '<td><label class="chk"><input type="checkbox" data-mt="built" data-id="'+esc(m._id)+'"'+(m.built?' checked':'')+'> <span class="sr">'+(m.built?'Yes':'No')+'</span></label></td>'+
 '<td><label class="chk"><input type="checkbox" data-mt="painted" data-id="'+esc(m._id)+'"'+(m.painted?' checked':'')+'> <span>'+(m.painted?'Yes':'No')+'</span></label></td>'+
 '<td class="n">'+esc(m.pts||'')+'</td><td><button class="ghost" data-medit="'+esc(m._id)+'">Edit</button></td></tr>').join('')+'</tbody></table></div>';
@@ -307,16 +312,59 @@ $('dlgT').innerHTML='<h2 style="font-size:22px">'+(m._id?'Edit model':'Add model
 $('dlgB').innerHTML='<form id="m-form" class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))">'+
 '<div><label for="m-fac">Faction</label><select id="m-fac">'+facOpts(m.faction)+'</select></div>'+
 '<div><label for="m-name">Unit name</label><input id="m-name" required value="'+esc(m.name||'')+'"></div>'+
-'<div><label for="m-qty">Units owned</label><input id="m-qty" type="number" min="1" value="'+esc(m.qty||1)+'"></div>'+
+'<div><label for="m-size">Models per unit</label><input id="m-size" type="number" min="1" value="'+esc(m.size||'')+'"></div>'+'<div><label for="m-qty">Number of units</label><input id="m-qty" type="number" min="1" value="'+esc(m.qty||1)+'"></div>'+
 '<div><label for="m-pts">Points per unit (optional)</label><input id="m-pts" type="number" value="'+esc(m.pts||'')+'"></div>'+
 '<label class="chk"><input type="checkbox" id="m-built"'+(m.built?' checked':'')+'> Built</label>'+
 '<label class="chk"><input type="checkbox" id="m-painted"'+(m.painted?' checked':'')+'> Painted</label>'+
 '<div style="grid-column:1/-1"><label for="m-notes">Notes</label><input id="m-notes" value="'+esc(m.notes||'')+'"></div>'+
 '<div class="row" style="grid-column:1/-1"><button class="pri" type="submit">Save</button>'+(m._id?'<button type="button" class="danger" data-mdel="'+esc(m._id)+'">Delete</button>':'')+'<span id="m-msg" class="mute"></span></div></form>';
 $('m-form').addEventListener('submit',async e=>{e.preventDefault();const id=m._id||uid('m');
-const doc={faction:$('m-fac').value,name:$('m-name').value.trim(),qty:num($('m-qty').value)||1,pts:num($('m-pts').value)||null,built:$('m-built').checked,painted:$('m-painted').checked,notes:$('m-notes').value,updatedAt:new Date().toISOString()};
+const doc={...strip(m),faction:$('m-fac').value,name:$('m-name').value.trim(),size:num($('m-size').value)||null,qty:num($('m-qty').value)||1,pts:num($('m-pts').value)||null,built:$('m-built').checked,painted:$('m-painted').checked,notes:$('m-notes').value,updatedAt:new Date().toISOString()};
 if(!doc.name)return;try{await S.db.doc('models/'+id).set(doc);$('dlg').close()}catch(err){$('m-msg').textContent='Couldn’t save.'}});
 if(!$('dlg').open)$('dlg').showModal()}
+
+
+/* ---------- unit picker (collection + wishlist) ---------- */
+const sizeTxt=n=>n+(n===1?' model':' models');
+function pickUnits(f,q){q=nrm(q||'');return ptsUnits(f).filter(u=>!q||nrm(u.name).includes(q)).sort((a,b)=>(/legends/i.test(a.name)-/legends/i.test(b.name))||a.name.localeCompare(b.name))}
+function openPicker(mode){const P=S.pick={mode,fac:S.pick&&S.pick.fac||S.fac||'',q:'',qty:1};
+$('dlgT').innerHTML='<h2 style="font-size:22px">'+(mode==='w'?'Add to wishlist':'Add to collection')+'</h2>';
+$('dlgB').innerHTML='<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));margin-bottom:12px">'+
+'<div><label for="pk-fac">Faction</label><select id="pk-fac"><option value="">Choose a faction…</option>'+FACTIONS.map(f=>'<option'+(f===P.fac?' selected':'')+'>'+esc(f)+'</option>').join('')+'</select></div>'+
+(mode==='w'?'<div><label for="pk-qty">Quantity</label><select id="pk-qty">'+[1,2,3,4,5,6,7,8,9,10].map(n=>'<option>'+n+'</option>').join('')+'</select></div>':'')+
+'<div><label for="pk-q">Search units</label><input id="pk-q" type="search" placeholder="e.g. Intercessor"></div></div>'+
+'<div id="pk-list"></div><p id="pk-msg" class="mute" role="status"></p>';
+pickList();if(!$('dlg').open)$('dlg').showModal()}
+function pickList(){const P=S.pick,el=$('pk-list');if(!el)return;
+if(!P.fac){el.innerHTML='<div class="empty">Choose a faction to see its units.</div>';return}
+const U=pickUnits(P.fac,P.q);
+el.innerHTML=(U.length?'<div class="ubtns">'+U.map(u=>'<button class="ubtn" data-pick="'+esc(u.name)+'"><b>'+esc(u.name)+'</b><span class="mute">'+(u.sizes||[]).map(z=>esc(sizeTxt(z[0])+' · '+z[1]+' pts')).join(' / ')+'</span></button>').join('')+'</div>':
+'<div class="empty">'+(ptsUnits(P.fac).length?'No units match that search.':'No unit list for this faction yet.')+'</div>')+
+'<p><button class="ghost" data-pickcustom>Unit not listed? Type its name</button></p>'}
+function pickedUnit(name){const P=S.pick;const u=ptsUnits(P.fac).find(x=>x.name===name)||{name,sizes:[]};
+if(P.mode==='w')return addWish(u);ownedForm(u)}
+async function addWish(u){const P=S.pick;const qty=num($('pk-qty').value)||1;const size=(u.sizes&&u.sizes[0])||null;const msg=$('pk-msg');
+if(!S.db){msg.innerHTML='To save, <a href="#settings">connect GitHub</a> on this device first.';return}
+msg.textContent='Adding…';
+try{await S.db.doc('wishlist/'+uid('w')).set({faction:P.fac,name:u.name,qty,size:size?size[0]:null,pts:size?size[1]:null,price:null,retailer:'',url:'',notes:'',bought:false,updatedAt:new Date().toISOString()});
+msg.textContent='Added '+u.name+(qty>1?' ×'+qty:'')+' to your wishlist. Pick another, or close. Add a price and link with Edit.'}catch(e){msg.textContent='Couldn’t add: '+(e.message||e)}}
+function seg(id,val){return '<div class="seg" role="radiogroup" id="'+id+'"><button type="button" role="radio" data-seg="'+id+'" data-v="1" aria-checked="'+(val?'true':'false')+'">Yes</button><button type="button" role="radio" data-seg="'+id+'" data-v="0" aria-checked="'+(val?'false':'true')+'">No</button></div>'}
+function ownedForm(u){const P=S.pick;const sizes=u.sizes||[];
+$('dlgT').innerHTML='<div class="mute">'+esc(P.fac)+'</div><h2 style="font-size:22px">'+esc(u.name)+'</h2>';
+$('dlgB').innerHTML='<form id="o-form" class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))">'+
+'<div><span class="lbl">Painted?</span>'+seg('o-painted',false)+'</div>'+
+'<div><span class="lbl">Built?</span>'+seg('o-built',false)+'</div>'+
+'<div><label for="o-size">Size of unit</label>'+(sizes.length?'<select id="o-size">'+sizes.map(z=>'<option value="'+z[0]+'">'+esc(sizeTxt(z[0])+' · '+z[1]+' pts')+'</option>').join('')+'</select>':'<input id="o-size" type="number" min="1" value="1">')+'</div>'+
+'<div><label for="o-qty">Number of units</label><select id="o-qty">'+[1,2,3,4,5,6,7,8,9,10,12,15,20].map(n=>'<option>'+n+'</option>').join('')+'</select></div>'+
+'<div class="row" style="grid-column:1/-1"><button class="pri" type="submit">Add to collection</button><button type="button" data-pickback>Back to units</button><span id="o-msg" class="mute"></span></div></form>';
+$('o-form').addEventListener('submit',async e=>{e.preventDefault();const m=$('o-msg');
+if(!S.db){m.innerHTML='To save, <a href="#settings">connect GitHub</a> on this device first.';return}
+const size=num($('o-size').value)||1;const z=sizes.find(x=>x[0]===size);const built=$('o-built').querySelector('[aria-checked=true]').dataset.v==='1';const painted=$('o-painted').querySelector('[aria-checked=true]').dataset.v==='1';const qty=num($('o-qty').value)||1;
+const same=S.models.find(x=>x.faction===P.fac&&x.name===u.name&&num(x.size)===size&&!!x.built===built&&!!x.painted===painted);
+m.textContent='Saving…';
+try{if(same)await S.db.doc('models/'+same._id).set({...strip(same),qty:num(same.qty||1)+qty,updatedAt:new Date().toISOString()});
+else await S.db.doc('models/'+uid('m')).set({faction:P.fac,name:u.name,size,qty,pts:z?z[1]:null,built,painted,notes:'',updatedAt:new Date().toISOString()});
+openPicker('m');$('pk-msg').textContent='Added '+qty+' × '+u.name+' ('+sizeTxt(size)+'). Pick another, or close.'}catch(err){m.textContent='Couldn’t save: '+(err.message||err)}})}
 
 /* ---------- wishlist ---------- */
 function vWish(){
@@ -326,7 +374,7 @@ let h='<div class="sec"><h2>Wishlist</h2><button class="pri" id="w-new">Add kit<
 '<div class="hero"><div class="card"><div class="mute">Still to buy</div><div class="big">'+open.length+'</div></div><div class="card"><div class="mute">Total cost</div><div class="big">'+gbp(tot||0)+'</div></div></div>';
 if(!W.length)h+='<div class="empty">No kits yet. Add them here, or send a list’s shopping list to your wishlist.</div>';
 else h+='<div class="scroll"><table class="stack"><thead><tr><th>Kit</th><th>Faction</th><th class="n">Qty</th><th class="n">Price</th><th>Where</th><th>Bought</th><th></th></tr></thead><tbody>'+
-W.map(w=>{const u=safeUrl(w.url);return '<tr style="'+(w.bought?'opacity:.55':'')+'"><td><b>'+esc(w.name)+'</b>'+(w.notes?'<div class="mute">'+esc(w.notes)+'</div>':'')+'</td><td>'+esc(w.faction)+'</td><td class="n">'+esc(w.qty||1)+'</td><td class="n">'+gbp(w.price)+'</td>'+
+W.map(w=>{const u=safeUrl(w.url);return '<tr style="'+(w.bought?'opacity:.55':'')+'"><td><b>'+esc(w.name)+'</b>'+(w.notes?'<div class="mute">'+esc(w.notes)+'</div>':'')+'</td><td>'+esc(w.faction)+'</td><td class="n">'+esc(w.qty||1)+(w.size?'<div class="mute">'+esc(sizeTxt(num(w.size)))+'</div>':'')+'</td><td class="n">'+gbp(w.price)+'</td>'+
 '<td>'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(w.retailer||hostOf(u))+'</a>':esc(w.retailer||''))+'</td>'+
 '<td><label class="chk"><input type="checkbox" data-wb="'+esc(w._id)+'"'+(w.bought?' checked':'')+'> <span>'+(w.bought?'Yes':'No')+'</span></label></td>'+
 '<td><button class="ghost" data-wedit="'+esc(w._id)+'">Edit</button></td></tr>'}).join('')+'</tbody></table></div>';
@@ -374,10 +422,14 @@ if(t.id==='b-add'){draft.units.push({name:'',pts:'',enh:'',source:'',notes:''});
 if(ds.rm!=null){draft.units.splice(+ds.rm,1);if(!draft.units.length)draft.units.push({name:'',pts:''});$('b-units').innerHTML=draft.units.map((u,i)=>unitRow(u,i)).join('');updTotal();return}
 if(t.id==='b-save'){saveDraft();return}
 if(t.id==='b-clear'){draft=newDraft();vBuilder();return}
-if(t.id==='m-new'){modelForm();return}
+if(t.id==='m-new'){openPicker('m');return}
+if(ds.pick){pickedUnit(ds.pick);return}
+if('pickcustom' in ds){if(!S.pick.fac){$('pk-msg').textContent='Choose a faction first.';return}const n=($('pk-q').value||'').trim();if(S.pick.mode==='w')wishForm({faction:S.pick.fac,name:n,qty:num(($('pk-qty')||{}).value)||1,retailer:''});else modelForm({faction:S.pick.fac,name:n,qty:1});return}
+if('pickback' in ds){openPicker(S.pick.mode);return}
+if(ds.seg){const g=$(ds.seg);g.querySelectorAll('button').forEach(b=>b.setAttribute('aria-checked',b===t?'true':'false'));return}
 if(ds.medit){modelForm(S.models.find(m=>m._id===ds.medit));return}
 if(ds.mdel){confirmIn('m-msg','Delete this entry?',async()=>{await S.db.doc('models/'+ds.mdel).delete();$('dlg').close()});return}
-if(t.id==='w-new'){wishForm();return}
+if(t.id==='w-new'){openPicker('w');return}
 if(ds.wedit){wishForm(S.wishlist.find(w=>w._id===ds.wedit));return}
 if(ds.wdel){confirmIn('w-msg','Delete this kit?',async()=>{await S.db.doc('wishlist/'+ds.wdel).delete();$('dlg').close()});return}
 if(ds.wtoc){const w=S.wishlist.find(x=>x._id===ds.wtoc);try{await S.db.doc('models/'+uid('m')).set({faction:w.faction,name:w.name,qty:w.qty||1,pts:null,built:false,painted:false,notes:'',updatedAt:new Date().toISOString()});await S.db.doc('wishlist/'+w._id).set({...strip(w),bought:true,updatedAt:new Date().toISOString()});$('dlg').close()}catch(er){$('w-msg').textContent='Couldn’t move it.'}return}
@@ -386,8 +438,9 @@ document.addEventListener('change',async e=>{const t=e.target;
 if(t.dataset.mt){const m=S.models.find(x=>x._id===t.dataset.id);try{await S.db.doc('models/'+m._id).set({...strip(m),[t.dataset.mt]:t.checked,updatedAt:new Date().toISOString()})}catch(er){t.checked=!t.checked}return}
 if(t.dataset.wb){const w=S.wishlist.find(x=>x._id===t.dataset.wb);try{await S.db.doc('wishlist/'+w._id).set({...strip(w),bought:t.checked,updatedAt:new Date().toISOString()})}catch(er){t.checked=!t.checked}return}
 if(t.id==='b-fac'){readMeta();vBuilder();return}
+if(t.id==='pk-fac'){S.pick.fac=t.value;pickList();return}
 });
-document.addEventListener('input',e=>{const t=e.target;if(t.id==='p-q'){S.pq=t.value;pBody();return}if(!draft||!$('v-builder').contains(t))return;
+document.addEventListener('input',e=>{const t=e.target;if(t.id==='p-q'){S.pq=t.value;pBody();return}if(t.id==='pk-q'){S.pick.q=t.value;pickList();return}if(!draft||!$('v-builder').contains(t))return;
 const row=t.closest('.unitrow');if(row&&t.dataset.k){const u=draft.units[+row.dataset.i];u[t.dataset.k]=t.value;
 if(t.dataset.k==='enh'){const e=findEnh(draft.faction,t.value);if(e){u.enhPts=e.pts;row.querySelector('[data-k=enhPts]').value=e.pts}}
 if(t.dataset.k==='name'){const s=suggestions(draft.faction).get(t.value);if(s){u.pts=s.pts;row.querySelector('[data-k=pts]').value=s.pts}
