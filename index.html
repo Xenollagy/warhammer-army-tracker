@@ -147,7 +147,7 @@ button.ico.add{color:var(--gold2)}button.ico.del:hover{color:var(--red)}
 .uact{display:flex;gap:2px}
 .uenh{font-size:14px;color:var(--gold2);margin:2px 0 0 30px}
 .ulo{margin:2px 0 0 30px;padding:0;list-style:none;font-size:13px;color:var(--mute)}.ulo li::before{content:'▪ ';color:var(--gold)}
-.unote{font-size:13px;color:var(--mute);font-style:italic;margin:2px 0 0 30px}.usrc{position:absolute;right:12px;bottom:8px}
+.unote{font-size:13px;color:var(--mute);font-style:italic;margin:2px 0 0 30px}.usrc{flex:none;margin:0 4px}
 @media(max-width:1400px){.b3{grid-template-columns:minmax(260px,320px) minmax(0,1fr)}.bpanel{position:fixed;top:0;right:0;bottom:0;width:min(460px,100vw);max-height:none;z-index:50;transform:translateX(105%);transition:transform .2s;box-shadow:-10px 0 40px #000a}.bpanel.open{transform:none}}
 @media(max-width:900px){.b3{grid-template-columns:1fr}.roster{position:static;max-height:50vh}}
 .roster{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;padding:12px;border:1px solid var(--line);border-radius:3px;background:var(--plate)}
@@ -581,19 +581,19 @@ function renderUnits(){const d=draft;const el=$('b-units');if(!el)return;const D
 if(!d.units.length){el.innerHTML='<div class="empty">No units yet. Add units from the list on the left. They’ll appear here, grouped the same way, and you can select one to edit it and see its datasheet.</div>';updTotal();return}
 el.innerHTML=ROLE_ALL.map(r=>{const idx=d.units.map((u,i)=>i).filter(i=>(d.units[i].role||'Other')===r);if(!idx.length)return '';
 const pts=idx.reduce((a,i)=>a+num(d.units[i].pts)+num(d.units[i].enhPts),0);
-return '<div class="ugrp"><div class="ughd"><span>'+esc(r)+'</span><span class="gpts">'+pts+' pts</span></div>'+idx.map(i=>{const u=d.units[i];const lo=u.custom?[]:loadout(D,d.faction,u);const tp=num(u.pts)+num(u.enhPts);
+return '<div class="ugrp"><div class="ughd"><span>'+esc(r)+'</span><span class="gpts">'+pts+' pts</span></div>'+idx.map(i=>{const u=d.units[i];const lo=loadout(D,d.faction,u);const tp=num(u.pts)+num(u.enhPts);
 return '<div class="ucard'+(d.sel===i?' on':'')+'" data-usel="'+i+'" tabindex="0" role="button" aria-label="Edit '+esc(u.name||'unit')+'"><div class="uhd"><span class="ucnt">'+(u.size&&num(u.size)>1?esc(u.size):'')+'</span><span class="unm">'+esc(u.name||'Unnamed unit')+(u.warlord?' <span class="kw">Warlord</span>':'')+'</span><span class="upts">'+tp+' pts</span>'+
-'<span class="uact"><button class="ico" data-usel="'+i+'" title="Edit and view datasheet" aria-label="Edit '+esc(u.name||'unit')+'">'+ICON.edit+'</button><button class="ico" data-udup="'+i+'" title="Duplicate" aria-label="Duplicate '+esc(u.name||'unit')+'">'+ICON.copy+'</button><button class="ico del" data-rm="'+i+'" title="Remove" aria-label="Remove '+esc(u.name||'unit')+'">'+ICON.bin+'</button></span></div>'+
+(u.source?'<span class="usrc">'+srcTag(u.source)+'</span>':'')+'<span class="uact"><button class="ico" data-usel="'+i+'" title="Edit and view datasheet" aria-label="Edit '+esc(u.name||'unit')+'">'+ICON.edit+'</button><button class="ico" data-udup="'+i+'" title="Duplicate" aria-label="Duplicate '+esc(u.name||'unit')+'">'+ICON.copy+'</button><button class="ico del" data-rm="'+i+'" title="Remove" aria-label="Remove '+esc(u.name||'unit')+'">'+ICON.bin+'</button></span></div>'+
 (u.enh?'<div class="uenh">'+esc(u.enh)+' <span class="mute">(+'+esc(u.enhPts||0)+' pts)</span></div>':'')+
 (lo.length?'<ul class="ulo">'+lo.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'')+
-(u.notes?'<div class="unote">'+esc(u.notes)+'</div>':'')+(u.source?'<span class="usrc">'+srcTag(u.source)+'</span>':'')+'</div>'}).join('')+'</div>'}).join('');updTotal()}
+(u.notes?'<div class="unote">'+esc(u.notes)+'</div>':'')+'</div>'}).join('')+'</div>'}).join('');updTotal()}
 function renderPanel(keepScroll){const d=draft;const el=$('b-panel');if(!el)return;const D=S.ds&&S.ds[d.faction];
 const u=d.sel!=null?d.units[d.sel]:null;
 if(!u&&!d.preview){el.classList.remove('open');el.innerHTML='<div class="phd"><span>Datasheet</span></div><p class="mute" style="padding:12px">Select a unit in your list to edit it, or use the eye button on the left to preview a unit’s datasheet.</p>';return}
 el.classList.add('open');
 if(!u){const pu=unitInfo(d.faction,d.preview);el.innerHTML='<div class="phd"><span>'+esc(d.preview)+'</span><button class="ico" data-pclose aria-label="Close">✕</button></div>'+
 (pu?'<div class="prow">'+(pu.sizes||[]).map(z=>'<button class="chip" data-addu="'+esc(pu.name)+'" data-z="'+z[0]+'">+ Add '+z[0]+(z[0]===1?' model':' models')+' · '+z[1]+' pts</button>').join('')+'</div>':'')+dsHTML(dsFind(D,d.faction,d.preview));return}
-const sd=u.custom?null:dsFind(D,d.faction,u.name);const st=el.scrollTop;el.innerHTML='<div class="phd"><span>'+esc(u.name||'Unit')+' <span class="gpts">'+(num(u.pts)+num(u.enhPts))+' pts</span></span><button class="ico" data-pclose aria-label="Close">✕</button></div>'+compHTML(sd,u,d.sel)+unitRow(u,d.sel)+(sd?dsHTML(sd):(u.custom?'':'<p class="mute" style="padding:12px">No datasheet found for this unit.</p>'));if(keepScroll)el.scrollTop=st}
+const sd=dsFind(D,d.faction,u.name);const st=el.scrollTop;el.innerHTML='<div class="phd"><span>'+esc(u.name||'Unit')+' <span class="gpts">'+(num(u.pts)+num(u.enhPts))+' pts</span></span><button class="ico" data-pclose aria-label="Close">✕</button></div>'+compHTML(sd,u,d.sel)+unitRow(u,d.sel)+(sd?dsHTML(sd):(u.custom?'':'<p class="mute" style="padding:12px">No datasheet found for this unit.</p>'));if(keepScroll)el.scrollTop=st}
 function detBlock(d){const all=detsOf(d.faction);const ch=d.dets;const dp=ch.reduce((a,n)=>a+num((detFind(d.faction,n)||{}).dp),0);
 const opts=(cur)=>{const others=ch.filter(n=>n!==cur);const uq=new Set(others.map(n=>(detFind(d.faction,n)||{}).unique).filter(Boolean));
 const left=DP_CAP-others.reduce((a,n)=>a+num((detFind(d.faction,n)||{}).dp),0);
@@ -639,12 +639,17 @@ const doc={...strip(prev),faction:d.faction,name:d.name.trim(),limit:d.limit,dat
 msg.textContent='Saving…';
 try{await S.db.doc('lists/'+id).set(doc);draft=null;msg.textContent='';location.hash='#armies';setTimeout(()=>openList(id),50)}catch(e){msg.textContent='Couldn’t save: '+(e&&e.message||'error')}}
 const strip=o=>{const c={...o};delete c._id;return c};
+function sizeFromName(f,name,r){const s=String(name);let m=s.match(/\((\d+)\s*models?\)/i);if(m)return +m[1];const x=s.match(/[×x]\s*(\d+)\b/);const e=s.match(/\((\d+)\s*each\)/i);if(x&&e)return (+x[1])*(+e[1]);if(x)return +x[1];const sz=r&&r.unit&&r.unit.sizes;return sz&&sz.length===1?sz[0][0]:''}
 function legacyUnit(f,u){let name=String(u.name||'');const wl=/\(warlord\)/i.test(name);name=name.replace(/\s*\(warlord\)/i,'').trim();
 const base={pts:u.basePts!=null?u.basePts:u.pts,enh:u.enh||'',enhPts:u.basePts!=null?(u.enhPts||''):'',source:u.source||'',notes:u.notes||'',warlord:wl,...(u.comp?{comp:JSON.parse(JSON.stringify(u.comp))}:{})};
 const pu=u.role&&u.size!=null?null:null;const r=findUnit(f,name);const role=u.role||(r?roleOf(r.unit):'Other');
 if(r&&unitInfo(f,r.unit.name)){const sz=r.unit.sizes||[];const m=name.match(/\((\d+)\s*models?\)/i);const exact=name===r.unit.name||(m&&sz.length>1&&name===r.unit.name+' ('+m[1]+' models)');
 if(exact)return {...base,name:r.unit.name,size:m?+m[1]:(sz[0]?sz[0][0]:''),role,custom:false}}
-return {...base,name,role,custom:true,size:''}}
+if(r&&unitInfo(f,r.unit.name)){const sz=r.unit.sizes||[];const n=sizeFromName(f,name,r);const z=sz.find(x=>x[0]===n)||(sz.length===1&&!n?sz[0]:null);
+if(z){const extra=name.replace(/\(\d+\s*(models?|each)\)/ig,' ').replace(/[×x]\s*\d+\b/,' ').replace(new RegExp('^\\s*'+r.unit.name.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'i'),' ').replace(/\s+/g,' ').trim();
+const notes=[extra&&!/^[A-Z]$/.test(extra.replace(/[()]/g,''))?extra:(extra?'Squad '+extra.replace(/[()]/g,''):''),base.notes].filter(Boolean).join(' · ');
+return {...base,notes,name:r.unit.name,size:z[0],role,custom:false}}}
+const n=sizeFromName(f,name,r);const ok=r&&(r.unit.sizes||[]).some(x=>x[0]===n);return {...base,name,role,custom:true,size:ok?n:''}}
 function editList(id){const l=S.lists.find(x=>x._id===id);if(!l)return;
 draft={_id:l._id,step:1,rq:'',ropen:[],faction:l.faction,name:l.name,limit:l.limit||2000,dets:parseDets(l.faction,l.detachments),disposition:matchDisp(dispOpts(l.faction,parseDets(l.faction,l.detachments)),l.disposition),notes:l.notes||'',shopping:l.shopping||[],
 units:(l.units||[]).map(u=>legacyUnit(l.faction,u))};
