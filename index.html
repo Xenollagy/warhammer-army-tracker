@@ -85,7 +85,7 @@ dialog .bd{padding:16px}
 .lbl{display:block;font-size:14px;color:var(--mute)}
 dialog{width:min(1280px,96vw)}
 .lsum{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;margin-bottom:6px}
-.lsum .card{padding:14px}.lsum .big{margin:4px 0 2px}.lsum .of{font-size:16px;color:var(--mute);font-family:Inter,system-ui,sans-serif}
+.lsum .card{padding:14px}.lsum .big{margin:4px 0 2px}.hero .of,.lsum .of{font-size:16px;color:var(--mute);font-family:Inter,system-ui,sans-serif}
 .lval{font-weight:600;margin-top:4px}
 .dsec{margin:22px 0 8px;font-size:19px}
 .ltab td{overflow-wrap:anywhere}.ltab{table-layout:fixed}
@@ -374,6 +374,10 @@ if($('dlg').open)$('dlg').close();location.hash='#builder';if(cur()==='builder')
 function vCollection(){
 const M=S.models.filter(m=>!S.fac||m.faction===S.fac).sort((a,b)=>String(a.faction).localeCompare(b.faction)||String(a.name).localeCompare(b.name));
 let h='<div class="sec"><h2>Collection</h2><button class="pri" id="m-new">Add model</button></div><div class="withside">'+sideFilter(S.models)+'<div class="sidemain">';
+{const q=m=>num(m.qty||1),tot=M.reduce((x,m)=>x+q(m),0),pa=M.filter(m=>m.painted).reduce((x,m)=>x+q(m),0),bu=M.filter(m=>m.built).reduce((x,m)=>x+q(m),0);const pc=n=>tot?Math.round(n/tot*100):0;
+h+='<div class="hero"><div class="card"><div class="mute">Units owned'+(S.fac?' · '+esc(S.fac):'')+'</div><div class="big">'+tot+'</div></div>'+
+'<div class="card"><div class="mute">Painted</div><div class="big">'+pa+'<span class="of"> / '+tot+'</span></div>'+bar(pa,tot||1)+'<div class="mute">'+pc(pa)+'%</div></div>'+
+'<div class="card"><div class="mute">Built</div><div class="big">'+bu+'<span class="of"> / '+tot+'</span></div>'+bar(bu,tot||1)+'<div class="mute">'+pc(bu)+'%</div></div></div>'}
 if(!M.length)h+='<div class="empty">Nothing here yet. Add the units you own; they’ll be used to mark list units as owned.</div>';
 else h+='<div class="scroll"><table class="stack"><thead><tr><th>Unit</th><th>Faction</th><th class="c">Unit size</th><th class="c">Units</th><th class="c">Built</th><th class="c">Painted</th><th class="c">Pts each</th><th class="c"></th></tr></thead><tbody>'+
 M.map(m=>'<tr><td><b>'+esc(m.name)+'</b>'+(m.notes?'<div class="mute">'+esc(m.notes)+'</div>':'')+'</td><td>'+esc(m.faction)+'</td><td class="c">'+(m.size?esc(sizeTxt(num(m.size))):'')+'</td><td class="c">'+esc(m.qty||1)+'</td>'+
