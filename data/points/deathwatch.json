@@ -1,0 +1,134 @@
+{
+ "faction": "Deathwatch",
+ "updated": "2026-12-09",
+ "source": "Warmind (warmind.online), Munitorum Field Manual points",
+ "url": "https://warmind.online/factions/deathwatch",
+ "units": [
+  {
+   "name": "Watch Captain Artemis",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Watch Master",
+   "sizes": [
+    [
+     1,
+     105
+    ]
+   ]
+  },
+  {
+   "name": "Deathwatch Veterans",
+   "sizes": [
+    [
+     5,
+     115
+    ],
+    [
+     10,
+     220
+    ]
+   ]
+  },
+  {
+   "name": "Decimus Kill Team",
+   "sizes": [
+    [
+     5,
+     110
+    ],
+    [
+     10,
+     210
+    ]
+   ]
+  },
+  {
+   "name": "Deathwatch Terminator Squad",
+   "sizes": [
+    [
+     5,
+     190
+    ],
+    [
+     10,
+     400
+    ]
+   ]
+  },
+  {
+   "name": "Fortis Kill Team",
+   "sizes": [
+    [
+     10,
+     210
+    ]
+   ]
+  },
+  {
+   "name": "Indomitor Kill Team",
+   "sizes": [
+    [
+     10,
+     280
+    ]
+   ]
+  },
+  {
+   "name": "Spectrus Kill Team",
+   "sizes": [
+    [
+     10,
+     185
+    ]
+   ]
+  },
+  {
+   "name": "Talonstrike Kill Team",
+   "sizes": [
+    [
+     10,
+     280
+    ]
+   ]
+  },
+  {
+   "name": "Corvus Blackstar",
+   "sizes": [
+    [
+     1,
+     180
+    ]
+   ]
+  }
+ ],
+ "enhancements": [
+  {
+   "name": "Beacon Angelis",
+   "detachment": "Black Spear Task Force",
+   "pts": 25
+  },
+  {
+   "name": "Osseus Key (Aura)",
+   "detachment": "Black Spear Task Force",
+   "pts": 20
+  },
+  {
+   "name": "The Tome of Ectoclades",
+   "detachment": "Black Spear Task Force",
+   "pts": 15
+  },
+  {
+   "name": "The Thief of Secrets",
+   "detachment": "Black Spear Task Force",
+   "pts": 10
+  }
+ ],
+ "fetchedAt": "2026-12-20",
+ "includesSpaceMarines": true
+}

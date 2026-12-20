@@ -1,0 +1,569 @@
+{
+ "faction": "Imperial Agents",
+ "updated": "2026-12-09",
+ "source": "Warmind (warmind.online), Munitorum Field Manual points",
+ "url": "https://warmind.online/factions/imperial-agents",
+ "units": [
+  {
+   "name": "Callidus Assassin",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Culexus Assassin",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Eversor Assassin",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Inquisitor Coteaz",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Inquisitor Draxus",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Inquisitor Eisenhorn (Legends)",
+   "sizes": [
+    [
+     1,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Inquisitor Greyfax",
+   "sizes": [
+    [
+     1,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Inquisitor Karamazov (Legends)",
+   "sizes": [
+    [
+     1,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Inquisitor Kroyle",
+   "sizes": [
+    [
+     1,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Inquisitor Ostromandeus (Legends)",
+   "sizes": [
+    [
+     2,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Janus Draik (Legends)",
+   "sizes": [
+    [
+     1,
+     40
+    ]
+   ]
+  },
+  {
+   "name": "Kill Team Cassius (Legends)",
+   "sizes": [
+    [
+     11,
+     220
+    ]
+   ]
+  },
+  {
+   "name": "Neyam Shai Murad (Legends)",
+   "sizes": [
+    [
+     1,
+     40
+    ]
+   ]
+  },
+  {
+   "name": "UR-025 (Legends)",
+   "sizes": [
+    [
+     1,
+     55
+    ]
+   ]
+  },
+  {
+   "name": "Vindicare Assassin",
+   "sizes": [
+    [
+     1,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Watch Captain Artemis",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Inquisitor",
+   "sizes": [
+    [
+     1,
+     55
+    ]
+   ]
+  },
+  {
+   "name": "Inquisitor in Terminator Armour (Legends)",
+   "sizes": [
+    [
+     1,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Jokaero Weaponsmith (Legends)",
+   "sizes": [
+    [
+     1,
+     30
+    ]
+   ]
+  },
+  {
+   "name": "Ministorum Priest",
+   "sizes": [
+    [
+     1,
+     40
+    ]
+   ]
+  },
+  {
+   "name": "Navigator",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Rogue Trader Entourage",
+   "sizes": [
+    [
+     4,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Watch Master",
+   "sizes": [
+    [
+     1,
+     105
+    ]
+   ]
+  },
+  {
+   "name": "Aquila Kill Team",
+   "sizes": [
+    [
+     5,
+     110
+    ],
+    [
+     10,
+     210
+    ]
+   ]
+  },
+  {
+   "name": "Deathwatch Kill Team",
+   "sizes": [
+    [
+     5,
+     115
+    ],
+    [
+     10,
+     220
+    ]
+   ]
+  },
+  {
+   "name": "Imperial Navy Breachers",
+   "sizes": [
+    [
+     10,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Vigilant Squad",
+   "sizes": [
+    [
+     11,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Daemonhost (Legends)",
+   "sizes": [
+    [
+     1,
+     40
+    ],
+    [
+     2,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Damned Legionnaires (Legends)",
+   "sizes": [
+    [
+     5,
+     90
+    ],
+    [
+     10,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Deathwatch Terminator Squad (Legends)",
+   "sizes": [
+    [
+     5,
+     210
+    ],
+    [
+     10,
+     420
+    ]
+   ]
+  },
+  {
+   "name": "Exaction Squad",
+   "sizes": [
+    [
+     11,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Fortis Kill Team (Legends)",
+   "sizes": [
+    [
+     5,
+     100
+    ],
+    [
+     10,
+     200
+    ]
+   ]
+  },
+  {
+   "name": "Grey Knights Terminator Squad",
+   "sizes": [
+    [
+     5,
+     175
+    ]
+   ]
+  },
+  {
+   "name": "Indomitor Kill Team (Legends)",
+   "sizes": [
+    [
+     5,
+     120
+    ],
+    [
+     10,
+     240
+    ]
+   ]
+  },
+  {
+   "name": "Inquisitorial Agents",
+   "sizes": [
+    [
+     6,
+     50
+    ],
+    [
+     12,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Proteus Kill Team (Legends)",
+   "sizes": [
+    [
+     5,
+     160
+    ],
+    [
+     10,
+     320
+    ]
+   ]
+  },
+  {
+   "name": "Sanctifiers",
+   "sizes": [
+    [
+     9,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Sisters of Battle Squad",
+   "sizes": [
+    [
+     10,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Spectrus Kill Team (Legends)",
+   "sizes": [
+    [
+     5,
+     90
+    ],
+    [
+     10,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Subductor Squad",
+   "sizes": [
+    [
+     11,
+     85
+    ]
+   ]
+  },
+  {
+   "name": "Voidsmen-At-Arms",
+   "sizes": [
+    [
+     6,
+     50
+    ]
+   ]
+  },
+  {
+   "name": "Veteran Bike Squad (Legends)",
+   "sizes": [
+    [
+     3,
+     70
+    ],
+    [
+     6,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Corvus Blackstar",
+   "sizes": [
+    [
+     1,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Imperial Rhino",
+   "sizes": [
+    [
+     1,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Inquisitorial Chimera",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Sisters of Battle Immolator",
+   "sizes": [
+    [
+     1,
+     100
+    ]
+   ]
+  }
+ ],
+ "enhancements": [
+  {
+   "name": "Clandestine Operation",
+   "detachment": "Imperialis Fleet",
+   "pts": 15
+  },
+  {
+   "name": "Combat Landers",
+   "detachment": "Imperialis Fleet",
+   "pts": 10
+  },
+  {
+   "name": "Digital Weapons",
+   "detachment": "Imperialis Fleet",
+   "pts": 10
+  },
+  {
+   "name": "Fleetmaster",
+   "detachment": "Imperialis Fleet",
+   "pts": 20
+  },
+  {
+   "name": "Ignis Judicium",
+   "detachment": "Ordo Hereticus Purgation Force",
+   "pts": 10
+  },
+  {
+   "name": "Liber Heresius",
+   "detachment": "Ordo Hereticus Purgation Force",
+   "pts": 10
+  },
+  {
+   "name": "No Escape",
+   "detachment": "Ordo Hereticus Purgation Force",
+   "pts": 25
+  },
+  {
+   "name": "Witch Hunter",
+   "detachment": "Ordo Hereticus Purgation Force",
+   "pts": 15
+  },
+  {
+   "name": "Daemon Slayer",
+   "detachment": "Ordo Malleus Daemon Hunters",
+   "pts": 10
+  },
+  {
+   "name": "Formidable Resolve",
+   "detachment": "Ordo Malleus Daemon Hunters",
+   "pts": 5
+  },
+  {
+   "name": "Gift of the Prescient",
+   "detachment": "Ordo Malleus Daemon Hunters",
+   "pts": 20
+  },
+  {
+   "name": "Grimoire of True Names",
+   "detachment": "Ordo Malleus Daemon Hunters",
+   "pts": 10
+  },
+  {
+   "name": "Amulet of Auto-chastisement",
+   "detachment": "Ordo Xenos Alien Hunters",
+   "pts": 25
+  },
+  {
+   "name": "Beacon Angelis",
+   "detachment": "Ordo Xenos Alien Hunters",
+   "pts": 30
+  },
+  {
+   "name": "Blackweave Shroud",
+   "detachment": "Ordo Xenos Alien Hunters",
+   "pts": 15
+  },
+  {
+   "name": "Universal Anathema",
+   "detachment": "Ordo Xenos Alien Hunters",
+   "pts": 10
+  },
+  {
+   "name": "Decoy Targets",
+   "detachment": "Veiled Blade Elimination Force",
+   "pts": 15
+  },
+  {
+   "name": "Esoteric Explosives",
+   "detachment": "Veiled Blade Elimination Force",
+   "pts": 10
+  },
+  {
+   "name": "Introneural Biotech",
+   "detachment": "Veiled Blade Elimination Force",
+   "pts": 15
+  },
+  {
+   "name": "Micromelta Rounds",
+   "detachment": "Veiled Blade Elimination Force",
+   "pts": 20
+  }
+ ],
+ "fetchedAt": "2026-12-20"
+}

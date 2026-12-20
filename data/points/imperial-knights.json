@@ -1,0 +1,365 @@
+{
+ "faction": "Imperial Knights",
+ "updated": "2026-12-09",
+ "source": "Warmind (warmind.online), Munitorum Field Manual points",
+ "url": "https://warmind.online/factions/imperial-knights",
+ "units": [
+  {
+   "name": "Canis Rex",
+   "sizes": [
+    [
+     1,
+     415
+    ]
+   ]
+  },
+  {
+   "name": "Cerastus Knight Acheron",
+   "sizes": [
+    [
+     1,
+     380
+    ]
+   ]
+  },
+  {
+   "name": "Cerastus Knight Atrapos",
+   "sizes": [
+    [
+     1,
+     420
+    ]
+   ]
+  },
+  {
+   "name": "Cerastus Knight Castigator",
+   "sizes": [
+    [
+     1,
+     380
+    ]
+   ]
+  },
+  {
+   "name": "Cerastus Knight Lancer",
+   "sizes": [
+    [
+     1,
+     415
+    ]
+   ]
+  },
+  {
+   "name": "Knight Castellan",
+   "sizes": [
+    [
+     1,
+     435
+    ]
+   ]
+  },
+  {
+   "name": "Knight Crusader",
+   "sizes": [
+    [
+     1,
+     395
+    ]
+   ]
+  },
+  {
+   "name": "Knight Defender",
+   "sizes": [
+    [
+     1,
+     385
+    ]
+   ]
+  },
+  {
+   "name": "Knight Destrier",
+   "sizes": [
+    [
+     1,
+     265
+    ]
+   ]
+  },
+  {
+   "name": "Knight Errant",
+   "sizes": [
+    [
+     1,
+     355
+    ]
+   ]
+  },
+  {
+   "name": "Knight Gallant",
+   "sizes": [
+    [
+     1,
+     355
+    ]
+   ]
+  },
+  {
+   "name": "Knight Paladin",
+   "sizes": [
+    [
+     1,
+     375
+    ]
+   ]
+  },
+  {
+   "name": "Knight Preceptor",
+   "sizes": [
+    [
+     1,
+     365
+    ]
+   ]
+  },
+  {
+   "name": "Knight Valiant",
+   "sizes": [
+    [
+     1,
+     400
+    ]
+   ]
+  },
+  {
+   "name": "Knight Warden",
+   "sizes": [
+    [
+     1,
+     365
+    ]
+   ]
+  },
+  {
+   "name": "Questoris Knight Magaera",
+   "sizes": [
+    [
+     1,
+     385
+    ]
+   ]
+  },
+  {
+   "name": "Questoris Knight Styrix",
+   "sizes": [
+    [
+     1,
+     375
+    ]
+   ]
+  },
+  {
+   "name": "Acastus Knight Asterius",
+   "sizes": [
+    [
+     1,
+     785
+    ]
+   ]
+  },
+  {
+   "name": "Acastus Knight Porphyrion",
+   "sizes": [
+    [
+     1,
+     725
+    ]
+   ]
+  },
+  {
+   "name": "Armiger Helverin",
+   "sizes": [
+    [
+     1,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Armiger Moirax",
+   "sizes": [
+    [
+     1,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Armiger Warglaive",
+   "sizes": [
+    [
+     1,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Reaver Titan",
+   "sizes": [
+    [
+     1,
+     2200
+    ]
+   ]
+  },
+  {
+   "name": "Warbringer Nemesis Titan",
+   "sizes": [
+    [
+     1,
+     2600
+    ]
+   ]
+  },
+  {
+   "name": "Warhound Titan",
+   "sizes": [
+    [
+     1,
+     1100
+    ]
+   ]
+  },
+  {
+   "name": "Warlord Titan",
+   "sizes": [
+    [
+     1,
+     3500
+    ]
+   ]
+  }
+ ],
+ "enhancements": [
+  {
+   "name": "Archeotech Autoloaders",
+   "detachment": "Dominus Foebreakers",
+   "pts": 25
+  },
+  {
+   "name": "Blessed Plate",
+   "detachment": "Dominus Foebreakers",
+   "pts": 30
+  },
+  {
+   "name": "Bringer of Justice",
+   "detachment": "Freeblade Company",
+   "pts": 30
+  },
+  {
+   "name": "Hunter's Eye",
+   "detachment": "Freeblade Company",
+   "pts": 25
+  },
+  {
+   "name": "Mysterious Guardian",
+   "detachment": "Freeblade Company",
+   "pts": 35
+  },
+  {
+   "name": "Sanctuary",
+   "detachment": "Freeblade Company",
+   "pts": 20
+  },
+  {
+   "name": "Acquisitor-at-Arms",
+   "detachment": "Gate Warden Lance",
+   "pts": 15
+  },
+  {
+   "name": "Augury Halo",
+   "detachment": "Gate Warden Lance",
+   "pts": 20
+  },
+  {
+   "name": "Purgation's Hand",
+   "detachment": "Gate Warden Lance",
+   "pts": 20
+  },
+  {
+   "name": "Vengeful Tread",
+   "detachment": "Gate Warden Lance",
+   "pts": 15
+  },
+  {
+   "name": "Knight of the Opus Machina (Aura)",
+   "detachment": "Questor Forgepact",
+   "pts": 15
+  },
+  {
+   "name": "Magos Questoris",
+   "detachment": "Questor Forgepact",
+   "pts": 20
+  },
+  {
+   "name": "Crushing Condemnation",
+   "detachment": "Questoris Companions",
+   "pts": 10
+  },
+  {
+   "name": "Herald of Triumph",
+   "detachment": "Questoris Companions",
+   "pts": 15
+  },
+  {
+   "name": "Pennant of Silvered Fury",
+   "detachment": "Questoris Companions",
+   "pts": 15
+  },
+  {
+   "name": "Wyrmslayer Divination",
+   "detachment": "Questoris Companions",
+   "pts": 10
+  },
+  {
+   "name": "Fables of Nightmare",
+   "detachment": "Spearhead-At-Arms",
+   "pts": 10
+  },
+  {
+   "name": "Martial Tuition",
+   "detachment": "Spearhead-At-Arms",
+   "pts": 15
+  },
+  {
+   "name": "Mentor's Pride",
+   "detachment": "Spearhead-At-Arms",
+   "pts": 20
+  },
+  {
+   "name": "Tales of Heroism",
+   "detachment": "Spearhead-At-Arms",
+   "pts": 10
+  },
+  {
+   "name": "Bearer of the Evanescent Ion",
+   "detachment": "Valourstrike Lance",
+   "pts": 15
+  },
+  {
+   "name": "Bearer of the Iron Chalice",
+   "detachment": "Valourstrike Lance",
+   "pts": 20
+  },
+  {
+   "name": "Bearer of the Judicant's Helm",
+   "detachment": "Valourstrike Lance",
+   "pts": 25
+  },
+  {
+   "name": "Bearer of the Lancer's Sigil",
+   "detachment": "Valourstrike Lance",
+   "pts": 25
+  }
+ ],
+ "fetchedAt": "2026-12-20"
+}

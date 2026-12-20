@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Warhammer 40K army tracker</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" content="#121417">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ece6d8,#121417);--panel:light-dark(#f8f4ea,#1c2026);--panel2:light-dark(#e2dac6,#252a31);
+--ink:light-dark(#1c1a17,#ece8de);--mute:light-dark(#5d574c,#9aa0a8);--line:light-dark(#cfc5ae,#323841);
+--gold:light-dark(#8a6a12,#d4af37);--red:light-dark(#9e1b16,#d2493f);--ok:light-dark(#2f6b3a,#6fbf7c);--band:light-dark(#1c2026,#0b0c0e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;line-height:1.1;margin:0}
+a{color:var(--gold)}
+button,input,select,textarea{font:inherit;font-size:16px;color:inherit}
+button{cursor:pointer;border:1px solid var(--line);background:var(--panel2);border-radius:8px;padding:10px 14px;min-height:44px}
+button.pri{background:var(--gold);color:#111;border-color:var(--gold);font-weight:600}
+button.ghost{background:none}
+button.danger{color:var(--red)}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+input,select,textarea{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px;min-height:44px;width:100%}
+label{display:block;font-size:14px;color:var(--mute)}
+.scroll{overflow-x:auto}
+header{background:var(--band);color:#ece8de;padding:22px 16px 0}
+header .in,main{max-width:1240px;margin:0 auto}
+header h1{font-size:clamp(28px,5vw,44px);color:#d4af37}
+header p{margin:4px 0 14px;color:#9aa0a8}
+nav{display:flex;gap:4px;overflow-x:auto}
+nav a{flex:none;padding:12px 16px;color:#c8ccd2;text-decoration:none;border-bottom:3px solid transparent;font-weight:500}
+nav a.on{color:#d4af37;border-color:#d4af37}
+main{padding:20px 16px 60px}
+.status{font-size:14px;color:var(--mute);margin-bottom:12px}
+.status.warn{color:var(--red)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:end}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+.card h3{font-size:19px;margin-bottom:6px}
+.big{font-family:Cinzel,serif;font-size:30px;color:var(--gold);line-height:1}
+.mute{color:var(--mute);font-size:14px}
+.tag{display:inline-block;font-size:13px;padding:2px 8px;border-radius:99px;border:1px solid var(--line);margin:2px 4px 2px 0}
+.tag.buy{color:var(--red);border-color:var(--red)}
+.tag.own{color:var(--ok);border-color:var(--ok)}
+.bar{height:10px;border-radius:99px;background:var(--panel2);overflow:hidden;margin:8px 0}
+.bar i{display:block;height:100%;background:var(--gold)}
+.bar.over i{background:var(--red)}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:600}
+td.n,th.n{text-align:right;white-space:nowrap}
+.sec{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 14px}
+.sec h2{font-size:26px}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:12px;margin-bottom:22px}
+.hero .card{padding:14px}
+.facs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
+.facs button{min-height:36px;padding:6px 12px;font-size:14px}
+.facs button.on{background:var(--gold);color:#111;border-color:var(--gold)}
+dialog{border:1px solid var(--line);border-radius:14px;background:var(--panel);color:var(--ink);padding:0;width:min(900px,96vw);max-height:92vh}
+dialog::backdrop{background:#000a}
+dialog .hd{position:sticky;top:0;background:var(--panel);padding:16px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:10px;align-items:start}
+dialog .bd{padding:16px}
+.notes{white-space:pre-wrap;background:var(--panel2);border-radius:8px;padding:12px;font-size:15px}
+.unitrow{display:grid;grid-template-columns:minmax(0,3fr) 90px minmax(0,2fr) 80px minmax(0,1.3fr) 44px;gap:6px;margin-bottom:6px;align-items:center}
+.unitrow button{padding:0}
+.total{position:sticky;bottom:0;background:var(--band);color:#ece8de;padding:12px 16px;border-radius:12px;margin-top:14px}
+.total .big{color:#d4af37}
+.empty{padding:28px;text-align:center;color:var(--mute);border:1px dashed var(--line);border-radius:12px}
+.chk{display:flex;gap:8px;align-items:center;min-height:44px}
+.chk input{width:22px;min-height:22px}
+@media(max-width:700px){.unitrow{grid-template-columns:1fr 1fr;padding:8px;border:1px solid var(--line);border-radius:8px}.unitrow>*:first-child{grid-column:1/-1}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header><div class="in">
+<h1>Army tracker</h1>
+<p>Armies, lists, collection and wishlist for Warhammer 40,000, 11th edition</p>
+<nav id="nav">
+<a href="#armies">Armies</a><a href="#lists">Lists</a><a href="#builder">List builder</a><a href="#collection">Collection</a><a href="#wishlist">Wishlist</a><a href="#points">Points</a><a href="#settings">Settings</a>
+</nav></div></header>
+<main>
+<div id="status" class="status">Loading…</div>
+<section id="v-armies" hidden></section>
+<section id="v-lists" hidden></section>
+<section id="v-builder" hidden></section>
+<section id="v-collection" hidden></section>
+<section id="v-wishlist" hidden></section>
+<section id="v-points" hidden></section>
+<section id="v-settings" hidden></section>
+</main>
+<dialog id="dlg"><div class="hd"><div id="dlgT"></div><button class="ghost" id="dlgX" aria-label="Close">Close</button></div><div class="bd" id="dlgB"></div></dialog>
+
+<script>
+{
+const FACTIONS=["Adeptus Custodes","Adeptus Mechanicus","Adeptus Sororitas","Aeldari","Astra Militarum","Black Templars","Blood Angels","Chaos Daemons","Chaos Knights","Chaos Space Marines","Dark Angels","Death Guard","Deathwatch","Drukhari","Emperor's Children","Genestealer Cults","Grey Knights","Imperial Agents","Imperial Knights","Leagues of Votann","Necrons","Orks","Space Marines","Space Wolves","T'au Empire","Thousand Sons","Tyranids","World Eaters"];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https:\/\//i.test(String(u||''))?String(u):'';
+const gbp=n=>n==null||n===''||isNaN(n)?'':'£'+Number(n).toFixed(2);
+const num=v=>{const n=parseFloat(v);return isNaN(n)?0:n};
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const uid=p=>p+'-'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const S={lists:[],models:[],wishlist:[],points:[],ready:{},fac:'',db:null};
+let draft=null;
+
+/* ---------- routing ---------- */
+const VIEWS=['armies','lists','builder','collection','wishlist','points','settings'];
+function route(){const h=location.hash.slice(1);const v=VIEWS.includes(h)?h:'armies';
+VIEWS.forEach(x=>$('v-'+x).hidden=x!==v);
+document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+v));
+render(v)}
+addEventListener('hashchange',route);
+function cur(){const h=location.hash.slice(1);return VIEWS.includes(h)?h:'armies'}
+function rerender(){const v=cur();if(v==='settings')return;if(v==='points'&&document.activeElement&&document.activeElement.id==='p-q'){pBody();return}if(v==='builder'&&document.activeElement&&$('v-builder').contains(document.activeElement))return;render(v)}
+
+/* ---------- helpers ---------- */
+const listsOf=f=>S.lists.filter(l=>l.faction===f);
+const modelsOf=f=>S.models.filter(m=>m.faction===f);
+const wishOf=f=>S.wishlist.filter(w=>w.faction===f&&!w.bought);
+const listTotal=l=>(l.units||[]).reduce((a,u)=>a+num(u.pts),0);
+const facsWithData=()=>FACTIONS.filter(f=>listsOf(f).length||modelsOf(f).length||wishOf(f).length).concat([...new Set([...S.lists,...S.models,...S.wishlist].map(x=>x.faction))].filter(f=>f&&!FACTIONS.includes(f)));
+function facFilter(all){const fs=all?FACTIONS:facsWithData();
+return '<div class="facs" role="group" aria-label="Filter by faction"><button data-fac="" class="'+(S.fac?'':'on')+'">All</button>'+fs.map(f=>'<button data-fac="'+esc(f)+'" class="'+(S.fac===f?'on':'')+'">'+esc(f)+'</button>').join('')+'</div>'}
+const srcTag=s=>{const t=String(s||'');const own=/own|box/i.test(t)&&!/^buy/i.test(t);return t?'<span class="tag '+(own?'own':(/buy/i.test(t)?'buy':''))+'">'+esc(t)+'</span>':''};
+function bar(tot,lim){const p=lim?Math.min(100,tot/lim*100):0;return '<div class="bar'+(tot>lim?' over':'')+'"><i style="width:'+p+'%"></i></div>'}
+const facOpts=sel=>FACTIONS.map(f=>'<option'+(f===sel?' selected':'')+'>'+esc(f)+'</option>').join('');
+
+/* ---------- views ---------- */
+function render(v){({armies:vArmies,lists:vLists,builder:vBuilder,collection:vCollection,wishlist:vWish,points:vPoints,settings:vSettings})[v]()}
+
+function vArmies(){
+const fs=facsWithData();
+const owned=S.models.reduce((a,m)=>a+num(m.qty||1),0);
+const wcost=S.wishlist.filter(w=>!w.bought).reduce((a,w)=>a+num(w.price)*num(w.qty||1),0);
+let h='<div class="hero">'+
+[['Armies',fs.length],['Saved lists',S.lists.length],['Units owned',owned],['Wishlist total',gbp(wcost)||'£0.00']].map(([k,v])=>'<div class="card"><div class="mute">'+k+'</div><div class="big">'+esc(v)+'</div></div>').join('')+'</div>';
+h+='<div class="sec"><h2>Your armies</h2></div>';
+if(!fs.length)h+='<div class="empty">No armies yet. Add models in Collection, or save a list.</div>';
+h+='<div class="grid">'+fs.map(f=>{const L=listsOf(f),M=modelsOf(f),W=wishOf(f);
+const pts=M.reduce((a,m)=>a+num(m.pts)*num(m.qty||1),0);
+const painted=M.filter(m=>m.painted).length;
+return '<div class="card"><h3>'+esc(f)+'</h3>'+
+'<div class="mute">'+L.length+' list'+(L.length===1?'':'s')+' · '+M.length+' unit entr'+(M.length===1?'y':'ies')+' owned'+(pts?' · '+pts+' pts':'')+'</div>'+
+(M.length?'<div class="mute">'+painted+' of '+M.length+' painted</div>':'')+
+(W.length?'<div class="mute">'+W.length+' on wishlist · '+gbp(W.reduce((a,w)=>a+num(w.price)*num(w.qty||1),0))+'</div>':'')+
+'<div style="margin-top:10px">'+L.slice().sort((a,b)=>String(b.date).localeCompare(a.date)).map(l=>'<button class="ghost" style="display:block;width:100%;text-align:left;margin-bottom:6px" data-open="'+esc(l._id)+'">'+esc(l.name)+' <span class="mute">· '+listTotal(l)+'/'+esc(l.limit||2000)+'</span></button>').join('')+'</div>'+
+'<div class="row" style="margin-top:6px"><button data-goto="collection" data-f="'+esc(f)+'">Models</button><button data-goto="wishlist" data-f="'+esc(f)+'">Wishlist</button><button data-newlist="'+esc(f)+'">New list</button></div></div>'}).join('')+'</div>';
+$('v-armies').innerHTML=h}
+
+function vLists(){
+const L=S.lists.filter(l=>!S.fac||l.faction===S.fac).sort((a,b)=>String(b.date).localeCompare(a.date)||String(a.name).localeCompare(b.name));
+let h='<div class="sec"><h2>Army lists</h2><a href="#builder"><button class="pri" data-newlist="">New list</button></a></div>'+facFilter();
+if(!L.length)h+='<div class="empty">No lists yet. Lists Claude makes for you will appear here.</div>';
+h+='<div class="grid">'+L.map(l=>{const t=listTotal(l),lim=num(l.limit)||2000;
+return '<div class="card"><div class="mute">'+esc(l.faction)+' · '+esc(l.date||'')+'</div><h3>'+esc(l.name)+'</h3>'+
+'<div class="row" style="justify-content:space-between;align-items:baseline"><span class="big">'+t+'</span><span class="mute">of '+lim+' pts</span></div>'+bar(t,lim)+
+(l.detachments?'<div class="mute">'+esc(l.detachments)+'</div>':'')+
+'<div class="row" style="margin-top:10px"><button class="pri" data-open="'+esc(l._id)+'">View</button><button data-edit="'+esc(l._id)+'">Edit</button></div></div>'}).join('')+'</div>';
+$('v-lists').innerHTML=h}
+
+function openList(id){const l=S.lists.find(x=>x._id===id);if(!l)return;const t=listTotal(l),lim=num(l.limit)||2000;
+const shop=(l.shopping||[]);const shopT=shop.reduce((a,s)=>a+num(s.price),0);
+$('dlgT').innerHTML='<div class="mute">'+esc(l.faction)+' · '+esc(l.date||'')+(l.origin==='claude'?' · made with Claude':'')+'</div><h2 style="font-size:24px">'+esc(l.name)+'</h2>';
+const cu=currentOf(l);let h='<div class="row" style="justify-content:space-between;align-items:baseline"><span class="big">'+t+' pts</span><span class="mute">limit '+lim+'</span></div>'+bar(t,lim);
+if(cu)h+='<div class="card" style="margin:8px 0 14px;'+(cu.total>lim?'border-color:var(--red)':'')+'"><b>At current points ('+esc(cu.updated||'')+'): '+cu.total+' pts</b> '+(cu.total===t?'· no change':'· '+(cu.total>t?'+':'')+(cu.total-t)+' since this list was made')+(cu.total>lim?' · <b style="color:var(--red)">'+(cu.total-lim)+' over the limit</b>':'')+'<div class="mute">Wargear costs and extra costs for repeat units aren’t included in this check.</div>'+(cu.miss?'<div class="mute">'+cu.miss+' unit'+(cu.miss===1?'':'s')+' couldn’t be matched, so their saved points are used.</div>':'')+(t!==cu.total?'<div class="row" style="margin-top:8px"><button data-reprice="'+esc(l._id)+'">Update list to current points</button><span id="rpMsg" class="mute"></span></div>':'')+'</div>';
+if(l.detachments)h+='<p><b>Detachments:</b> '+esc(l.detachments)+'</p>';
+if(l.disposition)h+='<p><b>Force disposition:</b> '+esc(l.disposition)+'</p>';
+h+='<div class="scroll"><table class="stack"><thead><tr><th>Unit</th><th>Enhancement</th><th>Source</th><th>Notes</th><th class="n">Pts</th>'+(cu?'<th class="n">Now</th>':'')+'</tr></thead><tbody>'+
+(l.units||[]).map((u,i)=>{const r=cu&&cu.rows[i];return '<tr><td><b>'+esc(u.name)+'</b></td><td>'+esc(u.enh||'')+'</td><td>'+srcTag(u.source)+'</td><td class="mute">'+esc(u.notes||'')+'</td><td class="n">'+esc(u.pts)+'</td>'+(cu?'<td class="n" title="'+esc(r.note)+'">'+(r.now==null?'<span class="mute">?</span>':(r.now!==num(u.pts)?'<b style="color:var(--red)">'+r.now+'</b>':r.now))+'</td>':'')+'</tr>'}).join('')+
+'</tbody></table></div>';
+if(shop.length){h+='<h3 style="margin:18px 0 8px">Shopping list · '+gbp(shopT)+'</h3><div class="scroll"><table class="stack"><thead><tr><th>Kit</th><th class="n">Price</th><th>Link</th></tr></thead><tbody>'+
+shop.map(s=>{const u=safeUrl(s.url);return '<tr><td>'+esc(s.item)+'</td><td class="n">'+gbp(s.price)+'</td><td>'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">Shop</a>':'')+'</td></tr>'}).join('')+'</tbody></table></div>'+
+'<p><button data-towish="'+esc(l._id)+'">Add shopping list to wishlist</button> <span id="towishMsg" class="mute"></span></p>'}
+if(l.notes)h+='<h3 style="margin:18px 0 8px">Notes</h3><div class="notes">'+esc(l.notes)+'</div>';
+h+='<div class="row" style="margin-top:18px"><button class="pri" data-edit="'+esc(l._id)+'">Edit in builder</button><button data-dup="'+esc(l._id)+'">Duplicate</button><button data-copy="'+esc(l._id)+'">Copy as text</button><button class="danger" data-del="'+esc(l._id)+'">Delete</button><span id="actMsg" class="mute"></span></div>';
+$('dlgB').innerHTML=h;if(!$('dlg').open)$('dlg').showModal()}
+
+function listText(l){return l.name+' ('+l.faction+') – '+listTotal(l)+'/'+(l.limit||2000)+' pts\n'+(l.detachments?'Detachments: '+l.detachments+'\n':'')+'\n'+(l.units||[]).map(u=>'- '+u.name+(u.enh?' + '+u.enh:'')+' – '+u.pts).join('\n')}
+
+
+/* ---------- points table ---------- */
+const SM_BASED=['Dark Angels','Blood Angels','Deathwatch','Space Wolves','Black Templars'];
+function ptsDoc(f){return S.points.find(p=>p.faction===f)}
+function ptsUnits(f){const d=ptsDoc(f);let u=d&&Array.isArray(d.units)?d.units.slice():[];
+if(SM_BASED.includes(f)){const sm=ptsDoc('Space Marines');if(sm&&Array.isArray(sm.units)){const have=new Set(u.map(x=>x.name));sm.units.forEach(x=>{if(!x.chapterOnly&&!have.has(x.name))u.push(x)})}}return u}
+function ptsEnh(f){const d=ptsDoc(f);let e=d&&Array.isArray(d.enhancements)?d.enhancements.slice():[];
+if(SM_BASED.includes(f)){const sm=ptsDoc('Space Marines');if(sm&&Array.isArray(sm.enhancements))sm.enhancements.forEach(x=>{if(!x.chapterOnly&&!e.some(y=>y.name===x.name&&y.detachment===x.detachment))e.push(x)})}return e}
+const nrm=s=>String(s||'').toLowerCase().replace(/[\u2019`]/g,"'").replace(/^the /,'').replace(/\s+/g,' ').trim();
+const sing=w=>w.length>3&&w.endsWith('s')&&!w.endsWith('ss')?w.slice(0,-1):w;
+const words=s=>nrm(s).replace(/[^a-z0-9' -]/g,' ').split(/[\s-]+/).filter(w=>w&&!['w','with','and','of','the','in'].includes(w)).map(sing);
+function findUnit(f,raw){const r=findUnit1(f,raw);if(r||f==='Imperial Agents')return r;const a=findUnit1('Imperial Agents',raw);if(a)a.desc=(a.desc?a.desc+'; ':'')+'Imperial Agents ally';return a}
+function findUnit1(f,raw){const U=ptsUnits(f);if(!U.length)return null;
+let s=String(raw||'');const each=(s.match(/\((\d+)\s*each\)/i)||[])[1];const parens=[...s.matchAll(/\(([^)]*)\)/g)].map(m=>m[1]).join(' ');
+const mm=(s.match(/\((\d+)\s*models?\)/i)||[])[1];
+s=s.replace(/\([^)]*\)/g,' ');const n=(s.match(/[×x]\s*(\d+)\b/)||[])[1];s=s.replace(/[×x]\s*\d+\b.*$/,' ').replace(/\+.*$/,' ').replace(/\s[A-C]\s*$/,' ');
+const base=nrm(s);let c=U.filter(u=>nrm(u.name)===base);
+if(!c.length){const bw=words(base);if(!bw.length)return null;c=U.filter(u=>{const uw=words(u.name);return bw.every(w=>uw.includes(w))})}
+if(!c.length)return null;
+if(c.length>1){const pw=words(parens);const sc=u=>{const uw=words(u.name);return pw.filter(w=>uw.includes(w)).length*10-(/legends/i.test(u.name)?5:0)-uw.length*.1};c.sort((a,b)=>sc(b)-sc(a))}
+const u=c[0];const sizes=u.sizes||[];let pts=null,desc='';
+const pick=k=>{const z=sizes.find(x=>x[0]===k);return z?z[1]:null};
+if(each){const v=pick(+each);if(v!=null){const k=+(n||1);pts=v*k;desc=k+' × '+each+' models'}}
+else if(mm&&pick(+mm)!=null){pts=pick(+mm);desc=mm+' models'}
+else if(n){const v=pick(+n);if(v!=null){pts=v;desc=n+' models'}else if(sizes.length===1){pts=sizes[0][1]*+n;desc=n+' × '+sizes[0][0]}}
+else if(sizes.length===1){pts=sizes[0][1]}
+else if(sizes.length){pts=sizes[0][1];desc='assumed '+sizes[0][0]+' models'}
+return pts==null?null:{unit:u,pts,desc}}
+function findEnh(f,name){if(!name)return null;const n=nrm(name);return ptsEnh(f).find(e=>nrm(e.name)===n)||null}
+function currentOf(l){const f=l.faction;if(!ptsUnits(f).length)return null;let total=0,miss=0;
+const rows=(l.units||[]).map(u=>{const m=findUnit(f,u.name);const e=u.enh?findEnh(f,u.enh):null;
+if(!m){miss++;total+=num(u.pts);return {now:null,note:'not in points table'}}
+let now=m.pts;let note=m.desc||'';
+if(u.enh){if(e)now+=e.pts;else note=(note?note+'; ':'')+'enhancement not in table'}
+total+=now;return {now,note}});
+return {total,rows,miss,updated:(ptsDoc(f)||ptsDoc('Space Marines')||{}).updated}}
+function vPoints(){const facs=FACTIONS.filter(f=>ptsUnits(f).length);
+if(!S.pfac||!facs.includes(S.pfac))S.pfac=facs[0]||'';
+let h='<div class="sec"><h2>Points</h2></div>';
+if(!facs.length){$('v-points').innerHTML=h+'<div class="empty">No points loaded yet. Ask Claude to update points for a faction.</div>';return}
+const d=ptsDoc(S.pfac)||ptsDoc('Space Marines')||{};const url=safeUrl(d.url);
+h+='<div class="facs" role="group" aria-label="Faction">'+facs.map(f=>'<button data-pfac="'+esc(f)+'" class="'+(S.pfac===f?'on':'')+'">'+esc(f)+'</button>').join('')+'</div>'+
+'<p class="mute">Points updated '+esc(d.updated||'?')+' · source: '+(url?'<a href="'+esc(url)+'" target="_blank" rel="noopener">'+esc(d.source||'link')+'</a>':esc(d.source||''))+(SM_BASED.includes(S.pfac)?' · includes generic Space Marines units':'')+'</p>'+
+'<div style="max-width:420px;margin-bottom:12px"><label for="p-q">Search units</label><input id="p-q" type="search" value="'+esc(S.pq||'')+'" placeholder="e.g. Intercessor"></div><div id="p-body"></div>';
+$('v-points').innerHTML=h;pBody()}
+function pBody(){const q=nrm(S.pq||'');const U=ptsUnits(S.pfac).filter(u=>!q||nrm(u.name).includes(q)).sort((a,b)=>a.name.localeCompare(b.name));
+const E=ptsEnh(S.pfac).filter(e=>!q||nrm(e.name).includes(q)||nrm(e.detachment).includes(q));
+const det=[...new Set(E.map(e=>e.detachment))].sort();
+let h='<div class="scroll"><table class="stack"><thead><tr><th>Unit</th><th>Sizes and points</th></tr></thead><tbody>'+
+U.map(u=>'<tr><td><b>'+esc(u.name)+'</b></td><td>'+(u.sizes||[]).map(z=>esc(z[0]+(z[0]===1?' model':' models')+': '+z[1]+' pts')).join(' · ')+'</td></tr>').join('')+'</tbody></table></div>';
+if(det.length)h+='<h3 style="margin:22px 0 8px">Enhancements</h3><div class="grid">'+det.map(dn=>'<div class="card"><h3 style="font-size:16px">'+esc(dn)+'</h3>'+E.filter(e=>e.detachment===dn).map(e=>'<div class="row" style="justify-content:space-between"><span>'+esc(e.name)+'</span><b>'+esc(e.pts)+'</b></div>').join('')+'</div>').join('')+'</div>';
+$('p-body').innerHTML=h}
+
+/* ---------- builder ---------- */
+function newDraft(f){return {_id:null,faction:f||S.fac||FACTIONS[0],name:'',limit:2000,date:today(),detachments:'',disposition:'',notes:'',units:[{name:'',pts:'',enh:'',source:'',notes:''}],shopping:[]}}
+function suggestions(f){const m=new Map();const pd=ptsDoc(f)||ptsDoc('Space Marines')||{};
+ptsUnits(f).forEach(u=>(u.sizes||[]).forEach(z=>m.set((u.sizes.length>1||z[0]>1)?u.name+' ('+z[0]+' models)':u.name,{pts:z[1],from:'current '+(pd.updated||'')})));
+const fromTable=new Set(m.keys());
+S.lists.filter(l=>l.faction===f).sort((a,b)=>String(a.date).localeCompare(b.date)).forEach(l=>(l.units||[]).forEach(u=>{if(u.name&&!fromTable.has(u.name))m.set(u.name,{pts:u.basePts!=null?num(u.basePts):num(u.pts),from:'List '+(l.date||'')})}));
+S.models.filter(x=>x.faction===f&&x.pts&&!m.has(x.name)).forEach(x=>m.set(x.name,{pts:num(x.pts),from:'Collection'}));
+return m}
+function ownedMatch(f,name){const n=String(name).toLowerCase().replace(/[×x]\s*\d+.*$/,'').trim();return n&&S.models.some(m=>m.faction===f&&(String(m.name).toLowerCase().includes(n)||n.includes(String(m.name).toLowerCase())))}
+function vBuilder(){if(!draft)draft=newDraft();const d=draft;const sug=suggestions(d.faction);
+let h='<div class="sec"><h2>'+(d._id?'Edit list':'New list')+'</h2></div>'+
+'<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))">'+
+'<div><label for="b-fac">Faction</label><select id="b-fac">'+facOpts(d.faction)+'</select></div>'+
+'<div><label for="b-name">List name</label><input id="b-name" value="'+esc(d.name)+'" placeholder="e.g. Tyranids 2000pts"></div>'+
+'<div><label for="b-limit">Points limit</label><input id="b-limit" type="number" inputmode="numeric" value="'+esc(d.limit)+'"></div>'+
+'<div><label for="b-date">Date</label><input id="b-date" type="date" value="'+esc(d.date)+'"></div>'+
+'<div><label for="b-det">Detachments</label><input id="b-det" value="'+esc(d.detachments)+'"></div>'+
+'<div><label for="b-disp">Force disposition</label><input id="b-disp" value="'+esc(d.disposition)+'"></div></div>'+
+'<h3 style="margin:20px 0 4px">Units</h3><p class="mute" style="margin:0 0 10px">Start typing a unit name to pick from the points table and earlier lists for this faction; points fill in automatically.'+(sug.size?'':' No saved points for this faction yet, so enter them by hand.')+'</p>'+
+'<datalist id="b-enh">'+ptsEnh(d.faction).map(e=>'<option value="'+esc(e.name)+'">'+esc(e.pts+' pts · '+e.detachment)+'</option>').join('')+'</datalist>'+'<datalist id="b-sug">'+[...sug].map(([n,v])=>'<option value="'+esc(n)+'">'+esc(v.pts+' pts · '+v.from)+'</option>').join('')+'</datalist>'+
+'<div class="unitrow mute" aria-hidden="true" style="font-size:13px"><span>Unit</span><span>Pts</span><span>Enhancement / wargear</span><span>Enh pts</span><span>Source</span><span></span></div>'+
+'<div id="b-units">'+d.units.map((u,i)=>unitRow(u,i)).join('')+'</div>'+
+'<div class="row"><button id="b-add">Add unit</button></div>'+
+'<div style="margin-top:16px"><label for="b-notes">Notes (how it plays, swaps, things to check)</label><textarea id="b-notes" rows="4">'+esc(d.notes)+'</textarea></div>'+
+'<div class="total" id="b-total"></div>'+
+'<div class="row" style="margin-top:14px"><button class="pri" id="b-save">Save list</button><button id="b-clear">Start over</button><span id="b-msg" class="mute"></span></div>';
+$('v-builder').innerHTML=h;updTotal()}
+function unitRow(u,i){return '<div class="unitrow" data-i="'+i+'">'+
+'<input aria-label="Unit name" list="b-sug" data-k="name" value="'+esc(u.name)+'" placeholder="Unit">'+
+'<input aria-label="Points" type="number" inputmode="numeric" data-k="pts" value="'+esc(u.pts)+'" placeholder="Pts">'+
+'<input aria-label="Enhancement or wargear" list="b-enh" data-k="enh" value="'+esc(u.enh||'')+'" placeholder="Enhancement">'+
+'<input aria-label="Enhancement points" type="number" inputmode="numeric" data-k="enhPts" value="'+esc(u.enhPts||'')+'" placeholder="+0">'+
+'<select aria-label="Source" data-k="source">'+['','Owned','Buy','Part owned'].concat(u.source&&!['','Owned','Buy','Part owned'].includes(u.source)?[u.source]:[]).map(s=>'<option'+(s===u.source?' selected':'')+'>'+esc(s)+'</option>').join('')+'</select>'+
+'<button class="ghost danger" data-rm="'+i+'" aria-label="Remove unit">✕</button></div>'}
+function updTotal(){if(!draft)return;const t=draft.units.reduce((a,u)=>a+num(u.pts)+num(u.enhPts),0),lim=num(draft.limit)||2000;const el=$('b-total');if(!el)return;
+el.innerHTML='<div class="row" style="justify-content:space-between;align-items:baseline"><span><span class="big">'+t+'</span> / '+lim+' pts</span><span>'+(t>lim?'<b style="color:#ff8a80">'+(t-lim)+' over</b>':(lim-t)+' left')+'</span></div>'+bar(t,lim)}
+function readMeta(){const d=draft;d.faction=$('b-fac').value;d.name=$('b-name').value;d.limit=num($('b-limit').value)||2000;d.date=$('b-date').value;d.detachments=$('b-det').value;d.disposition=$('b-disp').value;d.notes=$('b-notes').value}
+async function saveDraft(){readMeta();const d=draft;const msg=$('b-msg');
+const units=d.units.filter(u=>String(u.name).trim()).map(u=>({name:u.name.trim(),pts:num(u.pts)+num(u.enhPts),basePts:num(u.pts),enh:u.enh||'',enhPts:num(u.enhPts),source:u.source||'',notes:u.notes||''}));
+if(!units.length){msg.textContent='Add at least one unit first.';return}
+if(!S.db){msg.innerHTML='To save, <a href="#settings">connect GitHub</a> on this device first.';return}
+const id=d._id||uid('list');const prev=S.lists.find(l=>l._id===id)||{};
+const doc={...strip(prev),faction:d.faction,name:d.name.trim()||d.faction+' '+d.limit+'pts',limit:d.limit,date:d.date||today(),detachments:d.detachments,disposition:d.disposition,notes:d.notes,units,shopping:prev.shopping||d.shopping||[],points:units.reduce((a,u)=>a+u.pts,0),origin:prev.origin||'app',updatedAt:new Date().toISOString()};
+msg.textContent='Saving…';
+try{await S.db.doc('lists/'+id).set(doc);draft=null;msg.textContent='';location.hash='#lists';setTimeout(()=>openList(id),50)}catch(e){msg.textContent='Couldn’t save: '+(e&&e.message||'error')}}
+const strip=o=>{const c={...o};delete c._id;return c};
+function editList(id){const l=S.lists.find(x=>x._id===id);if(!l)return;
+draft={_id:l._id,faction:l.faction,name:l.name,limit:l.limit||2000,date:l.date||today(),detachments:l.detachments||'',disposition:l.disposition||'',notes:l.notes||'',shopping:l.shopping||[],
+units:(l.units||[]).map(u=>({name:u.name,pts:u.basePts!=null?u.basePts:u.pts,enh:u.enh||'',enhPts:u.basePts!=null?(u.enhPts||''):'',source:u.source||'',notes:u.notes||''}))};
+if($('dlg').open)$('dlg').close();location.hash='#builder';if(cur()==='builder')vBuilder()}
+
+/* ---------- collection ---------- */
+function vCollection(){
+const M=S.models.filter(m=>!S.fac||m.faction===S.fac).sort((a,b)=>String(a.faction).localeCompare(b.faction)||String(a.name).localeCompare(b.name));
+let h='<div class="sec"><h2>Collection</h2><button class="pri" id="m-new">Add model</button></div>'+facFilter(false);
+if(!M.length)h+='<div class="empty">Nothing here yet. Add the units you own; they’ll be used to mark list units as owned.</div>';
+else h+='<div class="scroll"><table class="stack"><thead><tr><th>Unit</th><th>Faction</th><th class="n">Qty</th><th>Built</th><th>Painted</th><th class="n">Pts each</th><th></th></tr></thead><tbody>'+
+M.map(m=>'<tr><td><b>'+esc(m.name)+'</b>'+(m.notes?'<div class="mute">'+esc(m.notes)+'</div>':'')+'</td><td>'+esc(m.faction)+'</td><td class="n">'+esc(m.qty||1)+'</td>'+
+'<td><label class="chk"><input type="checkbox" data-mt="built" data-id="'+esc(m._id)+'"'+(m.built?' checked':'')+'> <span class="sr">'+(m.built?'Yes':'No')+'</span></label></td>'+
+'<td><label class="chk"><input type="checkbox" data-mt="painted" data-id="'+esc(m._id)+'"'+(m.painted?' checked':'')+'> <span>'+(m.painted?'Yes':'No')+'</span></label></td>'+
+'<td class="n">'+esc(m.pts||'')+'</td><td><button class="ghost" data-medit="'+esc(m._id)+'">Edit</button></td></tr>').join('')+'</tbody></table></div>';
+$('v-collection').innerHTML=h}
+function modelForm(m){m=m||{faction:S.fac||FACTIONS[0],qty:1};
+$('dlgT').innerHTML='<h2 style="font-size:22px">'+(m._id?'Edit model':'Add model')+'</h2>';
+$('dlgB').innerHTML='<form id="m-form" class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))">'+
+'<div><label for="m-fac">Faction</label><select id="m-fac">'+facOpts(m.faction)+'</select></div>'+
+'<div><label for="m-name">Unit name</label><input id="m-name" required value="'+esc(m.name||'')+'"></div>'+
+'<div><label for="m-qty">Units owned</label><input id="m-qty" type="number" min="1" value="'+esc(m.qty||1)+'"></div>'+
+'<div><label for="m-pts">Points per unit (optional)</label><input id="m-pts" type="number" value="'+esc(m.pts||'')+'"></div>'+
+'<label class="chk"><input type="checkbox" id="m-built"'+(m.built?' checked':'')+'> Built</label>'+
+'<label class="chk"><input type="checkbox" id="m-painted"'+(m.painted?' checked':'')+'> Painted</label>'+
+'<div style="grid-column:1/-1"><label for="m-notes">Notes</label><input id="m-notes" value="'+esc(m.notes||'')+'"></div>'+
+'<div class="row" style="grid-column:1/-1"><button class="pri" type="submit">Save</button>'+(m._id?'<button type="button" class="danger" data-mdel="'+esc(m._id)+'">Delete</button>':'')+'<span id="m-msg" class="mute"></span></div></form>';
+$('m-form').addEventListener('submit',async e=>{e.preventDefault();const id=m._id||uid('m');
+const doc={faction:$('m-fac').value,name:$('m-name').value.trim(),qty:num($('m-qty').value)||1,pts:num($('m-pts').value)||null,built:$('m-built').checked,painted:$('m-painted').checked,notes:$('m-notes').value,updatedAt:new Date().toISOString()};
+if(!doc.name)return;try{await S.db.doc('models/'+id).set(doc);$('dlg').close()}catch(err){$('m-msg').textContent='Couldn’t save.'}});
+if(!$('dlg').open)$('dlg').showModal()}
+
+/* ---------- wishlist ---------- */
+function vWish(){
+const W=S.wishlist.filter(w=>!S.fac||w.faction===S.fac).sort((a,b)=>(a.bought?1:0)-(b.bought?1:0)||String(a.faction).localeCompare(b.faction)||String(a.name).localeCompare(b.name));
+const open=W.filter(w=>!w.bought);const tot=open.reduce((a,w)=>a+num(w.price)*num(w.qty||1),0);
+let h='<div class="sec"><h2>Wishlist</h2><button class="pri" id="w-new">Add kit</button></div>'+facFilter(false)+
+'<div class="hero"><div class="card"><div class="mute">Still to buy</div><div class="big">'+open.length+'</div></div><div class="card"><div class="mute">Total cost</div><div class="big">'+gbp(tot||0)+'</div></div></div>';
+if(!W.length)h+='<div class="empty">No kits yet. Add them here, or send a list’s shopping list to your wishlist.</div>';
+else h+='<div class="scroll"><table class="stack"><thead><tr><th>Kit</th><th>Faction</th><th class="n">Qty</th><th class="n">Price</th><th>Where</th><th>Bought</th><th></th></tr></thead><tbody>'+
+W.map(w=>{const u=safeUrl(w.url);return '<tr style="'+(w.bought?'opacity:.55':'')+'"><td><b>'+esc(w.name)+'</b>'+(w.notes?'<div class="mute">'+esc(w.notes)+'</div>':'')+'</td><td>'+esc(w.faction)+'</td><td class="n">'+esc(w.qty||1)+'</td><td class="n">'+gbp(w.price)+'</td>'+
+'<td>'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(w.retailer||hostOf(u))+'</a>':esc(w.retailer||''))+'</td>'+
+'<td><label class="chk"><input type="checkbox" data-wb="'+esc(w._id)+'"'+(w.bought?' checked':'')+'> <span>'+(w.bought?'Yes':'No')+'</span></label></td>'+
+'<td><button class="ghost" data-wedit="'+esc(w._id)+'">Edit</button></td></tr>'}).join('')+'</tbody></table></div>';
+$('v-wishlist').innerHTML=h}
+const hostOf=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return 'Link'}};
+function wishForm(w){w=w||{faction:S.fac||FACTIONS[0],qty:1,retailer:'Element Games'};
+$('dlgT').innerHTML='<h2 style="font-size:22px">'+(w._id?'Edit kit':'Add kit')+'</h2>';
+$('dlgB').innerHTML='<form id="w-form" class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))">'+
+'<div><label for="w-fac">Faction</label><select id="w-fac">'+facOpts(w.faction)+'</select></div>'+
+'<div><label for="w-name">Kit name</label><input id="w-name" required value="'+esc(w.name||'')+'"></div>'+
+'<div><label for="w-qty">Quantity</label><input id="w-qty" type="number" min="1" value="'+esc(w.qty||1)+'"></div>'+
+'<div><label for="w-price">Price each (£)</label><input id="w-price" type="number" step="0.01" value="'+esc(w.price??'')+'"></div>'+
+'<div><label for="w-ret">Shop</label><input id="w-ret" value="'+esc(w.retailer||'')+'"></div>'+
+'<div><label for="w-url">Link (https://…)</label><input id="w-url" type="url" value="'+esc(w.url||'')+'"></div>'+
+'<div style="grid-column:1/-1"><label for="w-notes">Notes</label><input id="w-notes" value="'+esc(w.notes||'')+'"></div>'+
+'<div class="row" style="grid-column:1/-1"><button class="pri" type="submit">Save</button>'+(w._id?'<button type="button" data-wtoc="'+esc(w._id)+'">Bought: move to collection</button><button type="button" class="danger" data-wdel="'+esc(w._id)+'">Delete</button>':'')+'<span id="w-msg" class="mute"></span></div></form>';
+$('w-form').addEventListener('submit',async e=>{e.preventDefault();const id=w._id||uid('w');
+const doc={...strip(w),faction:$('w-fac').value,name:$('w-name').value.trim(),qty:num($('w-qty').value)||1,price:$('w-price').value===''?null:num($('w-price').value),retailer:$('w-ret').value,url:$('w-url').value.trim(),notes:$('w-notes').value,bought:!!w.bought,updatedAt:new Date().toISOString()};
+if(!doc.name)return;try{await S.db.doc('wishlist/'+id).set(doc);$('dlg').close()}catch(err){$('w-msg').textContent='Couldn’t save.'}});
+if(!$('dlg').open)$('dlg').showModal()}
+
+/* ---------- confirm inside dialog ---------- */
+function confirmIn(elId,text,fn){const el=$(elId);if(!el)return;el.innerHTML=esc(text)+' <button class="danger" data-yes>Yes, delete</button> <button data-no>Cancel</button>';
+el.querySelector('[data-yes]').onclick=fn;el.querySelector('[data-no]').onclick=()=>el.textContent=''}
+
+/* ---------- events ---------- */
+document.addEventListener('click',async e=>{const t=e.target.closest('button,a');if(!t)return;const ds=t.dataset;
+if('fac' in ds){S.fac=ds.fac;render(cur());return}
+if(ds.pfac){S.pfac=ds.pfac;vPoints();return}
+if(ds.reprice){const l=S.lists.find(x=>x._id===ds.reprice);const cu=currentOf(l);if(!cu)return;const units=(l.units||[]).map((u,i)=>{const r=cu.rows[i];if(r.now==null)return u;const e=u.enh?findEnh(l.faction,u.enh):null;return {...u,pts:r.now,basePts:e?r.now-e.pts:(u.enh?u.basePts??r.now:r.now),enhPts:e?e.pts:(u.enhPts||0)}});
+try{await S.db.doc('lists/'+l._id).set({...strip(l),units,points:units.reduce((a,u)=>a+num(u.pts),0),pricedAt:cu.updated||'',previousPoints:listTotal(l),updatedAt:new Date().toISOString()})}catch(er){$('rpMsg').textContent='Couldn’t update.'}return}
+if(ds.open){openList(ds.open);return}
+if(ds.edit){editList(ds.edit);return}
+if('newlist' in ds){draft=newDraft(ds.newlist||S.fac);if(cur()!=='builder')location.hash='#builder';else vBuilder();return}
+if(ds.goto){S.fac=ds.f||'';location.hash='#'+ds.goto;return}
+if(t.id==='dlgX'){$('dlg').close();return}
+if(ds.dup){const l=S.lists.find(x=>x._id===ds.dup);const id=uid('list');try{await S.db.doc('lists/'+id).set({...strip(l),name:l.name+' (copy)',origin:'app',date:today(),updatedAt:new Date().toISOString()});openList(id)}catch(er){$('actMsg').textContent='Couldn’t duplicate.'}return}
+if(ds.copy){const l=S.lists.find(x=>x._id===ds.copy);try{await navigator.clipboard.writeText(listText(l));$('actMsg').textContent='Copied.'}catch(er){$('actMsg').textContent='Copy isn’t allowed here.'}return}
+if(ds.del){confirmIn('actMsg','Delete this list?',async()=>{try{await S.db.doc('lists/'+ds.del).delete();$('dlg').close()}catch(er){$('actMsg').textContent='Couldn’t delete.'}});return}
+if(ds.towish){const l=S.lists.find(x=>x._id===ds.towish);let n=0;
+for(const s of l.shopping||[]){if(S.wishlist.some(w=>!w.bought&&w.name===s.item&&w.faction===l.faction))continue;const id=uid('w');
+try{await S.db.doc('wishlist/'+id).set({faction:l.faction,name:s.item,qty:1,price:s.price??null,url:s.url||'',retailer:/elementgames/.test(s.url||'')?'Element Games':(s.url?hostOf(s.url):''),notes:'From list: '+l.name,bought:false,updatedAt:new Date().toISOString()});n++}catch(er){}}
+$('towishMsg').textContent=n?n+' kit'+(n===1?'':'s')+' added.':'Already on your wishlist.';return}
+if(t.id==='b-add'){draft.units.push({name:'',pts:'',enh:'',source:'',notes:''});$('b-units').insertAdjacentHTML('beforeend',unitRow(draft.units.at(-1),draft.units.length-1));$('b-units').lastElementChild.querySelector('input').focus();return}
+if(ds.rm!=null){draft.units.splice(+ds.rm,1);if(!draft.units.length)draft.units.push({name:'',pts:''});$('b-units').innerHTML=draft.units.map((u,i)=>unitRow(u,i)).join('');updTotal();return}
+if(t.id==='b-save'){saveDraft();return}
+if(t.id==='b-clear'){draft=newDraft();vBuilder();return}
+if(t.id==='m-new'){modelForm();return}
+if(ds.medit){modelForm(S.models.find(m=>m._id===ds.medit));return}
+if(ds.mdel){confirmIn('m-msg','Delete this entry?',async()=>{await S.db.doc('models/'+ds.mdel).delete();$('dlg').close()});return}
+if(t.id==='w-new'){wishForm();return}
+if(ds.wedit){wishForm(S.wishlist.find(w=>w._id===ds.wedit));return}
+if(ds.wdel){confirmIn('w-msg','Delete this kit?',async()=>{await S.db.doc('wishlist/'+ds.wdel).delete();$('dlg').close()});return}
+if(ds.wtoc){const w=S.wishlist.find(x=>x._id===ds.wtoc);try{await S.db.doc('models/'+uid('m')).set({faction:w.faction,name:w.name,qty:w.qty||1,pts:null,built:false,painted:false,notes:'',updatedAt:new Date().toISOString()});await S.db.doc('wishlist/'+w._id).set({...strip(w),bought:true,updatedAt:new Date().toISOString()});$('dlg').close()}catch(er){$('w-msg').textContent='Couldn’t move it.'}return}
+});
+document.addEventListener('change',async e=>{const t=e.target;
+if(t.dataset.mt){const m=S.models.find(x=>x._id===t.dataset.id);try{await S.db.doc('models/'+m._id).set({...strip(m),[t.dataset.mt]:t.checked,updatedAt:new Date().toISOString()})}catch(er){t.checked=!t.checked}return}
+if(t.dataset.wb){const w=S.wishlist.find(x=>x._id===t.dataset.wb);try{await S.db.doc('wishlist/'+w._id).set({...strip(w),bought:t.checked,updatedAt:new Date().toISOString()})}catch(er){t.checked=!t.checked}return}
+if(t.id==='b-fac'){readMeta();vBuilder();return}
+});
+document.addEventListener('input',e=>{const t=e.target;if(t.id==='p-q'){S.pq=t.value;pBody();return}if(!draft||!$('v-builder').contains(t))return;
+const row=t.closest('.unitrow');if(row&&t.dataset.k){const u=draft.units[+row.dataset.i];u[t.dataset.k]=t.value;
+if(t.dataset.k==='enh'){const e=findEnh(draft.faction,t.value);if(e){u.enhPts=e.pts;row.querySelector('[data-k=enhPts]').value=e.pts}}
+if(t.dataset.k==='name'){const s=suggestions(draft.faction).get(t.value);if(s){u.pts=s.pts;row.querySelector('[data-k=pts]').value=s.pts}
+if(!u.source&&ownedMatch(draft.faction,t.value)){u.source='Owned';row.querySelector('[data-k=source]').value='Owned'}}
+updTotal();return}
+if(t.id==='b-limit'){draft.limit=num(t.value)||2000;updTotal()}
+});
+$('dlg').addEventListener('close',()=>{});
+/* ---------- GitHub storage ---------- */
+const CFG_KEY='armyTrackerGitHub';
+function cfg(){let c={};try{c=JSON.parse(localStorage.getItem(CFG_KEY)||'{}')}catch(e){}
+const gh=/\.github\.io$/i.test(location.hostname);
+return {owner:c.owner||(gh?location.hostname.split('.')[0]:'Xenollagy'),repo:c.repo||(gh?(location.pathname.split('/')[1]||'warhammer-army-tracker'):'warhammer-army-tracker'),branch:c.branch||'main',token:c.token||''}}
+function saveCfg(c){try{localStorage.setItem(CFG_KEY,JSON.stringify(c));return true}catch(e){return false}}
+const b64e=s=>{const b=new TextEncoder().encode(s);let o='';for(let i=0;i<b.length;i+=0x8000)o+=String.fromCharCode.apply(null,b.subarray(i,i+0x8000));return btoa(o)};
+const b64d=s=>new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\s/g,'')),c=>c.charCodeAt(0)));
+const SHA={};
+async function ghGet(path){const c=cfg();
+if(c.token){const r=await fetch('https://api.github.com/repos/'+encodeURIComponent(c.owner)+'/'+encodeURIComponent(c.repo)+'/contents/'+path+'?ref='+encodeURIComponent(c.branch),{headers:{Authorization:'Bearer '+c.token,Accept:'application/vnd.github+json'},cache:'no-store'});
+if(r.status===404)return null;if(!r.ok)throw new Error('GitHub said '+r.status);const j=await r.json();SHA[path]=j.sha;return JSON.parse(b64d(j.content))}
+const r=await fetch(path+'?t='+Date.now(),{cache:'no-store'});if(r.status===404)return null;if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}
+async function ghPut(path,data,msg){const c=cfg();if(!c.token)throw new Error('Connect GitHub in Settings to save changes.');
+const body={message:msg,content:b64e(JSON.stringify(data,null,1)+'\n'),branch:c.branch};if(SHA[path])body.sha=SHA[path];
+const r=await fetch('https://api.github.com/repos/'+encodeURIComponent(c.owner)+'/'+encodeURIComponent(c.repo)+'/contents/'+path,{method:'PUT',headers:{Authorization:'Bearer '+c.token,Accept:'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify(body)});
+if(r.status===409||r.status===422){const e=new Error('conflict');e.conflict=true;throw e}
+if(!r.ok)throw new Error('GitHub said '+r.status);const j=await r.json();SHA[path]=j.content.sha}
+const COLS=['lists','models','wishlist'];
+const fromFile=a=>(Array.isArray(a)?a:[]).map(o=>{const c={...o};c._id=String(c.id||uid('x'));delete c.id;return c});
+const toFile=a=>a.map(o=>{const c={...o};c.id=c._id;delete c._id;return c});
+const Q={};
+async function mutate(col,fn,label){Q[col]=(Q[col]||Promise.resolve()).then(async()=>{
+for(let attempt=0;attempt<3;attempt++){
+try{const fresh=await ghGet('data/'+col+'.json');const arr=fromFile(fresh);fn(arr);await ghPut('data/'+col+'.json',toFile(arr),label);S[col]=arr;rerender();return}
+catch(e){if(!e.conflict||attempt===2)throw e}}});return Q[col]}
+const DB={doc(path){const [col,id]=path.split('/');return {
+set:o=>mutate(col,a=>{const c={...o,_id:id};const i=a.findIndex(x=>x._id===id);if(i>=0)a[i]=c;else a.push(c)},(id.startsWith('m-')||col==='models'?'Collection: ':col==='wishlist'?'Wishlist: ':'List: ')+(o.name||id)),
+delete:()=>mutate(col,a=>{const i=a.findIndex(x=>x._id===id);if(i>=0)a.splice(i,1)},'Delete '+col.replace(/s$/,'')+' '+id)}}};
+async function loadAll(){const st=$('status');st.textContent='Loading…';st.classList.remove('warn');
+try{const res=await Promise.all(COLS.map(c=>ghGet('data/'+c+'.json')));COLS.forEach((c,i)=>S[c]=fromFile(res[i]));
+const idx=await ghGet('data/points/index.json');const slugs=Array.isArray(idx)?idx:[];
+S.points=(await Promise.all(slugs.map(s=>ghGet('data/points/'+String(s).replace(/[^a-z0-9-]/g,'')+'.json').catch(()=>null)))).filter(Boolean);
+S.db=cfg().token?DB:null;
+st.innerHTML=cfg().token?'':'Read-only on this device. <a href="#settings">Connect GitHub</a> to add and edit.';
+rerender()}catch(e){st.textContent='Couldn’t load your data: '+(e.message||e)+'. Check Settings.';st.classList.add('warn')}}
+
+/* ---------- settings ---------- */
+function vSettings(){const c=cfg();
+$('v-settings').innerHTML='<div class="sec"><h2>Settings</h2></div><div class="card" style="max-width:760px">'+
+'<p>Your data is saved as files in your GitHub repo, so every device sees the same armies, lists and wishlist. To make changes on this device, paste a GitHub access token below. It is stored only in this browser.</p>'+
+'<ol><li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → new fine-grained token</a>.</li><li>Name it “Army tracker”, set an expiry, and under <b>Repository access</b> choose <b>Only select repositories</b> → <b>'+esc(c.repo)+'</b>.</li><li>Under <b>Permissions → Repository permissions</b>, set <b>Contents</b> to <b>Read and write</b>.</li><li>Generate it, copy it, and paste it here.</li></ol>'+
+'<form id="s-form" class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))">'+
+'<div><label for="s-owner">GitHub user</label><input id="s-owner" value="'+esc(c.owner)+'"></div>'+
+'<div><label for="s-repo">Repository</label><input id="s-repo" value="'+esc(c.repo)+'"></div>'+
+'<div><label for="s-branch">Branch</label><input id="s-branch" value="'+esc(c.branch)+'"></div>'+
+'<div style="grid-column:1/-1"><label for="s-token">Access token</label><input id="s-token" type="password" autocomplete="off" placeholder="'+(c.token?'Saved on this device (paste a new one to replace)':'github_pat_…')+'"></div>'+
+'<div class="row" style="grid-column:1/-1"><button class="pri" type="submit">Save and connect</button>'+(c.token?'<button type="button" id="s-forget">Forget token on this device</button>':'')+'<span id="s-msg" class="mute"></span></div></form></div>';
+$('s-form').addEventListener('submit',async e=>{e.preventDefault();const n={owner:$('s-owner').value.trim(),repo:$('s-repo').value.trim(),branch:$('s-branch').value.trim()||'main',token:$('s-token').value.trim()||cfg().token};
+const m=$('s-msg');m.textContent='Checking…';
+try{if(n.token){const r=await fetch('https://api.github.com/repos/'+encodeURIComponent(n.owner)+'/'+encodeURIComponent(n.repo),{headers:{Authorization:'Bearer '+n.token,Accept:'application/vnd.github+json'}});
+if(!r.ok)throw new Error(r.status===401?'that token wasn’t accepted':r.status===404?'repo not found, or the token can’t see it':'GitHub said '+r.status);
+const j=await r.json();if(!j.permissions||!j.permissions.push)throw new Error('the token can read but not write: set Contents to Read and write')}
+if(!saveCfg(n))throw new Error('this browser won’t store settings');m.textContent='Connected.';loadAll()}catch(err){m.textContent='Not connected: '+err.message}});
+const f=$('s-forget');if(f)f.addEventListener('click',()=>{const c2=cfg();c2.token='';saveCfg(c2);vSettings();loadAll()})}
+
+route();loadAll();
+addEventListener('focus',()=>{if(!document.querySelector('#v-builder:not([hidden])')&&!$('dlg').open)loadAll()});
+}
+</script>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})</script>
+</body>
+</html>

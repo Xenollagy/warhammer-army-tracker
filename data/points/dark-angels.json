@@ -1,0 +1,229 @@
+{
+ "faction": "Dark Angels",
+ "updated": "2026-12-09",
+ "source": "Warmind (warmind.online), Munitorum Field Manual points",
+ "url": "https://warmind.online/factions/dark-angels",
+ "units": [
+  {
+   "name": "Asmodai",
+   "sizes": [
+    [
+     1,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Azrael",
+   "sizes": [
+    [
+     1,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Belial",
+   "sizes": [
+    [
+     1,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Ezekiel",
+   "sizes": [
+    [
+     1,
+     110
+    ]
+   ]
+  },
+  {
+   "name": "Lazarus",
+   "sizes": [
+    [
+     1,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Lion El'Jonson",
+   "sizes": [
+    [
+     1,
+     385
+    ]
+   ]
+  },
+  {
+   "name": "Sammael",
+   "sizes": [
+    [
+     1,
+     120
+    ]
+   ]
+  },
+  {
+   "name": "Deathwing Strikemaster (Legends)",
+   "sizes": [
+    [
+     1,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Ravenwing Talonmaster (Legends)",
+   "sizes": [
+    [
+     1,
+     105
+    ]
+   ]
+  },
+  {
+   "name": "Deathwing Command Squad (Legends)",
+   "sizes": [
+    [
+     5,
+     200
+    ],
+    [
+     10,
+     400
+    ]
+   ]
+  },
+  {
+   "name": "Deathwing Knights",
+   "sizes": [
+    [
+     5,
+     255
+    ]
+   ]
+  },
+  {
+   "name": "Deathwing Terminator Squad",
+   "sizes": [
+    [
+     5,
+     190
+    ],
+    [
+     10,
+     400
+    ]
+   ]
+  },
+  {
+   "name": "Inner Circle Companions",
+   "sizes": [
+    [
+     3,
+     90
+    ],
+    [
+     6,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Ravenwing Black Knights",
+   "sizes": [
+    [
+     3,
+     85
+    ],
+    [
+     6,
+     170
+    ]
+   ]
+  },
+  {
+   "name": "Ravenwing Command Squad",
+   "sizes": [
+    [
+     3,
+     135
+    ]
+   ]
+  },
+  {
+   "name": "Land Speeder Vengeance",
+   "sizes": [
+    [
+     1,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Nephilim Jetfighter",
+   "sizes": [
+    [
+     1,
+     210
+    ]
+   ]
+  },
+  {
+   "name": "Ravenwing Dark Talon",
+   "sizes": [
+    [
+     1,
+     190
+    ]
+   ]
+  },
+  {
+   "name": "Ravenwing Darkshroud",
+   "sizes": [
+    [
+     1,
+     110
+    ]
+   ]
+  }
+ ],
+ "enhancements": [
+  {
+   "name": "Ancient Weapons",
+   "detachment": "Wrath of the Rock",
+   "pts": 20
+  },
+  {
+   "name": "Deathwing Assault",
+   "detachment": "Wrath of the Rock",
+   "pts": 15
+  },
+  {
+   "name": "Lord of the Ravenwing",
+   "detachment": "Wrath of the Rock",
+   "pts": 15
+  },
+  {
+   "name": "Tempered in Battle (Aura)",
+   "detachment": "Wrath of the Rock",
+   "pts": 10
+  },
+  {
+   "name": "Champion of the Deathwing",
+   "detachment": "Inner Circle Task Force",
+   "pts": 20
+  },
+  {
+   "name": "Singular Will",
+   "detachment": "Inner Circle Task Force",
+   "pts": 20
+  }
+ ],
+ "fetchedAt": "2026-12-20",
+ "includesSpaceMarines": true
+}

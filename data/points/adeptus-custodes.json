@@ -1,0 +1,498 @@
+{
+ "faction": "Adeptus Custodes",
+ "updated": "2026-12-09",
+ "source": "Warmind (warmind.online), Munitorum Field Manual points",
+ "url": "https://warmind.online/factions/adeptus-custodes",
+ "units": [
+  {
+   "name": "Aleya (Legends)",
+   "sizes": [
+    [
+     1,
+     55
+    ]
+   ]
+  },
+  {
+   "name": "Trajann Valoris",
+   "sizes": [
+    [
+     1,
+     280
+    ]
+   ]
+  },
+  {
+   "name": "Valerian (Legends)",
+   "sizes": [
+    [
+     1,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Blade Champion",
+   "sizes": [
+    [
+     1,
+     165
+    ]
+   ]
+  },
+  {
+   "name": "Knight-Centura",
+   "sizes": [
+    [
+     1,
+     55
+    ]
+   ]
+  },
+  {
+   "name": "Shield-Captain",
+   "sizes": [
+    [
+     1,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Shield-Captain in Allarus Terminator Armour",
+   "sizes": [
+    [
+     1,
+     175
+    ]
+   ]
+  },
+  {
+   "name": "Shield-Captain on Dawneagle Jetbike",
+   "sizes": [
+    [
+     1,
+     205
+    ]
+   ]
+  },
+  {
+   "name": "Custodian Guard Sodality",
+   "sizes": [
+    [
+     3,
+     230
+    ]
+   ]
+  },
+  {
+   "name": "Sentinel Guard Sodality",
+   "sizes": [
+    [
+     3,
+     230
+    ]
+   ]
+  },
+  {
+   "name": "Allarus Custodians",
+   "sizes": [
+    [
+     2,
+     180
+    ],
+    [
+     3,
+     270
+    ]
+   ]
+  },
+  {
+   "name": "Aquilon Terminators with Solarite Power Gauntlets",
+   "sizes": [
+    [
+     3,
+     270
+    ]
+   ]
+  },
+  {
+   "name": "Aquilon Terminators with Solarite Power Talons",
+   "sizes": [
+    [
+     3,
+     260
+    ]
+   ]
+  },
+  {
+   "name": "Custodian Guard Sodality with Adrasite Spears (Legends)",
+   "sizes": [
+    [
+     3,
+     200
+    ]
+   ]
+  },
+  {
+   "name": "Custodian Guard Sodality with Pyrithite Spears (Legends)",
+   "sizes": [
+    [
+     3,
+     215
+    ]
+   ]
+  },
+  {
+   "name": "Custodian Wardens",
+   "sizes": [
+    [
+     2,
+     190
+    ],
+    [
+     3,
+     285
+    ]
+   ]
+  },
+  {
+   "name": "Prosecutor Squad",
+   "sizes": [
+    [
+     4,
+     45
+    ],
+    [
+     5,
+     50
+    ],
+    [
+     9,
+     80
+    ],
+    [
+     10,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Sagittarum Custodians Sodality (Legends)",
+   "sizes": [
+    [
+     3,
+     185
+    ]
+   ]
+  },
+  {
+   "name": "Venatari with Kinetic Destroyers",
+   "sizes": [
+    [
+     3,
+     230
+    ]
+   ]
+  },
+  {
+   "name": "Venatari with Verutum Lances",
+   "sizes": [
+    [
+     3,
+     270
+    ]
+   ]
+  },
+  {
+   "name": "Vigilator Squad",
+   "sizes": [
+    [
+     4,
+     50
+    ],
+    [
+     5,
+     55
+    ],
+    [
+     9,
+     90
+    ],
+    [
+     10,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Witchseeker Squad",
+   "sizes": [
+    [
+     4,
+     55
+    ],
+    [
+     5,
+     60
+    ],
+    [
+     9,
+     100
+    ],
+    [
+     10,
+     110
+    ]
+   ]
+  },
+  {
+   "name": "Gyrfalcon Jetbike Sodality",
+   "sizes": [
+    [
+     2,
+     250
+    ]
+   ]
+  },
+  {
+   "name": "Vertus Praetors",
+   "sizes": [
+    [
+     2,
+     220
+    ],
+    [
+     3,
+     330
+    ]
+   ]
+  },
+  {
+   "name": "Ares Gunship",
+   "sizes": [
+    [
+     1,
+     580
+    ]
+   ]
+  },
+  {
+   "name": "Caladius Annihilator Grav-tank",
+   "sizes": [
+    [
+     1,
+     250
+    ]
+   ]
+  },
+  {
+   "name": "Caladius Grav-tank",
+   "sizes": [
+    [
+     1,
+     230
+    ]
+   ]
+  },
+  {
+   "name": "Contemptor-Achillus Dreadnought",
+   "sizes": [
+    [
+     1,
+     230
+    ]
+   ]
+  },
+  {
+   "name": "Contemptor-Galatus Dreadnought",
+   "sizes": [
+    [
+     1,
+     230
+    ]
+   ]
+  },
+  {
+   "name": "Coronus Grav-carrier",
+   "sizes": [
+    [
+     1,
+     210
+    ]
+   ]
+  },
+  {
+   "name": "Orion Assault Dropship",
+   "sizes": [
+    [
+     1,
+     690
+    ]
+   ]
+  },
+  {
+   "name": "Pallas Grav-attack",
+   "sizes": [
+    [
+     1,
+     125
+    ]
+   ]
+  },
+  {
+   "name": "Telemon Heavy Dreadnought",
+   "sizes": [
+    [
+     1,
+     290
+    ]
+   ]
+  },
+  {
+   "name": "Venerable Contemptor Dreadnought (Legends)",
+   "sizes": [
+    [
+     1,
+     220
+    ]
+   ]
+  },
+  {
+   "name": "Venerable Land Raider (Legends)",
+   "sizes": [
+    [
+     1,
+     230
+    ]
+   ]
+  },
+  {
+   "name": "Anathema Psykana Rhino",
+   "sizes": [
+    [
+     1,
+     70
+    ]
+   ]
+  }
+ ],
+ "enhancements": [
+  {
+   "name": "Bane of Abominations",
+   "detachment": "Guardians of the Throne",
+   "pts": 20
+  },
+  {
+   "name": "Emperor's Light",
+   "detachment": "Guardians of the Throne",
+   "pts": 15
+  },
+  {
+   "name": "Castellan's Mark",
+   "detachment": "Guardians of the Throne",
+   "pts": 25
+  },
+  {
+   "name": "Eagle's Eye",
+   "detachment": "Guardians of the Throne",
+   "pts": 30
+  },
+  {
+   "name": "Pareldor's Caducatrix",
+   "detachment": "Aquilan Shield",
+   "pts": 30
+  },
+  {
+   "name": "Not a Shell Wasted",
+   "detachment": "Aquilan Shield",
+   "pts": 10
+  },
+  {
+   "name": "Auric Exemplar",
+   "detachment": "Dread Host",
+   "pts": 15
+  },
+  {
+   "name": "Flawless Bladework",
+   "detachment": "Dread Host",
+   "pts": 15
+  },
+  {
+   "name": "Auriferous Orb",
+   "detachment": "Emissaries Imperatus",
+   "pts": 20
+  },
+  {
+   "name": "Edge of the Blade",
+   "detachment": "Emissaries Imperatus",
+   "pts": 15
+  },
+  {
+   "name": "Radiant Mantle",
+   "detachment": "Emperor's Chosen",
+   "pts": 40
+  },
+  {
+   "name": "From the Hall of Armouries",
+   "detachment": "Emperor's Chosen",
+   "pts": 15
+  },
+  {
+   "name": "Genalchemic Warding",
+   "detachment": "Shadowkeepers",
+   "pts": 30
+  },
+  {
+   "name": "Unstoppable Destroyer",
+   "detachment": "Shadowkeepers",
+   "pts": 25
+  },
+  {
+   "name": "Sally Forth",
+   "detachment": "Solar Watch",
+   "pts": 30
+  },
+  {
+   "name": "Shroud of the Hidden Blade",
+   "detachment": "Auric Champions",
+   "pts": 20
+  },
+  {
+   "name": "Inspirational Exemplar",
+   "detachment": "Auric Champions",
+   "pts": 10
+  },
+  {
+   "name": "Superior Creation",
+   "detachment": "Auric Champions",
+   "pts": 35
+  },
+  {
+   "name": "Arae-Shrike",
+   "detachment": "Honoured Companions",
+   "pts": 20
+  },
+  {
+   "name": "Lightning Descent",
+   "detachment": "Lions of the Emperor",
+   "pts": 20
+  },
+  {
+   "name": "Leonine Ferocity",
+   "detachment": "Lions of the Emperor",
+   "pts": 20
+  },
+  {
+   "name": "Oblivion Knight",
+   "detachment": "Null Maiden Vigil",
+   "pts": 15
+  },
+  {
+   "name": "Huntress' Eye",
+   "detachment": "Null Maiden Vigil",
+   "pts": 10
+  }
+ ],
+ "fetchedAt": "2026-12-20"
+}

@@ -1,0 +1,310 @@
+{
+ "faction": "Blood Angels",
+ "updated": "2026-12-09",
+ "source": "Warmind (warmind.online), Munitorum Field Manual points",
+ "url": "https://warmind.online/factions/blood-angels",
+ "units": [
+  {
+   "name": "Astorath",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Brother Corbulo (Legends)",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Captain Tycho (Legends)",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Chief Librarian Mephiston",
+   "sizes": [
+    [
+     1,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Commander Dante",
+   "sizes": [
+    [
+     1,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Gabriel Seth (Legends)",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Lemartes",
+   "sizes": [
+    [
+     1,
+     110
+    ]
+   ]
+  },
+  {
+   "name": "The Sanguinor",
+   "sizes": [
+    [
+     1,
+     110
+    ]
+   ]
+  },
+  {
+   "name": "Tycho the Lost (Legends)",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Blood Angels Captain",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Blood Angels Chaplain with Jump Pack",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Death Company Captain",
+   "sizes": [
+    [
+     1,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Death Company Captain with Jump Pack",
+   "sizes": [
+    [
+     1,
+     85
+    ]
+   ]
+  },
+  {
+   "name": "Sanguinary Priest",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Sanguinary Priest with Jump Pack (Legends)",
+   "sizes": [
+    [
+     1,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Death Company Marines",
+   "sizes": [
+    [
+     5,
+     90
+    ],
+    [
+     10,
+     170
+    ]
+   ]
+  },
+  {
+   "name": "Death Company Marines with Bolt Rifles (Legends)",
+   "sizes": [
+    [
+     5,
+     80
+    ],
+    [
+     10,
+     155
+    ]
+   ]
+  },
+  {
+   "name": "Death Company Marines with Boltguns (Legends)",
+   "sizes": [
+    [
+     5,
+     125
+    ],
+    [
+     10,
+     250
+    ]
+   ]
+  },
+  {
+   "name": "Death Company Marines with Boltguns and Jump Packs (Legends)",
+   "sizes": [
+    [
+     5,
+     140
+    ],
+    [
+     10,
+     280
+    ]
+   ]
+  },
+  {
+   "name": "Death Company Marines with Jump Packs",
+   "sizes": [
+    [
+     5,
+     120
+    ],
+    [
+     10,
+     240
+    ]
+   ]
+  },
+  {
+   "name": "Sanguinary Guard",
+   "sizes": [
+    [
+     3,
+     135
+    ],
+    [
+     6,
+     290
+    ]
+   ]
+  },
+  {
+   "name": "Baal Predator",
+   "sizes": [
+    [
+     1,
+     145
+    ]
+   ]
+  },
+  {
+   "name": "Death Company Dreadnought",
+   "sizes": [
+    [
+     1,
+     165
+    ]
+   ]
+  },
+  {
+   "name": "Death Company Dreadnought with Magna-Grapple (Legends)",
+   "sizes": [
+    [
+     1,
+     145
+    ]
+   ]
+  },
+  {
+   "name": "Furioso Dreadnought (Legends)",
+   "sizes": [
+    [
+     1,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Librarian Dreadnought (Legends)",
+   "sizes": [
+    [
+     1,
+     170
+    ]
+   ]
+  }
+ ],
+ "enhancements": [
+  {
+   "name": "Blazing Icon",
+   "detachment": "Angelic Inheritors",
+   "pts": 20
+  },
+  {
+   "name": "Ordained Sacrifice",
+   "detachment": "Angelic Inheritors",
+   "pts": 25
+  },
+  {
+   "name": "Prescient Flash",
+   "detachment": "Angelic Inheritors",
+   "pts": 25
+  },
+  {
+   "name": "Unto Death",
+   "detachment": "Angelic Inheritors",
+   "pts": 15
+  },
+  {
+   "name": "Angelic Executioner",
+   "detachment": "Encarmine Speartip",
+   "pts": 20
+  },
+  {
+   "name": "Shadow of Abomination",
+   "detachment": "Encarmine Speartip",
+   "pts": 15
+  },
+  {
+   "name": "Instinctive Interception",
+   "detachment": "Wrath of the Doomed",
+   "pts": 10
+  },
+  {
+   "name": "On the Archtraitor's Bridge",
+   "detachment": "Wrath of the Doomed",
+   "pts": 20
+  }
+ ],
+ "fetchedAt": "2026-12-20",
+ "includesSpaceMarines": true
+}

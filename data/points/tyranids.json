@@ -1,0 +1,757 @@
+{
+ "faction": "Tyranids",
+ "updated": "2026-12-09",
+ "source": "Warmind (warmind.online), Munitorum Field Manual points",
+ "url": "https://warmind.online/factions/tyranids",
+ "units": [
+  {
+   "name": "Deathleaper",
+   "sizes": [
+    [
+     1,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Old One Eye",
+   "sizes": [
+    [
+     1,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "The Red Terror",
+   "sizes": [
+    [
+     1,
+     120
+    ]
+   ]
+  },
+  {
+   "name": "The Swarmlord",
+   "sizes": [
+    [
+     1,
+     210
+    ]
+   ]
+  },
+  {
+   "name": "Broodlord",
+   "sizes": [
+    [
+     1,
+     85
+    ]
+   ]
+  },
+  {
+   "name": "Hive Tyrant",
+   "sizes": [
+    [
+     1,
+     195
+    ]
+   ]
+  },
+  {
+   "name": "Hyperadapted Raveners",
+   "sizes": [
+    [
+     5,
+     165
+    ]
+   ]
+  },
+  {
+   "name": "Malanthrope (Legends)",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Neurotyrant",
+   "sizes": [
+    [
+     1,
+     120
+    ]
+   ]
+  },
+  {
+   "name": "Parasite of Mortrex",
+   "sizes": [
+    [
+     1,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Tervigon",
+   "sizes": [
+    [
+     1,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Tyranid Prime with Lash Whip",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Winged Hive Tyrant",
+   "sizes": [
+    [
+     1,
+     185
+    ]
+   ]
+  },
+  {
+   "name": "Winged Tyranid Prime",
+   "sizes": [
+    [
+     1,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Gargoyles",
+   "sizes": [
+    [
+     10,
+     75
+    ],
+    [
+     20,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Hormagaunts",
+   "sizes": [
+    [
+     10,
+     70
+    ],
+    [
+     20,
+     120
+    ]
+   ]
+  },
+  {
+   "name": "Termagants",
+   "sizes": [
+    [
+     10,
+     55
+    ],
+    [
+     20,
+     110
+    ]
+   ]
+  },
+  {
+   "name": "Barbgaunts",
+   "sizes": [
+    [
+     5,
+     50
+    ],
+    [
+     10,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Biovores",
+   "sizes": [
+    [
+     1,
+     60
+    ],
+    [
+     2,
+     100
+    ],
+    [
+     3,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Genestealers",
+   "sizes": [
+    [
+     5,
+     80
+    ],
+    [
+     10,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Hive Guard",
+   "sizes": [
+    [
+     3,
+     80
+    ],
+    [
+     6,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Lictor",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Neurogaunts",
+   "sizes": [
+    [
+     11,
+     45
+    ],
+    [
+     22,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Neurolictor",
+   "sizes": [
+    [
+     1,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Pyrovores",
+   "sizes": [
+    [
+     1,
+     40
+    ],
+    [
+     2,
+     70
+    ],
+    [
+     3,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Raveners",
+   "sizes": [
+    [
+     5,
+     125
+    ]
+   ]
+  },
+  {
+   "name": "Tyranid Warriors with Melee Bio-Weapons",
+   "sizes": [
+    [
+     3,
+     75
+    ],
+    [
+     6,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Tyranid Warriors with Ranged Bio-Weapons",
+   "sizes": [
+    [
+     3,
+     60
+    ],
+    [
+     6,
+     120
+    ]
+   ]
+  },
+  {
+   "name": "Tyrant Guard",
+   "sizes": [
+    [
+     3,
+     80
+    ],
+    [
+     6,
+     170
+    ]
+   ]
+  },
+  {
+   "name": "Venomthropes",
+   "sizes": [
+    [
+     3,
+     85
+    ],
+    [
+     6,
+     140
+    ]
+   ]
+  },
+  {
+   "name": "Von Ryan's Leapers",
+   "sizes": [
+    [
+     3,
+     55
+    ],
+    [
+     6,
+     105
+    ]
+   ]
+  },
+  {
+   "name": "Zoanthropes",
+   "sizes": [
+    [
+     3,
+     90
+    ],
+    [
+     6,
+     190
+    ]
+   ]
+  },
+  {
+   "name": "Mucolid Spores",
+   "sizes": [
+    [
+     1,
+     30
+    ],
+    [
+     2,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Spore Mines",
+   "sizes": [
+    [
+     3,
+     55
+    ],
+    [
+     6,
+     110
+    ]
+   ]
+  },
+  {
+   "name": "Barbed Hierodule (Legends)",
+   "sizes": [
+    [
+     1,
+     340
+    ]
+   ]
+  },
+  {
+   "name": "Carnifexes",
+   "sizes": [
+    [
+     1,
+     90
+    ],
+    [
+     2,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Dimachaeron (Legends)",
+   "sizes": [
+    [
+     1,
+     200
+    ]
+   ]
+  },
+  {
+   "name": "Exocrine",
+   "sizes": [
+    [
+     1,
+     145
+    ]
+   ]
+  },
+  {
+   "name": "Harpy",
+   "sizes": [
+    [
+     1,
+     175
+    ]
+   ]
+  },
+  {
+   "name": "Harridan",
+   "sizes": [
+    [
+     1,
+     610
+    ]
+   ]
+  },
+  {
+   "name": "Haruspex",
+   "sizes": [
+    [
+     1,
+     125
+    ]
+   ]
+  },
+  {
+   "name": "Hierophant",
+   "sizes": [
+    [
+     1,
+     810
+    ]
+   ]
+  },
+  {
+   "name": "Hive Crone",
+   "sizes": [
+    [
+     1,
+     170
+    ]
+   ]
+  },
+  {
+   "name": "Maleceptor",
+   "sizes": [
+    [
+     1,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Mawloc",
+   "sizes": [
+    [
+     1,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Norn Assimilator",
+   "sizes": [
+    [
+     1,
+     250
+    ]
+   ]
+  },
+  {
+   "name": "Norn Emissary",
+   "sizes": [
+    [
+     1,
+     250
+    ]
+   ]
+  },
+  {
+   "name": "Psychophage",
+   "sizes": [
+    [
+     1,
+     110
+    ]
+   ]
+  },
+  {
+   "name": "Screamer-Killer",
+   "sizes": [
+    [
+     1,
+     125
+    ]
+   ]
+  },
+  {
+   "name": "Scythed Hierodule (Legends)",
+   "sizes": [
+    [
+     1,
+     330
+    ]
+   ]
+  },
+  {
+   "name": "Sporocyst",
+   "sizes": [
+    [
+     1,
+     145
+    ]
+   ]
+  },
+  {
+   "name": "Toxicrene",
+   "sizes": [
+    [
+     1,
+     120
+    ]
+   ]
+  },
+  {
+   "name": "Trygon",
+   "sizes": [
+    [
+     1,
+     135
+    ]
+   ]
+  },
+  {
+   "name": "Tyrannofex",
+   "sizes": [
+    [
+     1,
+     170
+    ]
+   ]
+  },
+  {
+   "name": "Ripper Swarms",
+   "sizes": [
+    [
+     1,
+     30
+    ],
+    [
+     2,
+     40
+    ],
+    [
+     3,
+     50
+    ]
+   ]
+  },
+  {
+   "name": "Sky-Slasher Swarms (Legends)",
+   "sizes": [
+    [
+     3,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Tyrannocyte",
+   "sizes": [
+    [
+     1,
+     80
+    ]
+   ]
+  }
+ ],
+ "enhancements": [
+  {
+   "name": "Biophagic Flow",
+   "detachment": "Assimilation Swarm",
+   "pts": 10
+  },
+  {
+   "name": "Instinctive Defence",
+   "detachment": "Assimilation Swarm",
+   "pts": 15
+  },
+  {
+   "name": "Parasitic Biomorphology",
+   "detachment": "Assimilation Swarm",
+   "pts": 25
+  },
+  {
+   "name": "Regenerating Monstrosity",
+   "detachment": "Assimilation Swarm",
+   "pts": 20
+  },
+  {
+   "name": "Enraged Reserves",
+   "detachment": "Crusher Stampede",
+   "pts": 20
+  },
+  {
+   "name": "Monstrous Nemesis",
+   "detachment": "Crusher Stampede",
+   "pts": 25
+  },
+  {
+   "name": "Ominous Presence",
+   "detachment": "Crusher Stampede",
+   "pts": 15
+  },
+  {
+   "name": "Adaptive Biology",
+   "detachment": "Invasion Fleet",
+   "pts": 25
+  },
+  {
+   "name": "Alien Cunning",
+   "detachment": "Invasion Fleet",
+   "pts": 30
+  },
+  {
+   "name": "Perfectly Adapted",
+   "detachment": "Invasion Fleet",
+   "pts": 15
+  },
+  {
+   "name": "Synaptic Linchpin",
+   "detachment": "Invasion Fleet",
+   "pts": 20
+  },
+  {
+   "name": "Synaptic Strategy",
+   "detachment": "Subterranean Assault",
+   "pts": 15
+  },
+  {
+   "name": "Tremor Senses",
+   "detachment": "Subterranean Assault",
+   "pts": 20
+  },
+  {
+   "name": "Trygon Prime",
+   "detachment": "Subterranean Assault",
+   "pts": 20
+  },
+  {
+   "name": "Vanguard Intellect",
+   "detachment": "Subterranean Assault",
+   "pts": 15
+  },
+  {
+   "name": "Power of the Hive Mind",
+   "detachment": "Synaptic Nexus",
+   "pts": 10
+  },
+  {
+   "name": "Psychostatic Disruption (Aura)",
+   "detachment": "Synaptic Nexus",
+   "pts": 30
+  },
+  {
+   "name": "Synaptic Control",
+   "detachment": "Synaptic Nexus",
+   "pts": 20
+  },
+  {
+   "name": "The Dirgeheart of Kharis",
+   "detachment": "Synaptic Nexus",
+   "pts": 15
+  },
+  {
+   "name": "Adrenalised Onslaught",
+   "detachment": "Unending Swarm",
+   "pts": 15
+  },
+  {
+   "name": "Naturalised Camouflage",
+   "detachment": "Unending Swarm",
+   "pts": 30
+  },
+  {
+   "name": "Piercing Talons",
+   "detachment": "Unending Swarm",
+   "pts": 25
+  },
+  {
+   "name": "Relentless Hunger",
+   "detachment": "Unending Swarm",
+   "pts": 20
+  },
+  {
+   "name": "Chameleonic",
+   "detachment": "Vanguard Onslaught",
+   "pts": 15
+  },
+  {
+   "name": "Hunting Grounds",
+   "detachment": "Vanguard Onslaught",
+   "pts": 30
+  },
+  {
+   "name": "Neuronode",
+   "detachment": "Vanguard Onslaught",
+   "pts": 20
+  },
+  {
+   "name": "Stalker",
+   "detachment": "Vanguard Onslaught",
+   "pts": 10
+  },
+  {
+   "name": "Elevated Might",
+   "detachment": "Warrior Bioform Onslaught",
+   "pts": 30
+  },
+  {
+   "name": "Ocular Adaptation",
+   "detachment": "Warrior Bioform Onslaught",
+   "pts": 20
+  }
+ ],
+ "fetchedAt": "2026-12-20"
+}

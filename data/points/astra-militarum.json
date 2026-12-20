@@ -1,0 +1,908 @@
+{
+ "faction": "Astra Militarum",
+ "updated": "2026-12-09",
+ "source": "Warmind (warmind.online), Munitorum Field Manual points",
+ "url": "https://warmind.online/factions/astra-militarum",
+ "units": [
+  {
+   "name": "'Iron Hand' Straken (Legends)",
+   "sizes": [
+    [
+     1,
+     55
+    ]
+   ]
+  },
+  {
+   "name": "Ciaphas Cain (Legends)",
+   "sizes": [
+    [
+     1,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Commissar Graves",
+   "sizes": [
+    [
+     1,
+     125
+    ]
+   ]
+  },
+  {
+   "name": "Commissar Graves on Foot",
+   "sizes": [
+    [
+     1,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Commissar Yarrick",
+   "sizes": [
+    [
+     1,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Gaunt's Ghosts",
+   "sizes": [
+    [
+     6,
+     95
+    ]
+   ]
+  },
+  {
+   "name": "Hell's Last (Legends)",
+   "sizes": [
+    [
+     5,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Lord Marshal Dreir",
+   "sizes": [
+    [
+     1,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Lord Solar Leontus",
+   "sizes": [
+    [
+     1,
+     120
+    ]
+   ]
+  },
+  {
+   "name": "Nork Deddog",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Sly Marbo",
+   "sizes": [
+    [
+     1,
+     55
+    ]
+   ]
+  },
+  {
+   "name": "Ursula Creed",
+   "sizes": [
+    [
+     1,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Cadian Castellan",
+   "sizes": [
+    [
+     1,
+     55
+    ]
+   ]
+  },
+  {
+   "name": "Cadian Command Squad",
+   "sizes": [
+    [
+     5,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Catachan Command Squad",
+   "sizes": [
+    [
+     5,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Commissar",
+   "sizes": [
+    [
+     1,
+     30
+    ]
+   ]
+  },
+  {
+   "name": "Krieg Command Squad",
+   "sizes": [
+    [
+     6,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Leman Russ Commander",
+   "sizes": [
+    [
+     1,
+     180
+    ]
+   ]
+  },
+  {
+   "name": "Militarum Tempestus Command Squad",
+   "sizes": [
+    [
+     5,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Ministorum Priest",
+   "sizes": [
+    [
+     1,
+     35
+    ]
+   ]
+  },
+  {
+   "name": "Ogryn Bodyguard",
+   "sizes": [
+    [
+     1,
+     40
+    ]
+   ]
+  },
+  {
+   "name": "Primaris Psyker",
+   "sizes": [
+    [
+     1,
+     60
+    ]
+   ]
+  },
+  {
+   "name": "Rogal Dorn Commander",
+   "sizes": [
+    [
+     1,
+     275
+    ]
+   ]
+  },
+  {
+   "name": "Tech-Priest Enginseer",
+   "sizes": [
+    [
+     1,
+     45
+    ]
+   ]
+  },
+  {
+   "name": "Cadian Shock Troops",
+   "sizes": [
+    [
+     10,
+     65
+    ],
+    [
+     20,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Catachan Jungle Fighters",
+   "sizes": [
+    [
+     10,
+     65
+    ],
+    [
+     20,
+     120
+    ]
+   ]
+  },
+  {
+   "name": "Death Korps of Krieg",
+   "sizes": [
+    [
+     10,
+     65
+    ],
+    [
+     20,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Artillery Team",
+   "sizes": [
+    [
+     1,
+     95
+    ]
+   ]
+  },
+  {
+   "name": "Bullgryn Squad",
+   "sizes": [
+    [
+     3,
+     90
+    ],
+    [
+     6,
+     200
+    ]
+   ]
+  },
+  {
+   "name": "Cadian Heavy Weapons Squad",
+   "sizes": [
+    [
+     3,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Cadian Recon Squad",
+   "sizes": [
+    [
+     10,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Catachan Heavy Weapons Squad",
+   "sizes": [
+    [
+     3,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Field Ordnance Battery",
+   "sizes": [
+    [
+     2,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Kasrkin",
+   "sizes": [
+    [
+     10,
+     105
+    ]
+   ]
+  },
+  {
+   "name": "Krieg Combat Engineers",
+   "sizes": [
+    [
+     5,
+     65
+    ],
+    [
+     10,
+     95
+    ]
+   ]
+  },
+  {
+   "name": "Krieg Heavy Weapons Squad",
+   "sizes": [
+    [
+     4,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "Ogryn Squad",
+   "sizes": [
+    [
+     3,
+     60
+    ],
+    [
+     6,
+     120
+    ]
+   ]
+  },
+  {
+   "name": "Ratlings",
+   "sizes": [
+    [
+     5,
+     60
+    ],
+    [
+     10,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Tempestus Aquilons",
+   "sizes": [
+    [
+     10,
+     95
+    ]
+   ]
+  },
+  {
+   "name": "Tempestus Scions",
+   "sizes": [
+    [
+     5,
+     70
+    ],
+    [
+     10,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Attilan Rough Riders",
+   "sizes": [
+    [
+     5,
+     60
+    ],
+    [
+     10,
+     120
+    ]
+   ]
+  },
+  {
+   "name": "Death Riders",
+   "sizes": [
+    [
+     5,
+     60
+    ],
+    [
+     10,
+     110
+    ]
+   ]
+  },
+  {
+   "name": "Armoured Sentinels",
+   "sizes": [
+    [
+     1,
+     65
+    ],
+    [
+     2,
+     120
+    ]
+   ]
+  },
+  {
+   "name": "Avenger Strike Fighter",
+   "sizes": [
+    [
+     1,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Baneblade",
+   "sizes": [
+    [
+     1,
+     415
+    ]
+   ]
+  },
+  {
+   "name": "Banehammer",
+   "sizes": [
+    [
+     1,
+     385
+    ]
+   ]
+  },
+  {
+   "name": "Banesword",
+   "sizes": [
+    [
+     1,
+     415
+    ]
+   ]
+  },
+  {
+   "name": "Basilisk",
+   "sizes": [
+    [
+     1,
+     115
+    ]
+   ]
+  },
+  {
+   "name": "Cyclops Demolition Vehicle",
+   "sizes": [
+    [
+     1,
+     40
+    ]
+   ]
+  },
+  {
+   "name": "Deathstrike",
+   "sizes": [
+    [
+     1,
+     125
+    ]
+   ]
+  },
+  {
+   "name": "Doomhammer",
+   "sizes": [
+    [
+     1,
+     380
+    ]
+   ]
+  },
+  {
+   "name": "Hellhammer",
+   "sizes": [
+    [
+     1,
+     385
+    ]
+   ]
+  },
+  {
+   "name": "Hellhound",
+   "sizes": [
+    [
+     1,
+     105
+    ]
+   ]
+  },
+  {
+   "name": "Hippogriff AFV",
+   "sizes": [
+    [
+     1,
+     70
+    ],
+    [
+     2,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Hydra",
+   "sizes": [
+    [
+     1,
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Leman Russ Battle Tank",
+   "sizes": [
+    [
+     1,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Leman Russ Demolisher",
+   "sizes": [
+    [
+     1,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Leman Russ Eradicator",
+   "sizes": [
+    [
+     1,
+     145
+    ]
+   ]
+  },
+  {
+   "name": "Leman Russ Executioner",
+   "sizes": [
+    [
+     1,
+     145
+    ]
+   ]
+  },
+  {
+   "name": "Leman Russ Exterminator",
+   "sizes": [
+    [
+     1,
+     160
+    ]
+   ]
+  },
+  {
+   "name": "Leman Russ Punisher",
+   "sizes": [
+    [
+     1,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Leman Russ Vanquisher",
+   "sizes": [
+    [
+     1,
+     130
+    ]
+   ]
+  },
+  {
+   "name": "Manticore",
+   "sizes": [
+    [
+     1,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Rogal Dorn Battle Tank",
+   "sizes": [
+    [
+     1,
+     245
+    ]
+   ]
+  },
+  {
+   "name": "Scout Sentinels",
+   "sizes": [
+    [
+     1,
+     55
+    ],
+    [
+     2,
+     100
+    ]
+   ]
+  },
+  {
+   "name": "Shadowsword",
+   "sizes": [
+    [
+     1,
+     375
+    ]
+   ]
+  },
+  {
+   "name": "Stormlord",
+   "sizes": [
+    [
+     1,
+     395
+    ]
+   ]
+  },
+  {
+   "name": "Stormsword",
+   "sizes": [
+    [
+     1,
+     430
+    ]
+   ]
+  },
+  {
+   "name": "Valkyrie",
+   "sizes": [
+    [
+     1,
+     170
+    ]
+   ]
+  },
+  {
+   "name": "Wyvern",
+   "sizes": [
+    [
+     1,
+     95
+    ]
+   ]
+  },
+  {
+   "name": "Aegis Defence Line",
+   "sizes": [
+    [
+     1,
+     145
+    ]
+   ]
+  },
+  {
+   "name": "Centaur RSV",
+   "sizes": [
+    [
+     1,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Chimera",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Taurox",
+   "sizes": [
+    [
+     1,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Taurox Prime",
+   "sizes": [
+    [
+     1,
+     75
+    ]
+   ]
+  }
+ ],
+ "enhancements": [
+  {
+   "name": "Abhuman Detail",
+   "detachment": "Grizzled Company",
+   "pts": 20
+  },
+  {
+   "name": "Aquilan Eye",
+   "detachment": "Grizzled Company",
+   "pts": 20
+  },
+  {
+   "name": "Laud Hailer",
+   "detachment": "Grizzled Company",
+   "pts": 10
+  },
+  {
+   "name": "Spec Ops Veteran",
+   "detachment": "Grizzled Company",
+   "pts": 15
+  },
+  {
+   "name": "Assault Hatches",
+   "detachment": "Steel Hammer",
+   "pts": 25
+  },
+  {
+   "name": "Battalion Commander",
+   "detachment": "Steel Hammer",
+   "pts": 30
+  },
+  {
+   "name": "Engine Speaker",
+   "detachment": "Steel Hammer",
+   "pts": 15
+  },
+  {
+   "name": "Titan Killer",
+   "detachment": "Steel Hammer",
+   "pts": 20
+  },
+  {
+   "name": "Bold Leadership",
+   "detachment": "Mechanised Assault",
+   "pts": 25
+  },
+  {
+   "name": "Sacred Unguents",
+   "detachment": "Mechanised Assault",
+   "pts": 10
+  },
+  {
+   "name": "Smoke Grenades",
+   "detachment": "Mechanised Assault",
+   "pts": 10
+  },
+  {
+   "name": "Vanguard Honours",
+   "detachment": "Mechanised Assault",
+   "pts": 15
+  },
+  {
+   "name": "Bombast-class Vox-array",
+   "detachment": "Bridgehead Strike",
+   "pts": 15
+  },
+  {
+   "name": "Priority Drop Beacon",
+   "detachment": "Bridgehead Strike",
+   "pts": 25
+  },
+  {
+   "name": "Calm Under Fire",
+   "detachment": "Hammer of the Emperor",
+   "pts": 15
+  },
+  {
+   "name": "Indomitable Steed",
+   "detachment": "Hammer of the Emperor",
+   "pts": 15
+  },
+  {
+   "name": "Regimental Banner",
+   "detachment": "Hammer of the Emperor",
+   "pts": 20
+  },
+  {
+   "name": "Veteran Crew",
+   "detachment": "Hammer of the Emperor",
+   "pts": 20
+  },
+  {
+   "name": "Death Mask of Ollanius",
+   "detachment": "Combined Arms",
+   "pts": 10
+  },
+  {
+   "name": "Drill Commander",
+   "detachment": "Combined Arms",
+   "pts": 20
+  },
+  {
+   "name": "Grand Strategist",
+   "detachment": "Combined Arms",
+   "pts": 15
+  },
+  {
+   "name": "Reactive Command",
+   "detachment": "Combined Arms",
+   "pts": 15
+  },
+  {
+   "name": "Eager Advance",
+   "detachment": "Siege Regiment",
+   "pts": 20
+  },
+  {
+   "name": "Flash Grenades",
+   "detachment": "Siege Regiment",
+   "pts": 20
+  },
+  {
+   "name": "Legacy Sidearm",
+   "detachment": "Siege Regiment",
+   "pts": 10
+  },
+  {
+   "name": "Stalwart's Honours",
+   "detachment": "Siege Regiment",
+   "pts": 15
+  },
+  {
+   "name": "Exemplary Officer",
+   "detachment": "Armoured Infantry",
+   "pts": 20
+  },
+  {
+   "name": "Grand Strategist",
+   "detachment": "Armoured Infantry",
+   "pts": 25
+  },
+  {
+   "name": "Master Manoeuvrist",
+   "detachment": "Armoured Infantry",
+   "pts": 15
+  },
+  {
+   "name": "Omnissian Unguents",
+   "detachment": "Armoured Infantry",
+   "pts": 35
+  },
+  {
+   "name": "Guerrilla Honours",
+   "detachment": "Recon Element",
+   "pts": 25
+  },
+  {
+   "name": "Scare Gas Grenades",
+   "detachment": "Recon Element",
+   "pts": 5
+  },
+  {
+   "name": "Survival Gear",
+   "detachment": "Recon Element",
+   "pts": 5
+  },
+  {
+   "name": "Tripwires",
+   "detachment": "Recon Element",
+   "pts": 20
+  }
+ ],
+ "fetchedAt": "2026-12-20"
+}
