@@ -44,6 +44,8 @@ main{padding:20px 16px 60px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:14px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
 .card h3{font-size:19px;margin-bottom:6px}
+.grid>.card{display:flex;flex-direction:column}
+.grid>.card>.foot{margin-top:auto;padding-top:10px}
 .big{font-family:Cinzel,serif;font-size:30px;color:var(--gold);line-height:1}
 .mute{color:var(--mute);font-size:14px}
 .tag{display:inline-block;font-size:13px;padding:2px 8px;border-radius:99px;border:1px solid var(--line);margin:2px 4px 2px 0}
@@ -53,9 +55,12 @@ main{padding:20px 16px 60px}
 .bar i{display:block;height:100%;background:var(--gold)}
 .bar.over i{background:var(--red)}
 table{width:100%;border-collapse:collapse}
-th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
 th{font-size:13px;color:var(--mute);font-weight:600}
 td.n,th.n{text-align:right;white-space:nowrap}
+td.c,th.c{text-align:center;white-space:nowrap}
+td .chk{min-height:36px;justify-content:center}
+td>button{min-height:36px;padding-block:4px;vertical-align:middle}
 .sec{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 14px}
 .sec h2{font-size:26px}
 .hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:12px;margin-bottom:22px}
@@ -65,7 +70,7 @@ td.n,th.n{text-align:right;white-space:nowrap}
 .facs button.on{background:var(--gold);color:#111;border-color:var(--gold)}
 dialog{border:1px solid var(--line);border-radius:14px;background:var(--panel);color:var(--ink);padding:0;width:min(900px,96vw);max-height:92vh}
 dialog::backdrop{background:#000a}
-dialog .hd{position:sticky;top:0;background:var(--panel);padding:16px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:10px;align-items:start}
+dialog .hd{position:sticky;top:0;background:var(--panel);padding:16px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:10px;align-items:center}
 dialog .bd{padding:16px}
 .notes{white-space:pre-wrap;background:var(--panel2);border-radius:8px;padding:12px;font-size:15px}
 .unitrow{display:grid;grid-template-columns:minmax(0,3fr) 90px minmax(0,2fr) 80px minmax(0,1.3fr) 44px;gap:6px;margin-bottom:6px;align-items:center}
@@ -81,7 +86,7 @@ dialog .bd{padding:16px}
 .chk{display:flex;gap:8px;align-items:center;min-height:44px}
 .chk input{width:22px;min-height:22px}
 @media(max-width:700px){.unitrow{grid-template-columns:1fr 1fr;padding:8px;border:1px solid var(--line);border-radius:8px}.unitrow>*:first-child{grid-column:1/-1}}
-@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td .chk{justify-content:flex-start;min-height:36px}.stack td:has(>.chk,>button){display:flex;align-items:center;gap:.5em;padding-inline-start:0}.stack td:has(>.chk,>button)::before{float:none;margin:0;flex:none;width:7.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
@@ -158,8 +163,8 @@ return '<div class="card"><h3>'+esc(f)+'</h3>'+
 '<div class="mute">'+L.length+' list'+(L.length===1?'':'s')+' · '+M.length+' unit entr'+(M.length===1?'y':'ies')+' owned'+(pts?' · '+pts+' pts':'')+'</div>'+
 (M.length?'<div class="mute">'+painted+' of '+M.length+' painted</div>':'')+
 (W.length?'<div class="mute">'+W.length+' on wishlist · '+gbp(W.reduce((a,w)=>a+num(w.price)*num(w.qty||1),0))+'</div>':'')+
-'<div style="margin-top:10px">'+L.slice().sort((a,b)=>String(b.date).localeCompare(a.date)).map(l=>'<button class="ghost" style="display:block;width:100%;text-align:left;margin-bottom:6px" data-open="'+esc(l._id)+'">'+esc(l.name)+' <span class="mute">· '+listTotal(l)+'/'+esc(l.limit||2000)+'</span></button>').join('')+'</div>'+
-'<div class="row" style="margin-top:6px"><button data-goto="collection" data-f="'+esc(f)+'">Models</button><button data-goto="wishlist" data-f="'+esc(f)+'">Wishlist</button><button data-newlist="'+esc(f)+'">New list</button></div></div>'}).join('')+'</div>';
+'<div style="margin-top:10px">'+L.slice().sort((a,b)=>String(b.date).localeCompare(a.date)).map(l=>'<button class="ghost" style="display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;text-align:left;margin-bottom:6px" data-open="'+esc(l._id)+'"><span>'+esc(l.name)+'</span><span class="mute" style="white-space:nowrap;flex:none">'+listTotal(l)+'/'+esc(l.limit||2000)+'</span></button>').join('')+'</div>'+
+'<div class="row foot"><button data-goto="collection" data-f="'+esc(f)+'">Models</button><button data-goto="wishlist" data-f="'+esc(f)+'">Wishlist</button><button data-newlist="'+esc(f)+'">New list</button></div></div>'}).join('')+'</div>';
 $('v-armies').innerHTML=h}
 
 function vLists(){
@@ -170,7 +175,7 @@ h+='<div class="grid">'+L.map(l=>{const t=listTotal(l),lim=num(l.limit)||2000;
 return '<div class="card"><div class="mute">'+esc(l.faction)+' · '+esc(l.date||'')+'</div><h3>'+esc(l.name)+'</h3>'+
 '<div class="row" style="justify-content:space-between;align-items:baseline"><span class="big">'+t+'</span><span class="mute">of '+lim+' pts</span></div>'+bar(t,lim)+
 (l.detachments?'<div class="mute">'+esc(l.detachments)+'</div>':'')+
-'<div class="row" style="margin-top:10px"><button class="pri" data-open="'+esc(l._id)+'">View</button><button data-edit="'+esc(l._id)+'">Edit</button></div></div>'}).join('')+'</div>';
+'<div class="row foot"><button class="pri" data-open="'+esc(l._id)+'">View</button><button data-edit="'+esc(l._id)+'">Edit</button></div></div>'}).join('')+'</div>';
 $('v-lists').innerHTML=h}
 
 function openList(id){const l=S.lists.find(x=>x._id===id);if(!l)return;const t=listTotal(l),lim=num(l.limit)||2000;
@@ -301,11 +306,11 @@ function vCollection(){
 const M=S.models.filter(m=>!S.fac||m.faction===S.fac).sort((a,b)=>String(a.faction).localeCompare(b.faction)||String(a.name).localeCompare(b.name));
 let h='<div class="sec"><h2>Collection</h2><button class="pri" id="m-new">Add model</button></div>'+facFilter(false);
 if(!M.length)h+='<div class="empty">Nothing here yet. Add the units you own; they’ll be used to mark list units as owned.</div>';
-else h+='<div class="scroll"><table class="stack"><thead><tr><th>Unit</th><th>Faction</th><th>Unit size</th><th class="n">Units</th><th>Built</th><th>Painted</th><th class="n">Pts each</th><th></th></tr></thead><tbody>'+
-M.map(m=>'<tr><td><b>'+esc(m.name)+'</b>'+(m.notes?'<div class="mute">'+esc(m.notes)+'</div>':'')+'</td><td>'+esc(m.faction)+'</td><td>'+(m.size?esc(sizeTxt(num(m.size))):'')+'</td><td class="n">'+esc(m.qty||1)+'</td>'+
-'<td><label class="chk"><input type="checkbox" data-mt="built" data-id="'+esc(m._id)+'"'+(m.built?' checked':'')+'> <span class="sr">'+(m.built?'Yes':'No')+'</span></label></td>'+
-'<td><label class="chk"><input type="checkbox" data-mt="painted" data-id="'+esc(m._id)+'"'+(m.painted?' checked':'')+'> <span>'+(m.painted?'Yes':'No')+'</span></label></td>'+
-'<td class="n">'+esc(m.pts||'')+'</td><td><button class="ghost" data-medit="'+esc(m._id)+'">Edit</button></td></tr>').join('')+'</tbody></table></div>';
+else h+='<div class="scroll"><table class="stack"><thead><tr><th>Unit</th><th>Faction</th><th class="c">Unit size</th><th class="c">Units</th><th class="c">Built</th><th class="c">Painted</th><th class="c">Pts each</th><th class="c"></th></tr></thead><tbody>'+
+M.map(m=>'<tr><td><b>'+esc(m.name)+'</b>'+(m.notes?'<div class="mute">'+esc(m.notes)+'</div>':'')+'</td><td>'+esc(m.faction)+'</td><td class="c">'+(m.size?esc(sizeTxt(num(m.size))):'')+'</td><td class="c">'+esc(m.qty||1)+'</td>'+
+'<td class="c"><label class="chk"><input type="checkbox" data-mt="built" data-id="'+esc(m._id)+'"'+(m.built?' checked':'')+'> <span>'+(m.built?'Yes':'No')+'</span></label></td>'+
+'<td class="c"><label class="chk"><input type="checkbox" data-mt="painted" data-id="'+esc(m._id)+'"'+(m.painted?' checked':'')+'> <span>'+(m.painted?'Yes':'No')+'</span></label></td>'+
+'<td class="c">'+esc(m.pts||'')+'</td><td class="c"><button class="ghost" data-medit="'+esc(m._id)+'">Edit</button></td></tr>').join('')+'</tbody></table></div>';
 $('v-collection').innerHTML=h}
 function modelForm(m){m=m||{faction:S.fac||FACTIONS[0],qty:1};
 $('dlgT').innerHTML='<h2 style="font-size:22px">'+(m._id?'Edit model':'Add model')+'</h2>';
@@ -373,11 +378,11 @@ const open=W.filter(w=>!w.bought);const tot=open.reduce((a,w)=>a+num(w.price)*nu
 let h='<div class="sec"><h2>Wishlist</h2><button class="pri" id="w-new">Add kit</button></div>'+facFilter(false)+
 '<div class="hero"><div class="card"><div class="mute">Still to buy</div><div class="big">'+open.length+'</div></div><div class="card"><div class="mute">Total cost</div><div class="big">'+gbp(tot||0)+'</div></div></div>';
 if(!W.length)h+='<div class="empty">No kits yet. Add them here, or send a list’s shopping list to your wishlist.</div>';
-else h+='<div class="scroll"><table class="stack"><thead><tr><th>Kit</th><th>Faction</th><th class="n">Qty</th><th class="n">Price</th><th>Where</th><th>Bought</th><th></th></tr></thead><tbody>'+
-W.map(w=>{const u=safeUrl(w.url);return '<tr style="'+(w.bought?'opacity:.55':'')+'"><td><b>'+esc(w.name)+'</b>'+(w.notes?'<div class="mute">'+esc(w.notes)+'</div>':'')+'</td><td>'+esc(w.faction)+'</td><td class="n">'+esc(w.qty||1)+(w.size?'<div class="mute">'+esc(sizeTxt(num(w.size)))+'</div>':'')+'</td><td class="n">'+gbp(w.price)+'</td>'+
+else h+='<div class="scroll"><table class="stack"><thead><tr><th>Kit</th><th>Faction</th><th class="c">Qty</th><th class="c">Price</th><th>Where</th><th class="c">Bought</th><th class="c"></th></tr></thead><tbody>'+
+W.map(w=>{const u=safeUrl(w.url);return '<tr style="'+(w.bought?'opacity:.55':'')+'"><td><b>'+esc(w.name)+'</b>'+(w.notes?'<div class="mute">'+esc(w.notes)+'</div>':'')+'</td><td>'+esc(w.faction)+'</td><td class="c">'+esc(w.qty||1)+(w.size?'<div class="mute">'+esc(sizeTxt(num(w.size)))+'</div>':'')+'</td><td class="c">'+gbp(w.price)+'</td>'+
 '<td>'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(w.retailer||hostOf(u))+'</a>':esc(w.retailer||''))+'</td>'+
-'<td><label class="chk"><input type="checkbox" data-wb="'+esc(w._id)+'"'+(w.bought?' checked':'')+'> <span>'+(w.bought?'Yes':'No')+'</span></label></td>'+
-'<td><button class="ghost" data-wedit="'+esc(w._id)+'">Edit</button></td></tr>'}).join('')+'</tbody></table></div>';
+'<td class="c"><label class="chk"><input type="checkbox" data-wb="'+esc(w._id)+'"'+(w.bought?' checked':'')+'> <span>'+(w.bought?'Yes':'No')+'</span></label></td>'+
+'<td class="c"><button class="ghost" data-wedit="'+esc(w._id)+'">Edit</button></td></tr>'}).join('')+'</tbody></table></div>';
 $('v-wishlist').innerHTML=h}
 const hostOf=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return 'Link'}};
 function wishForm(w){w=w||{faction:S.fac||FACTIONS[0],qty:1,retailer:'Element Games'};
