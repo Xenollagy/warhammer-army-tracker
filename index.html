@@ -7,15 +7,16 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-192.png">
-<meta name="theme-color" content="#121417">
+<meta name="theme-color" content="#0b0b0c">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;900&family=Cinzel+Decorative:wght@700;900&family=IM+Fell+English:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
---bg:light-dark(#ece6d8,#121417);--panel:light-dark(#f8f4ea,#1c2026);--panel2:light-dark(#e2dac6,#252a31);
---ink:light-dark(#1c1a17,#ece8de);--mute:light-dark(#5d574c,#9aa0a8);--line:light-dark(#cfc5ae,#323841);
---gold:light-dark(#8a6a12,#d4af37);--red:light-dark(#9e1b16,#d2493f);--ok:light-dark(#2f6b3a,#6fbf7c);--band:light-dark(#1c2026,#0b0c0e)}
+--bg:light-dark(#e6dbc0,#0c0d0f);--panel:light-dark(#f3ead3,#16181b);--panel2:light-dark(#e3d5b3,#202328);
+--ink:light-dark(#2a2018,#e9e1cc);--mute:light-dark(#6a5a45,#a0978a);--line:light-dark(#bfa77a,#3b3427);
+--gold:light-dark(#7a5a14,#c9a24a);--gold2:light-dark(#a07a22,#e8c873);--red:light-dark(#8e1b17,#cf3b2f);--blood:light-dark(#7a1410,#7d1612);--ok:light-dark(#2f5f2c,#7fb26e);--band:#0b0b0c;
+--plate:light-dark(linear-gradient(180deg,#f6eedb,#ece0c2),linear-gradient(180deg,#1b1d21,#131518))}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -119,13 +120,98 @@ details.army tr:last-child td{border-bottom:0}
 @media(max-width:700px){.unitrow{grid-template-columns:1fr 1fr;padding:8px;border:1px solid var(--line);border-radius:8px}.unitrow>*:first-child{grid-column:1/-1}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td .chk{justify-content:flex-start;min-height:36px}.stack td:has(>.chk,>button){display:flex;align-items:center;gap:.5em;padding-inline-start:0}.stack td:has(>.chk,>button)::before{float:none;margin:0;flex:none;width:7.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* ===== Imperial gothic theme ===== */
+input[type=checkbox]{accent-color:var(--gold)}.chk{font-family:Inter,system-ui,sans-serif;text-transform:none;letter-spacing:0;font-size:14px;color:var(--mute)}
+body{background:
+ radial-gradient(ellipse at 50% -10%,light-dark(#f3e9cf,#23201a) 0%,transparent 60%),
+ repeating-linear-gradient(45deg,transparent 0 6px,light-dark(#0000000a,#ffffff05) 6px 7px),
+ var(--bg);background-attachment:fixed}
+h1,h2,h3{letter-spacing:.04em}
+header{position:relative;background:
+ linear-gradient(180deg,#17140f 0%,#0b0b0c 100%);border-bottom:2px solid #8a6d2c;box-shadow:0 1px 0 #0b0b0c,0 3px 0 #c9a24a55,0 10px 30px #0008}
+header::after{content:'';position:absolute;inset:auto 0 -9px 0;height:6px;background:repeating-linear-gradient(90deg,#c9a24a 0 2px,transparent 2px 14px);opacity:.35;pointer-events:none}
+.brand{display:flex;align-items:center;gap:16px}
+.brand svg{flex:none;width:58px;height:58px;filter:drop-shadow(0 2px 6px #000)}
+header h1{font-family:'Cinzel Decorative',Cinzel,serif;font-weight:900;font-size:clamp(28px,4.6vw,46px);letter-spacing:.06em;
+ background:linear-gradient(180deg,#f7e3a1 0%,#d9b25a 45%,#8a6522 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}
+header p{font-family:'IM Fell English',Georgia,serif;font-style:italic;color:#b9ab8c;font-size:17px;letter-spacing:.02em}
+header p .sep{color:#c9a24a;font-style:normal;margin:0 .4em}
+nav{gap:2px;margin-top:4px}
+nav a{font-family:Cinzel,serif;font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:14px;color:#b8ad96;border-bottom:3px solid transparent;position:relative}
+nav a:hover{color:#ead9a8}
+nav a.on{color:#f0d68a;border-color:#c9a24a;background:linear-gradient(180deg,transparent,#c9a24a1f)}
+nav a.on::before{content:'✠';position:absolute;top:-2px;left:50%;transform:translateX(-50%);font-size:9px;color:#c9a24a}
+.sec h2{font-size:28px;display:flex;align-items:center;gap:12px;color:var(--ink)}
+.sec h2::before{content:'';width:10px;height:10px;transform:rotate(45deg);background:var(--gold);box-shadow:0 0 0 3px var(--bg),0 0 0 4px var(--gold);flex:none}
+.sec{padding-bottom:10px;border-bottom:1px solid var(--line);background:linear-gradient(90deg,var(--gold),transparent 40%) bottom/100% 1px no-repeat;border-bottom:0}
+/* plates with brass corner brackets */
+.card,details.army,.sidenav,.notes,.empty{border-radius:3px;border-color:var(--line)}
+.card,details.army,.sidenav{background:
+ linear-gradient(var(--gold),var(--gold)) top left/16px 2px no-repeat,linear-gradient(var(--gold),var(--gold)) top left/2px 16px no-repeat,
+ linear-gradient(var(--gold),var(--gold)) top right/16px 2px no-repeat,linear-gradient(var(--gold),var(--gold)) top right/2px 16px no-repeat,
+ linear-gradient(var(--gold),var(--gold)) bottom left/16px 2px no-repeat,linear-gradient(var(--gold),var(--gold)) bottom left/2px 16px no-repeat,
+ linear-gradient(var(--gold),var(--gold)) bottom right/16px 2px no-repeat,linear-gradient(var(--gold),var(--gold)) bottom right/2px 16px no-repeat,
+ var(--plate);box-shadow:inset 0 1px 0 light-dark(#fff8,#ffffff0a),0 6px 18px light-dark(#5a40201f,#0007)}
+.card h3,details.army summary .aname{color:var(--gold2)}
+.mute{color:var(--mute)}
+.big{font-family:Cinzel,serif;font-weight:900;color:var(--gold2);text-shadow:0 1px 0 light-dark(#fff8,#000)}
+.hero .card .mute:first-child,.lsum .card>.mute:first-child{font-family:Cinzel,serif;font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:12px}
+details.army summary{background:linear-gradient(90deg,light-dark(#7a5a1418,#c9a24a14),transparent 60%)}
+details.army summary .aname{font-weight:900;letter-spacing:.06em}
+details.army summary::before{content:'◆';font-size:11px}
+details.army[open] summary::before{transform:none;color:var(--gold2)}
+details.army:not([open]) summary::before{opacity:.5}
+/* buttons */
+button{border-radius:2px;font-family:Cinzel,serif;font-weight:700;letter-spacing:.06em;font-size:14px;text-transform:uppercase;
+ background:linear-gradient(180deg,light-dark(#efe3c4,#2a2d33),light-dark(#dccaa0,#1c1f23));border-color:var(--line);box-shadow:inset 0 1px 0 light-dark(#fff9,#ffffff12),0 1px 0 light-dark(#0001,#000)}
+button:hover{border-color:var(--gold)}
+button.pri{background:linear-gradient(180deg,#f0d48a 0%,#c9a24a 50%,#9a7428 100%);color:#1a1206;border-color:#7a5a1a;box-shadow:inset 0 1px 0 #fff6,0 2px 6px #0006;text-shadow:0 1px 0 #fff5}
+button.pri:hover{filter:brightness(1.08)}
+button.danger{background:linear-gradient(180deg,#8e1b17,#5e0f0c);color:#f3d9c9;border-color:#3e0806}
+button.ghost{background:none;box-shadow:none}
+.facs button,.sidenav button,.seg button,.unitrow button,.ubtn,dialog .hd button{text-transform:none;letter-spacing:.02em}
+.facs button.on,.seg button[aria-checked=true]{background:linear-gradient(180deg,#f0d48a,#b88f3a);color:#1a1206;border-color:#7a5a1a}
+.ubtn{font-family:Inter,system-ui,sans-serif;font-weight:500;font-size:15px;background:var(--plate)}
+.ubtn b{font-family:Cinzel,serif;letter-spacing:.03em}
+.sidenav button{font-family:Inter,system-ui,sans-serif;font-weight:500;background:none;box-shadow:none;border-radius:2px}
+.sidenav button.on{background:linear-gradient(90deg,#c9a24a,#9a7428);color:#1a1206;box-shadow:inset 3px 0 0 #f0d48a}
+.sidehd{font-family:Cinzel,serif;text-transform:uppercase;letter-spacing:.14em;color:var(--gold)}
+input,select,textarea{border-radius:2px;background:light-dark(#fbf5e6,#0f1012);border-color:var(--line);box-shadow:inset 0 1px 3px light-dark(#5a402014,#0008)}
+label,.lbl{font-family:Cinzel,serif;font-weight:600;letter-spacing:.06em;font-size:13px;text-transform:uppercase;color:var(--gold)}
+/* tables */
+th{font-family:Cinzel,serif;font-weight:700;text-transform:uppercase;letter-spacing:.1em;font-size:12px;color:var(--gold);border-bottom:1px solid var(--gold)}
+tbody tr:hover td{background:light-dark(#7a5a140d,#c9a24a0a)}
+td{border-bottom-color:var(--line)}
+/* bars */
+.bar{border-radius:0;background:light-dark(#d8c79f,#0a0a0b);box-shadow:inset 0 0 0 1px var(--line);height:8px}
+.bar i{background:repeating-linear-gradient(135deg,#e2c370 0 6px,#c9a24a 6px 12px)}
+.bar.over i{background:repeating-linear-gradient(135deg,#d2493f 0 6px,#8e1b17 6px 12px)}
+/* tags as seals */
+.tag{border-radius:2px;font-family:Cinzel,serif;font-weight:700;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.tag.own{background:light-dark(#2f5f2c14,#7fb26e14)}.tag.buy{background:light-dark(#8e1b1712,#cf3b2f14)}
+/* dialog */
+dialog{border-radius:3px;border:1px solid var(--gold);background:var(--plate),var(--panel);box-shadow:0 0 0 1px #000,0 20px 60px #000c}
+dialog .hd{background:linear-gradient(180deg,light-dark(#efe3c4,#1d1a14),light-dark(#e6d6ae,#141210));border-bottom:1px solid var(--gold)}
+dialog .hd h2{color:var(--gold2)}
+dialog::backdrop{background:radial-gradient(ellipse at center,#000a,#000e)}
+.total{border-radius:3px;background:linear-gradient(180deg,#1d1a14,#0b0b0c);border:1px solid #8a6d2c;box-shadow:0 -6px 20px #0008}
+.dsec{color:var(--gold2);display:flex;align-items:center;gap:10px}
+.dsec::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,var(--gold),transparent)}
+.empty{font-family:'IM Fell English',Georgia,serif;font-style:italic;font-size:17px;background:var(--plate)}
+.notes{font-family:'IM Fell English',Georgia,serif;font-size:17px;background:light-dark(#efe2bf,#1a1814);border-left:3px solid var(--blood)}
+a{color:var(--gold2)}
+.status{font-family:'IM Fell English',Georgia,serif;font-style:italic}
+footer{text-align:center;padding:10px 16px 40px;font-family:'IM Fell English',Georgia,serif;font-style:italic;color:var(--mute);font-size:16px}
+footer b{font-style:normal;font-family:Cinzel,serif;color:var(--gold);letter-spacing:.1em;font-size:12px;display:block;margin-bottom:4px}
+@media(max-width:600px){.brand svg{width:44px;height:44px}nav a{font-size:12px;letter-spacing:.08em;padding:12px 10px}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 <header><div class="in">
-<h1>Army tracker</h1>
-<p>Armies, lists, collection and wishlist for Warhammer 40,000, 11th edition</p>
+<div class="brand"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="gg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e3a1"/><stop offset=".5" stop-color="#c9a24a"/><stop offset="1" stop-color="#7a5a1a"/></linearGradient></defs><g fill="none" stroke="url(#gg)" stroke-width="3"><path d="M32 6l4 6 7-2 1 7 7 1-2 7 6 4-6 4 2 7-7 1-1 7-7-2-4 6-4-6-7 2-1-7-7-1 2-7-6-4 6-4-2-7 7-1 1-7 7 2z"/><circle cx="32" cy="32" r="11"/></g><g fill="url(#gg)"><path d="M30.5 14h3v30h-3z"/><path d="M25 22h14v3H25z"/><path d="M32 44l-3 6h6z"/></g></svg><div><h1>Army Tracker</h1>
+<p>Strategium of the 41st Millennium<span class="sep">✠</span>Armies, lists, collection and wishlist for Warhammer 40,000, 11th edition</p></div></div>
 <nav id="nav">
 <a href="#armies">Armies</a><a href="#builder">List builder</a><a href="#collection">Collection</a><a href="#wishlist">Wishlist</a><a href="#points">Points</a><a href="#settings">Settings</a>
 </nav></div></header>
@@ -139,6 +225,8 @@ details.army tr:last-child td{border-bottom:0}
 <section id="v-points" hidden></section>
 <section id="v-settings" hidden></section>
 </main>
+<footer><b>+++ Thought for the day +++</b><span id="thought"></span></footer>
+<script>(()=>{const T=['Paint the next squad before buying the next box.','A list unplayed is a list untested.','Count your points twice, deploy once.','Victory belongs to those who bring enough objectives.','Even the mightiest host began as a single sprue.','The dice are fickle; the plan endures.'];const d=new Date();document.getElementById('thought').textContent=T[(d.getFullYear()*372+d.getMonth()*31+d.getDate())%T.length]})()</script>
 <dialog id="dlg"><div class="hd"><div id="dlgT"></div><button class="ghost" id="dlgX" aria-label="Close">Close</button></div><div class="bd" id="dlgB"></div></dialog>
 
 <script>
