@@ -5,26 +5,6 @@
  "url": "https://warmind.online/factions/chaos-daemons",
  "units": [
   {
-   "name": "Aetaos'rau'keres (Legends)",
-   "sizes": [
-    [
-     1,
-     315
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
-   "name": "An'ggrath the Unbound (Legends)",
-   "sizes": [
-    [
-     1,
-     415
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
    "name": "Be'lakor",
    "sizes": [
     [
@@ -80,16 +60,6 @@
     [
      1,
      270
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
-   "name": "Scabeiathrax the Bloated (Legends)",
-   "sizes": [
-    [
-     1,
-     275
     ]
    ],
    "role": "Epic Hero"
@@ -160,16 +130,6 @@
     [
      1,
      85
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
-   "name": "Zarakynel (Legends)",
-   "sizes": [
-    [
-     1,
-     320
     ]
    ],
    "role": "Epic Hero"
@@ -270,16 +230,6 @@
     [
      1,
      255
-    ]
-   ],
-   "role": "Character"
-  },
-  {
-   "name": "Herald of Slaanesh on Steed of Slaanesh (Legends)",
-   "sizes": [
-    [
-     1,
-     70
     ]
    ],
    "role": "Character"
@@ -463,20 +413,6 @@
    "role": "Infantry"
   },
   {
-   "name": "Furies (Legends)",
-   "sizes": [
-    [
-     5,
-     40
-    ],
-    [
-     10,
-     80
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
    "name": "Bloodcrushers",
    "sizes": [
     [
@@ -524,16 +460,6 @@
     [
      6,
      200
-    ]
-   ],
-   "role": "Mounted"
-  },
-  {
-   "name": "Pox Riders (Legends)",
-   "sizes": [
-    [
-     3,
-     160
     ]
    ],
    "role": "Mounted"
@@ -605,16 +531,6 @@
    "role": "Beast"
   },
   {
-   "name": "Plague Toads (Legends)",
-   "sizes": [
-    [
-     3,
-     120
-    ]
-   ],
-   "role": "Beast"
-  },
-  {
    "name": "Screamers",
    "sizes": [
     [
@@ -627,26 +543,6 @@
     ]
    ],
    "role": "Beast"
-  },
-  {
-   "name": "Giant Chaos Spawn (Legends)",
-   "sizes": [
-    [
-     1,
-     130
-    ]
-   ],
-   "role": "Monster"
-  },
-  {
-   "name": "Spined Chaos Beast (Legends)",
-   "sizes": [
-    [
-     1,
-     145
-    ]
-   ],
-   "role": "Monster"
   },
   {
    "name": "Soul Grinder",

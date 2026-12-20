@@ -5,16 +5,6 @@
  "url": "https://warmind.online/factions/necrons",
  "units": [
   {
-   "name": "Anrakyr the Traveller (Legends)",
-   "sizes": [
-    [
-     1,
-     95
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
    "name": "C'tan Shard of the Deceiver",
    "sizes": [
     [
@@ -75,16 +65,6 @@
    "role": "Epic Hero"
   },
   {
-   "name": "Nemesor Zahndrekh (Legends)",
-   "sizes": [
-    [
-     1,
-     85
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
    "name": "Orikan the Diviner",
    "sizes": [
     [
@@ -110,16 +90,6 @@
     [
      1,
      60
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
-   "name": "Vargard Obyron (Legends)",
-   "sizes": [
-    [
-     1,
-     85
     ]
    ],
    "role": "Epic Hero"
@@ -170,16 +140,6 @@
     [
      1,
      80
-    ]
-   ],
-   "role": "Character"
-  },
-  {
-   "name": "Lord (Legends)",
-   "sizes": [
-    [
-     1,
-     65
     ]
    ],
    "role": "Character"
@@ -441,20 +401,6 @@
    "role": "Mounted"
   },
   {
-   "name": "Canoptek Acanthrites (Legends)",
-   "sizes": [
-    [
-     3,
-     85
-    ],
-    [
-     6,
-     170
-    ]
-   ],
-   "role": "Beast"
-  },
-  {
    "name": "Canoptek Macrocytes",
    "sizes": [
     [
@@ -487,26 +433,6 @@
     ]
    ],
    "role": "Beast"
-  },
-  {
-   "name": "Canoptek Tomb Sentinel (Legends)",
-   "sizes": [
-    [
-     1,
-     115
-    ]
-   ],
-   "role": "Monster"
-  },
-  {
-   "name": "Canoptek Tomb Stalker (Legends)",
-   "sizes": [
-    [
-     1,
-     130
-    ]
-   ],
-   "role": "Monster"
   },
   {
    "name": "Annihilation Barge",
@@ -593,16 +519,6 @@
    "role": "Vehicle"
   },
   {
-   "name": "Night Shroud (Legends)",
-   "sizes": [
-    [
-     1,
-     140
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
    "name": "Obelisk",
    "sizes": [
     [
@@ -618,16 +534,6 @@
     [
      1,
      540
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Tesseract Ark (Legends)",
-   "sizes": [
-    [
-     1,
-     130
     ]
    ],
    "role": "Vehicle"
@@ -679,36 +585,6 @@
     ],
     [
      3,
-     180
-    ]
-   ],
-   "role": "Fortification"
-  },
-  {
-   "name": "Gauss Pylon (Legends)",
-   "sizes": [
-    [
-     1,
-     210
-    ]
-   ],
-   "role": "Fortification"
-  },
-  {
-   "name": "Sentry Pylons (Legends)",
-   "sizes": [
-    [
-     1,
-     120
-    ]
-   ],
-   "role": "Fortification"
-  },
-  {
-   "name": "Tomb Citadel Walls (Legends)",
-   "sizes": [
-    [
-     1,
      180
     ]
    ],

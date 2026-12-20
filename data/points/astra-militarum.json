@@ -5,26 +5,6 @@
  "url": "https://warmind.online/factions/astra-militarum",
  "units": [
   {
-   "name": "'Iron Hand' Straken (Legends)",
-   "sizes": [
-    [
-     1,
-     55
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
-   "name": "Ciaphas Cain (Legends)",
-   "sizes": [
-    [
-     1,
-     70
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
    "name": "Commissar Graves",
    "sizes": [
     [
@@ -60,16 +40,6 @@
     [
      6,
      95
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
-   "name": "Hell's Last (Legends)",
-   "sizes": [
-    [
-     5,
-     80
     ]
    ],
    "role": "Epic Hero"

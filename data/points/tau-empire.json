@@ -5,26 +5,6 @@
  "url": "https://warmind.online/factions/tau-empire",
  "units": [
   {
-   "name": "Aun'shi (Legends)",
-   "sizes": [
-    [
-     1,
-     50
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
-   "name": "Aun'va (Legends)",
-   "sizes": [
-    [
-     3,
-     65
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
    "name": "Commander Farsight",
    "sizes": [
     [
@@ -55,26 +35,6 @@
    "role": "Epic Hero"
   },
   {
-   "name": "Longstrike (Legends)",
-   "sizes": [
-    [
-     1,
-     140
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
-   "name": "Shas'O R'alai (Legends)",
-   "sizes": [
-    [
-     1,
-     80
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
    "name": "The Twin Lance",
    "sizes": [
     [
@@ -100,16 +60,6 @@
     [
      1,
      95
-    ]
-   ],
-   "role": "Character"
-  },
-  {
-   "name": "Commander in Crisis Battlesuit (Legends)",
-   "sizes": [
-    [
-     1,
-     80
     ]
    ],
    "role": "Character"
@@ -263,16 +213,6 @@
    "role": "Infantry"
   },
   {
-   "name": "Knarloc Riders (Legends)",
-   "sizes": [
-    [
-     3,
-     110
-    ]
-   ],
-   "role": "Mounted"
-  },
-  {
    "name": "Krootox Rampagers",
    "sizes": [
     [
@@ -319,31 +259,11 @@
    "role": "Beast"
   },
   {
-   "name": "Great Knarloc (Legends)",
-   "sizes": [
-    [
-     1,
-     100
-    ]
-   ],
-   "role": "Monster"
-  },
-  {
    "name": "AX-1-0 Tiger Shark",
    "sizes": [
     [
      1,
      315
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Barracuda (Legends)",
-   "sizes": [
-    [
-     1,
-     220
     ]
    ],
    "role": "Vehicle"
@@ -362,20 +282,6 @@
     [
      3,
      255
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Crisis Battlesuits (Legends)",
-   "sizes": [
-    [
-     3,
-     200
-    ],
-    [
-     6,
-     400
     ]
    ],
    "role": "Vehicle"
@@ -431,31 +337,11 @@
    "role": "Vehicle"
   },
   {
-   "name": "Heavy Gun Drones (Legends)",
-   "sizes": [
-    [
-     2,
-     45
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
    "name": "Manta",
    "sizes": [
     [
      1,
      2100
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Orca Dropship (Legends)",
-   "sizes": [
-    [
-     1,
-     275
     ]
    ],
    "role": "Vehicle"
@@ -479,30 +365,10 @@
    "role": "Vehicle"
   },
   {
-   "name": "R'varna Battlesuit (Legends)",
-   "sizes": [
-    [
-     1,
-     200
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
    "name": "Razorshark Strike Fighter",
    "sizes": [
     [
      1,
-     160
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Remora Stealth Drones (Legends)",
-   "sizes": [
-    [
-     2,
      160
     ]
    ],
@@ -559,20 +425,6 @@
    "role": "Vehicle"
   },
   {
-   "name": "Tetras (Legends)",
-   "sizes": [
-    [
-     2,
-     80
-    ],
-    [
-     4,
-     160
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
    "name": "Tiger Shark",
    "sizes": [
     [
@@ -581,60 +433,6 @@
     ]
    ],
    "role": "Vehicle"
-  },
-  {
-   "name": "Tx42 Piranha (Legends)",
-   "sizes": [
-    [
-     1,
-     60
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Xv9 Hazard Battlesuits (Legends)",
-   "sizes": [
-    [
-     1,
-     55
-    ],
-    [
-     2,
-     110
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Y'vahra Battlesuit (Legends)",
-   "sizes": [
-    [
-     1,
-     210
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Drone Sentry Turret (Legends)",
-   "sizes": [
-    [
-     1,
-     50
-    ]
-   ],
-   "role": "Fortification"
-  },
-  {
-   "name": "Remote Sensor Tower (Legends)",
-   "sizes": [
-    [
-     1,
-     50
-    ]
-   ],
-   "role": "Fortification"
   },
   {
    "name": "Tidewall Droneport",

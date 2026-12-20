@@ -75,16 +75,6 @@
    "role": "Character"
   },
   {
-   "name": "Malanthrope (Legends)",
-   "sizes": [
-    [
-     1,
-     75
-    ]
-   ],
-   "role": "Character"
-  },
-  {
    "name": "Neurotyrant",
    "sizes": [
     [
@@ -421,16 +411,6 @@
    "role": "Beast"
   },
   {
-   "name": "Barbed Hierodule (Legends)",
-   "sizes": [
-    [
-     1,
-     340
-    ]
-   ],
-   "role": "Monster"
-  },
-  {
    "name": "Carnifexes",
    "sizes": [
     [
@@ -440,16 +420,6 @@
     [
      2,
      180
-    ]
-   ],
-   "role": "Monster"
-  },
-  {
-   "name": "Dimachaeron (Legends)",
-   "sizes": [
-    [
-     1,
-     200
     ]
    ],
    "role": "Monster"
@@ -575,16 +545,6 @@
    "role": "Monster"
   },
   {
-   "name": "Scythed Hierodule (Legends)",
-   "sizes": [
-    [
-     1,
-     330
-    ]
-   ],
-   "role": "Monster"
-  },
-  {
    "name": "Sporocyst",
    "sizes": [
     [
@@ -638,16 +598,6 @@
     [
      3,
      50
-    ]
-   ],
-   "role": "Swarm"
-  },
-  {
-   "name": "Sky-Slasher Swarms (Legends)",
-   "sizes": [
-    [
-     3,
-     60
     ]
    ],
    "role": "Swarm"

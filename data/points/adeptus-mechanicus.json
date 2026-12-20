@@ -25,16 +25,6 @@
    "role": "Epic Hero"
   },
   {
-   "name": "X-101 (Legends)",
-   "sizes": [
-    [
-     1,
-     40
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
    "name": "Cybernetica Datasmith",
    "sizes": [
     [
@@ -229,34 +219,6 @@
    "role": "Infantry"
   },
   {
-   "name": "Secutarii Hoplites (Legends)",
-   "sizes": [
-    [
-     5,
-     65
-    ],
-    [
-     10,
-     130
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
-   "name": "Secutarii Peltasts (Legends)",
-   "sizes": [
-    [
-     5,
-     50
-    ],
-    [
-     10,
-     100
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
    "name": "Servitor Battleclade",
    "sizes": [
     [
@@ -436,16 +398,6 @@
     [
      3,
      170
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Terrax-Pattern Termite (Legends)",
-   "sizes": [
-    [
-     1,
-     200
     ]
    ],
    "role": "Vehicle"

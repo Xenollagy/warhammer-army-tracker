@@ -75,40 +75,6 @@
    "role": "Epic Hero"
   },
   {
-   "name": "Deathwing Strikemaster (Legends)",
-   "sizes": [
-    [
-     1,
-     80
-    ]
-   ],
-   "role": "Character"
-  },
-  {
-   "name": "Ravenwing Talonmaster (Legends)",
-   "sizes": [
-    [
-     1,
-     105
-    ]
-   ],
-   "role": "Character"
-  },
-  {
-   "name": "Deathwing Command Squad (Legends)",
-   "sizes": [
-    [
-     5,
-     200
-    ],
-    [
-     10,
-     400
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
    "name": "Deathwing Knights",
    "sizes": [
     [

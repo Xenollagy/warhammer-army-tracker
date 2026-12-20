@@ -5,16 +5,6 @@
  "url": "https://warmind.online/factions/grey-knights",
  "units": [
   {
-   "name": "Brother-Captain Stern (Legends)",
-   "sizes": [
-    [
-     1,
-     90
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
    "name": "Castellan Crowe",
    "sizes": [
     [
@@ -30,16 +20,6 @@
     [
      1,
      120
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
-   "name": "Kaldor Draigo (Legends)",
-   "sizes": [
-    [
-     1,
-     125
     ]
    ],
    "role": "Epic Hero"
@@ -225,26 +205,6 @@
    "role": "Infantry"
   },
   {
-   "name": "Servitors (Legends)",
-   "sizes": [
-    [
-     4,
-     60
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
-   "name": "Grey Knights Dreadnought (Legends)",
-   "sizes": [
-    [
-     1,
-     160
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
    "name": "Grey Knights Thunderhawk Gunship",
    "sizes": [
     [
@@ -323,16 +283,6 @@
     ]
    ],
    "role": "Vehicle"
-  },
-  {
-   "name": "Grey Knights Relic Razorback (Legends)",
-   "sizes": [
-    [
-     1,
-     95
-    ]
-   ],
-   "role": "Dedicated Transport"
   },
   {
    "name": "Razorback",

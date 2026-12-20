@@ -5,16 +5,6 @@
  "url": "https://warmind.online/factions/aeldari",
  "units": [
   {
-   "name": "Amallyn Shadowguide (Legends)",
-   "sizes": [
-    [
-     1,
-     75
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
    "name": "Asurmen",
    "sizes": [
     [
@@ -65,41 +55,11 @@
    "role": "Epic Hero"
   },
   {
-   "name": "Illic Nightspear (Legends)",
-   "sizes": [
-    [
-     1,
-     70
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
-   "name": "Irillyth (Legends)",
-   "sizes": [
-    [
-     1,
-     105
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
    "name": "Jain Zar",
    "sizes": [
     [
      1,
      105
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
-   "name": "Karandras (Legends)",
-   "sizes": [
-    [
-     1,
-     90
     ]
    ],
    "role": "Epic Hero"
@@ -195,31 +155,11 @@
    "role": "Character"
   },
   {
-   "name": "Autarch Skyrunner (Legends)",
-   "sizes": [
-    [
-     1,
-     90
-    ]
-   ],
-   "role": "Character"
-  },
-  {
    "name": "Autarch Wayleaper",
    "sizes": [
     [
      1,
      70
-    ]
-   ],
-   "role": "Character"
-  },
-  {
-   "name": "Bonesinger (Legends)",
-   "sizes": [
-    [
-     1,
-     45
     ]
    ],
    "role": "Character"
@@ -399,28 +339,6 @@
    "role": "Battleline"
   },
   {
-   "name": "Corsair Reaver Band (Legends)",
-   "sizes": [
-    [
-     5,
-     125
-    ],
-    [
-     6,
-     150
-    ],
-    [
-     10,
-     250
-    ],
-    [
-     11,
-     275
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
    "name": "Corsair Skyreavers",
    "sizes": [
     [
@@ -524,20 +442,6 @@
     [
      10,
      110
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
-   "name": "Shadow Spectres (Legends)",
-   "sizes": [
-    [
-     5,
-     115
-    ],
-    [
-     10,
-     230
     ]
    ],
    "role": "Infantry"
@@ -675,28 +579,6 @@
    "role": "Infantry"
   },
   {
-   "name": "Corsair Cloud Dancer Band (Legends)",
-   "sizes": [
-    [
-     3,
-     125
-    ],
-    [
-     4,
-     150
-    ],
-    [
-     6,
-     210
-    ],
-    [
-     7,
-     245
-    ]
-   ],
-   "role": "Mounted"
-  },
-  {
    "name": "Dragon Knights",
    "sizes": [
     [
@@ -815,16 +697,6 @@
    "role": "Monster"
   },
   {
-   "name": "Skathach Wraithknight (Legends)",
-   "sizes": [
-    [
-     1,
-     490
-    ]
-   ],
-   "role": "Monster"
-  },
-  {
    "name": "Wraithknight",
    "sizes": [
     [
@@ -853,26 +725,6 @@
     ]
    ],
    "role": "Monster"
-  },
-  {
-   "name": "Wraithseer (Legends)",
-   "sizes": [
-    [
-     1,
-     160
-    ]
-   ],
-   "role": "Monster"
-  },
-  {
-   "name": "Cobra (Legends)",
-   "sizes": [
-    [
-     1,
-     415
-    ]
-   ],
-   "role": "Vehicle"
   },
   {
    "name": "Crimson Hunter",
@@ -905,41 +757,11 @@
    "role": "Vehicle"
   },
   {
-   "name": "Firestorm (Legends)",
-   "sizes": [
-    [
-     1,
-     115
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
    "name": "Hemlock Wraithfighter",
    "sizes": [
     [
      1,
      140
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Hornet (Legends)",
-   "sizes": [
-    [
-     1,
-     100
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Lynx (Legends)",
-   "sizes": [
-    [
-     1,
-     180
     ]
    ],
    "role": "Vehicle"
@@ -955,36 +777,6 @@
    "role": "Vehicle"
   },
   {
-   "name": "Nightwing (Legends)",
-   "sizes": [
-    [
-     1,
-     150
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Phoenix (Legends)",
-   "sizes": [
-    [
-     1,
-     175
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Scorpion (Legends)",
-   "sizes": [
-    [
-     1,
-     410
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
    "name": "Starfangs",
    "sizes": [
     [
@@ -994,26 +786,6 @@
     [
      2,
      140
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Vampire Hunter (Legends)",
-   "sizes": [
-    [
-     1,
-     460
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Vampire Raider (Legends)",
-   "sizes": [
-    [
-     1,
-     430
     ]
    ],
    "role": "Vehicle"
@@ -1055,36 +827,6 @@
     ]
    ],
    "role": "Vehicle"
-  },
-  {
-   "name": "Warp Hunter (Legends)",
-   "sizes": [
-    [
-     1,
-     145
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Wasp Assault Walker (Legends)",
-   "sizes": [
-    [
-     1,
-     95
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Webway Gate (Legends)",
-   "sizes": [
-    [
-     2,
-     105
-    ]
-   ],
-   "role": "Fortification"
   },
   {
    "name": "Starweaver",

@@ -15,26 +15,6 @@
    "role": "Epic Hero"
   },
   {
-   "name": "Brother Corbulo (Legends)",
-   "sizes": [
-    [
-     1,
-     75
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
-   "name": "Captain Tycho (Legends)",
-   "sizes": [
-    [
-     1,
-     75
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
    "name": "Chief Librarian Mephiston",
    "sizes": [
     [
@@ -55,16 +35,6 @@
    "role": "Epic Hero"
   },
   {
-   "name": "Gabriel Seth (Legends)",
-   "sizes": [
-    [
-     1,
-     90
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
    "name": "Lemartes",
    "sizes": [
     [
@@ -80,16 +50,6 @@
     [
      1,
      110
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
-   "name": "Tycho the Lost (Legends)",
-   "sizes": [
-    [
-     1,
-     90
     ]
    ],
    "role": "Epic Hero"
@@ -145,16 +105,6 @@
    "role": "Character"
   },
   {
-   "name": "Sanguinary Priest with Jump Pack (Legends)",
-   "sizes": [
-    [
-     1,
-     100
-    ]
-   ],
-   "role": "Character"
-  },
-  {
    "name": "Death Company Marines",
    "sizes": [
     [
@@ -164,48 +114,6 @@
     [
      10,
      170
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
-   "name": "Death Company Marines with Bolt Rifles (Legends)",
-   "sizes": [
-    [
-     5,
-     80
-    ],
-    [
-     10,
-     155
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
-   "name": "Death Company Marines with Boltguns (Legends)",
-   "sizes": [
-    [
-     5,
-     125
-    ],
-    [
-     10,
-     250
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
-   "name": "Death Company Marines with Boltguns and Jump Packs (Legends)",
-   "sizes": [
-    [
-     5,
-     140
-    ],
-    [
-     10,
-     280
     ]
    ],
    "role": "Infantry"
@@ -254,36 +162,6 @@
     [
      1,
      165
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Death Company Dreadnought with Magna-Grapple (Legends)",
-   "sizes": [
-    [
-     1,
-     145
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Furioso Dreadnought (Legends)",
-   "sizes": [
-    [
-     1,
-     150
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Librarian Dreadnought (Legends)",
-   "sizes": [
-    [
-     1,
-     170
     ]
    ],
    "role": "Vehicle"

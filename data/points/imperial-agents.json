@@ -55,16 +55,6 @@
    "role": "Epic Hero"
   },
   {
-   "name": "Inquisitor Eisenhorn (Legends)",
-   "sizes": [
-    [
-     1,
-     65
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
    "name": "Inquisitor Greyfax",
    "sizes": [
     [
@@ -75,71 +65,11 @@
    "role": "Epic Hero"
   },
   {
-   "name": "Inquisitor Karamazov (Legends)",
-   "sizes": [
-    [
-     1,
-     140
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
    "name": "Inquisitor Kroyle",
    "sizes": [
     [
      1,
      100
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
-   "name": "Inquisitor Ostromandeus (Legends)",
-   "sizes": [
-    [
-     2,
-     65
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
-   "name": "Janus Draik (Legends)",
-   "sizes": [
-    [
-     1,
-     40
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
-   "name": "Kill Team Cassius (Legends)",
-   "sizes": [
-    [
-     11,
-     220
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
-   "name": "Neyam Shai Murad (Legends)",
-   "sizes": [
-    [
-     1,
-     40
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
-   "name": "UR-025 (Legends)",
-   "sizes": [
-    [
-     1,
-     55
     ]
    ],
    "role": "Epic Hero"
@@ -170,26 +100,6 @@
     [
      1,
      55
-    ]
-   ],
-   "role": "Character"
-  },
-  {
-   "name": "Inquisitor in Terminator Armour (Legends)",
-   "sizes": [
-    [
-     1,
-     70
-    ]
-   ],
-   "role": "Character"
-  },
-  {
-   "name": "Jokaero Weaponsmith (Legends)",
-   "sizes": [
-    [
-     1,
-     30
     ]
    ],
    "role": "Character"
@@ -283,67 +193,11 @@
    "role": "Battleline"
   },
   {
-   "name": "Daemonhost (Legends)",
-   "sizes": [
-    [
-     1,
-     40
-    ],
-    [
-     2,
-     80
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
-   "name": "Damned Legionnaires (Legends)",
-   "sizes": [
-    [
-     5,
-     90
-    ],
-    [
-     10,
-     180
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
-   "name": "Deathwatch Terminator Squad (Legends)",
-   "sizes": [
-    [
-     5,
-     210
-    ],
-    [
-     10,
-     420
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
    "name": "Exaction Squad",
    "sizes": [
     [
      11,
      80
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
-   "name": "Fortis Kill Team (Legends)",
-   "sizes": [
-    [
-     5,
-     100
-    ],
-    [
-     10,
-     200
     ]
    ],
    "role": "Infantry"
@@ -359,20 +213,6 @@
    "role": "Infantry"
   },
   {
-   "name": "Indomitor Kill Team (Legends)",
-   "sizes": [
-    [
-     5,
-     120
-    ],
-    [
-     10,
-     240
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
    "name": "Inquisitorial Agents",
    "sizes": [
     [
@@ -382,20 +222,6 @@
     [
      12,
      100
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
-   "name": "Proteus Kill Team (Legends)",
-   "sizes": [
-    [
-     5,
-     160
-    ],
-    [
-     10,
-     320
     ]
    ],
    "role": "Infantry"
@@ -421,20 +247,6 @@
    "role": "Infantry"
   },
   {
-   "name": "Spectrus Kill Team (Legends)",
-   "sizes": [
-    [
-     5,
-     90
-    ],
-    [
-     10,
-     180
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
    "name": "Subductor Squad",
    "sizes": [
     [
@@ -453,20 +265,6 @@
     ]
    ],
    "role": "Infantry"
-  },
-  {
-   "name": "Veteran Bike Squad (Legends)",
-   "sizes": [
-    [
-     3,
-     70
-    ],
-    [
-     6,
-     140
-    ]
-   ],
-   "role": "Mounted"
   },
   {
    "name": "Corvus Blackstar",

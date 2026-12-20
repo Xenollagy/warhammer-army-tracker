@@ -35,31 +35,11 @@
    "role": "Epic Hero"
   },
   {
-   "name": "Urien Rakarth (Legends)",
-   "sizes": [
-    [
-     1,
-     80
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
    "name": "Archon",
    "sizes": [
     [
      1,
      80
-    ]
-   ],
-   "role": "Character"
-  },
-  {
-   "name": "Beastmaster (Legends)",
-   "sizes": [
-    [
-     7,
-     135
     ]
    ],
    "role": "Character"
@@ -121,30 +101,6 @@
     ]
    ],
    "role": "Battleline"
-  },
-  {
-   "name": "Court of the Archon (Legends)",
-   "sizes": [
-    [
-     4,
-     95
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
-   "name": "Grotesques (Legends)",
-   "sizes": [
-    [
-     3,
-     80
-    ],
-    [
-     6,
-     170
-    ]
-   ],
-   "role": "Infantry"
   },
   {
    "name": "Hand of the Archon",
@@ -271,41 +227,11 @@
    "role": "Vehicle"
   },
   {
-   "name": "Raven Strike Fighter (Legends)",
-   "sizes": [
-    [
-     1,
-     170
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
    "name": "Razorwing Jetfighter",
    "sizes": [
     [
      1,
      155
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Reaper (Legends)",
-   "sizes": [
-    [
-     1,
-     115
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Tantalus (Legends)",
-   "sizes": [
-    [
-     1,
-     230
     ]
    ],
    "role": "Vehicle"

@@ -15,61 +15,11 @@
    "role": "Epic Hero"
   },
   {
-   "name": "Boss Zagstruk (Legends)",
-   "sizes": [
-    [
-     1,
-     90
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
-   "name": "Da Red Gobbo (Legends)",
-   "sizes": [
-    [
-     1,
-     40
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
-   "name": "Da Red Gobbo's Squigmobile (Legends)",
-   "sizes": [
-    [
-     1,
-     60
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
    "name": "Ghazghkull Thraka",
    "sizes": [
     [
      1,
      290
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
-   "name": "Kaptin Badrukk (Legends)",
-   "sizes": [
-    [
-     1,
-     80
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
-   "name": "Mad Dok Grotsnik (Legends)",
-   "sizes": [
-    [
-     1,
-     65
     ]
    ],
    "role": "Epic Hero"
@@ -90,16 +40,6 @@
     [
      1,
      175
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
-   "name": "Ufthak Blackhawk (Legends)",
-   "sizes": [
-    [
-     1,
-     70
     ]
    ],
    "role": "Epic Hero"
@@ -185,26 +125,6 @@
    "role": "Character"
   },
   {
-   "name": "Big Mek on Warbike (Legends)",
-   "sizes": [
-    [
-     1,
-     105
-    ]
-   ],
-   "role": "Character"
-  },
-  {
-   "name": "Big Mek with Kustom Force Field (Legends)",
-   "sizes": [
-    [
-     1,
-     55
-    ]
-   ],
-   "role": "Character"
-  },
-  {
    "name": "Big Mek with Shokk Attack Gun",
    "sizes": [
     [
@@ -265,16 +185,6 @@
    "role": "Character"
   },
   {
-   "name": "Painboy on Warbike (Legends)",
-   "sizes": [
-    [
-     1,
-     85
-    ]
-   ],
-   "role": "Character"
-  },
-  {
    "name": "Runtherd",
    "sizes": [
     [
@@ -300,16 +210,6 @@
     [
      1,
      115
-    ]
-   ],
-   "role": "Character"
-  },
-  {
-   "name": "Warboss on Warbike (Legends)",
-   "sizes": [
-    [
-     1,
-     75
     ]
    ],
    "role": "Character"
@@ -363,20 +263,6 @@
    "role": "Infantry"
   },
   {
-   "name": "Burna Boyz (Legends)",
-   "sizes": [
-    [
-     5,
-     60
-    ],
-    [
-     10,
-     120
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
    "name": "Flash Gitz",
    "sizes": [
     [
@@ -410,20 +296,6 @@
     [
      10,
      115
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
-   "name": "Lootas (Legends)",
-   "sizes": [
-    [
-     5,
-     50
-    ],
-    [
-     10,
-     100
     ]
    ],
    "role": "Infantry"
@@ -503,40 +375,6 @@
    "role": "Mounted"
   },
   {
-   "name": "Grot Bomm Launcha (Legends)",
-   "sizes": [
-    [
-     1,
-     50
-    ]
-   ],
-   "role": "Mounted"
-  },
-  {
-   "name": "Nobz on Warbikes (Legends)",
-   "sizes": [
-    [
-     3,
-     125
-    ]
-   ],
-   "role": "Mounted"
-  },
-  {
-   "name": "Skorchas (Legends)",
-   "sizes": [
-    [
-     1,
-     45
-    ],
-    [
-     2,
-     90
-    ]
-   ],
-   "role": "Mounted"
-  },
-  {
    "name": "Squighog Boyz",
    "sizes": [
     [
@@ -609,55 +447,11 @@
    "role": "Monster"
   },
   {
-   "name": "Squiggoth (Legends)",
-   "sizes": [
-    [
-     1,
-     150
-    ]
-   ],
-   "role": "Monster"
-  },
-  {
-   "name": "Attack Fighta (Legends)",
-   "sizes": [
-    [
-     1,
-     100
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
    "name": "Battlewagon",
    "sizes": [
     [
      1,
      170
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Big Gunz (Legends)",
-   "sizes": [
-    [
-     1,
-     20
-    ],
-    [
-     2,
-     40
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Big Trakk (Legends)",
-   "sizes": [
-    [
-     1,
-     90
     ]
    ],
    "role": "Vehicle"
@@ -683,16 +477,6 @@
    "role": "Vehicle"
   },
   {
-   "name": "Chinork Warkopta (Legends)",
-   "sizes": [
-    [
-     1,
-     105
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
    "name": "Dakkajet",
    "sizes": [
     [
@@ -713,36 +497,6 @@
    "role": "Vehicle"
   },
   {
-   "name": "Deff Rolla Battle Fortress (Legends)",
-   "sizes": [
-    [
-     1,
-     250
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Deffkoptas with Big Shootas (Legends)",
-   "sizes": [
-    [
-     3,
-     130
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Fighta-Bommer (Legends)",
-   "sizes": [
-    [
-     1,
-     100
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
    "name": "Gorkanaut",
    "sizes": [
     [
@@ -753,65 +507,11 @@
    "role": "Vehicle"
   },
   {
-   "name": "Grot Mega-Tank (Legends)",
-   "sizes": [
-    [
-     1,
-     110
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Grot Tanks (Legends)",
-   "sizes": [
-    [
-     4,
-     155
-    ],
-    [
-     8,
-     310
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
    "name": "Gunwagon",
    "sizes": [
     [
      1,
      150
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Kannonwagon (Legends)",
-   "sizes": [
-    [
-     1,
-     115
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Kill Krusha (Legends)",
-   "sizes": [
-    [
-     1,
-     230
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Kill Tank (Legends)",
-   "sizes": [
-    [
-     1,
-     300
     ]
    ],
    "role": "Vehicle"
@@ -831,26 +531,6 @@
    "role": "Vehicle"
   },
   {
-   "name": "Lifta Wagon (Legends)",
-   "sizes": [
-    [
-     1,
-     135
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Mega Dread (Legends)",
-   "sizes": [
-    [
-     1,
-     225
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
    "name": "Mek Gunz",
    "sizes": [
     [
@@ -864,16 +544,6 @@
     [
      3,
      165
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Meka-Dread (Legends)",
-   "sizes": [
-    [
-     1,
-     210
     ]
    ],
    "role": "Vehicle"
@@ -942,16 +612,6 @@
     [
      1,
      135
-    ]
-   ],
-   "role": "Fortification"
-  },
-  {
-   "name": "Mekboy Workshop (Legends)",
-   "sizes": [
-    [
-     1,
-     80
     ]
    ],
    "role": "Fortification"

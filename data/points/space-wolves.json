@@ -25,81 +25,11 @@
    "role": "Epic Hero"
   },
   {
-   "name": "Canis Wolfborn (Legends)",
-   "sizes": [
-    [
-     1,
-     75
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
-   "name": "Carab Culln the Risen (Legends)",
-   "sizes": [
-    [
-     1,
-     250
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
-   "name": "Ferren Areios (Legends)",
-   "sizes": [
-    [
-     1,
-     80
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
-   "name": "Harald Deathwolf (Legends)",
-   "sizes": [
-    [
-     1,
-     85
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
-   "name": "Krom Dragongaze (Legends)",
-   "sizes": [
-    [
-     1,
-     65
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
    "name": "Logan Grimnar",
    "sizes": [
     [
      1,
      170
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
-   "name": "Logan Grimnar on Stormrider (Legends)",
-   "sizes": [
-    [
-     1,
-     180
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
-   "name": "Lukas the Trickster (Legends)",
-   "sizes": [
-    [
-     1,
-     50
     ]
    ],
    "role": "Epic Hero"
@@ -160,26 +90,6 @@
     [
      1,
      95
-    ]
-   ],
-   "role": "Character"
-  },
-  {
-   "name": "Ancient on Bike (Legends)",
-   "sizes": [
-    [
-     1,
-     90
-    ]
-   ],
-   "role": "Character"
-  },
-  {
-   "name": "Apothecary on Bike (Legends)",
-   "sizes": [
-    [
-     1,
-     65
     ]
    ],
    "role": "Character"
@@ -295,36 +205,6 @@
    "role": "Character"
   },
   {
-   "name": "Company Champion on Bike (Legends)",
-   "sizes": [
-    [
-     1,
-     60
-    ]
-   ],
-   "role": "Character"
-  },
-  {
-   "name": "Cyberwolf (Legends)",
-   "sizes": [
-    [
-     1,
-     20
-    ]
-   ],
-   "role": "Character"
-  },
-  {
-   "name": "Imperial Space Marine (Legends)",
-   "sizes": [
-    [
-     1,
-     40
-    ]
-   ],
-   "role": "Character"
-  },
-  {
    "name": "Iron Priest",
    "sizes": [
     [
@@ -375,26 +255,6 @@
    "role": "Character"
   },
   {
-   "name": "Librarian on Bike (Legends)",
-   "sizes": [
-    [
-     1,
-     80
-    ]
-   ],
-   "role": "Character"
-  },
-  {
-   "name": "Librarian with Jump Pack (Legends)",
-   "sizes": [
-    [
-     1,
-     75
-    ]
-   ],
-   "role": "Character"
-  },
-  {
    "name": "Lieutenant",
    "sizes": [
     [
@@ -415,31 +275,11 @@
    "role": "Character"
   },
   {
-   "name": "Lieutenant in Reiver Armour (Legends)",
-   "sizes": [
-    [
-     1,
-     45
-    ]
-   ],
-   "role": "Character"
-  },
-  {
    "name": "Lieutenant with Combi-Weapon",
    "sizes": [
     [
      1,
      85
-    ]
-   ],
-   "role": "Character"
-  },
-  {
-   "name": "Primaris Company Champion (Legends)",
-   "sizes": [
-    [
-     1,
-     55
     ]
    ],
    "role": "Character"
@@ -455,81 +295,11 @@
    "role": "Character"
   },
   {
-   "name": "Techmarine on Bike (Legends)",
-   "sizes": [
-    [
-     1,
-     110
-    ]
-   ],
-   "role": "Character"
-  },
-  {
    "name": "Wolf Guard Battle Leader",
    "sizes": [
     [
      1,
      80
-    ]
-   ],
-   "role": "Character"
-  },
-  {
-   "name": "Wolf Guard Battle Leader in Terminator Armour (Legends)",
-   "sizes": [
-    [
-     1,
-     75
-    ]
-   ],
-   "role": "Character"
-  },
-  {
-   "name": "Wolf Guard Battle Leader on Thunderwolf (Legends)",
-   "sizes": [
-    [
-     1,
-     80
-    ]
-   ],
-   "role": "Character"
-  },
-  {
-   "name": "Wolf Guard Pack Leader (Legends)",
-   "sizes": [
-    [
-     1,
-     30
-    ]
-   ],
-   "role": "Character"
-  },
-  {
-   "name": "Wolf Guard Pack Leader in Terminator Armour (Legends)",
-   "sizes": [
-    [
-     1,
-     40
-    ]
-   ],
-   "role": "Character"
-  },
-  {
-   "name": "Wolf Guard Pack Leader with Jump Pack (Legends)",
-   "sizes": [
-    [
-     1,
-     35
-    ]
-   ],
-   "role": "Character"
-  },
-  {
-   "name": "Wolf Lord on Thunderwolf (Legends)",
-   "sizes": [
-    [
-     1,
-     100
     ]
    ],
    "role": "Character"
@@ -639,44 +409,6 @@
    "role": "Infantry"
   },
   {
-   "name": "Assault Squad (Legends)",
-   "sizes": [
-    [
-     5,
-     95
-    ],
-    [
-     10,
-     190
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
-   "name": "Assault Squad with Jump Packs (Legends)",
-   "sizes": [
-    [
-     5,
-     115
-    ],
-    [
-     10,
-     230
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
-   "name": "Astartes Servitors (Legends)",
-   "sizes": [
-    [
-     4,
-     55
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
    "name": "Bladeguard Veteran Squad",
    "sizes": [
     [
@@ -686,44 +418,6 @@
     [
      6,
      190
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
-   "name": "Centurion Assault Squad (Legends)",
-   "sizes": [
-    [
-     3,
-     150
-    ],
-    [
-     6,
-     300
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
-   "name": "Centurion Devastator Squad (Legends)",
-   "sizes": [
-    [
-     3,
-     175
-    ],
-    [
-     6,
-     350
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
-   "name": "Command Squad (Legends)",
-   "sizes": [
-    [
-     5,
-     165
     ]
    ],
    "role": "Infantry"
@@ -811,20 +505,6 @@
    "role": "Infantry"
   },
   {
-   "name": "Hounds of Morkai (Legends)",
-   "sizes": [
-    [
-     5,
-     95
-    ],
-    [
-     10,
-     190
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
    "name": "Inceptor Squad",
    "sizes": [
     [
@@ -881,20 +561,6 @@
    "role": "Infantry"
   },
   {
-   "name": "Long Fangs (Legends)",
-   "sizes": [
-    [
-     5,
-     120
-    ],
-    [
-     6,
-     145
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
    "name": "Reiver Squad",
    "sizes": [
     [
@@ -904,34 +570,6 @@
     [
      10,
      165
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
-   "name": "Relic Terminator Squad (Legends)",
-   "sizes": [
-    [
-     5,
-     200
-    ],
-    [
-     10,
-     400
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
-   "name": "Scout Sniper Squad (Legends)",
-   "sizes": [
-    [
-     5,
-     75
-    ],
-    [
-     10,
-     150
     ]
    ],
    "role": "Infantry"
@@ -951,24 +589,6 @@
    "role": "Infantry"
   },
   {
-   "name": "Skyclaws (Legends)",
-   "sizes": [
-    [
-     5,
-     90
-    ],
-    [
-     10,
-     165
-    ],
-    [
-     15,
-     240
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
    "name": "Sternguard Veteran Squad",
    "sizes": [
     [
@@ -978,16 +598,6 @@
     [
      10,
      210
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
-   "name": "Suppressor Squad (Legends)",
-   "sizes": [
-    [
-     3,
-     85
     ]
    ],
    "role": "Infantry"
@@ -1021,20 +631,6 @@
    "role": "Infantry"
   },
   {
-   "name": "Vanguard Veteran Squad (Legends)",
-   "sizes": [
-    [
-     5,
-     120
-    ],
-    [
-     10,
-     240
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
    "name": "Vanguard Veteran Squad with Jump Packs",
    "sizes": [
     [
@@ -1044,20 +640,6 @@
     [
      10,
      210
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
-   "name": "Wolf Guard (Legends)",
-   "sizes": [
-    [
-     5,
-     85
-    ],
-    [
-     10,
-     170
     ]
    ],
    "role": "Infantry"
@@ -1119,52 +701,6 @@
    "role": "Infantry"
   },
   {
-   "name": "Attack Bike Squad (Legends)",
-   "sizes": [
-    [
-     1,
-     55
-    ],
-    [
-     2,
-     110
-    ],
-    [
-     3,
-     165
-    ]
-   ],
-   "role": "Mounted"
-  },
-  {
-   "name": "Bike Squad (Legends)",
-   "sizes": [
-    [
-     3,
-     80
-    ],
-    [
-     6,
-     160
-    ]
-   ],
-   "role": "Mounted"
-  },
-  {
-   "name": "Company Veterans on Bikes (Legends)",
-   "sizes": [
-    [
-     2,
-     110
-    ],
-    [
-     5,
-     275
-    ]
-   ],
-   "role": "Mounted"
-  },
-  {
    "name": "Invader ATVs",
    "sizes": [
     [
@@ -1188,20 +724,6 @@
     [
      6,
      180
-    ]
-   ],
-   "role": "Mounted"
-  },
-  {
-   "name": "Scout Bike Squad (Legends)",
-   "sizes": [
-    [
-     3,
-     75
-    ],
-    [
-     6,
-     150
     ]
    ],
    "role": "Mounted"
@@ -1265,116 +787,6 @@
    "role": "Vehicle"
   },
   {
-   "name": "Caestus Assault Ram (Legends)",
-   "sizes": [
-    [
-     1,
-     215
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Cerberus (Legends)",
-   "sizes": [
-    [
-     1,
-     270
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Chaplain Venerable Dreadnought (Legends)",
-   "sizes": [
-    [
-     1,
-     150
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Deathstorm Drop Pod (Legends)",
-   "sizes": [
-    [
-     1,
-     95
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Deimos Predator (Legends)",
-   "sizes": [
-    [
-     1,
-     115
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Deredeo Dreadnought (Legends)",
-   "sizes": [
-    [
-     1,
-     160
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Dreadnought (Legends)",
-   "sizes": [
-    [
-     1,
-     135
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Dreadnought Drop Pod (Legends)",
-   "sizes": [
-    [
-     1,
-     75
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Falchion (Legends)",
-   "sizes": [
-    [
-     1,
-     420
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Fellblade (Legends)",
-   "sizes": [
-    [
-     1,
-     480
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Fire Raptor Gunship (Legends)",
-   "sizes": [
-    [
-     1,
-     290
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
    "name": "Firestrike Servo-turrets",
    "sizes": [
     [
@@ -1419,51 +831,11 @@
    "role": "Vehicle"
   },
   {
-   "name": "Hunter (Legends)",
-   "sizes": [
-    [
-     1,
-     100
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
    "name": "Invictor Tactical Warsuit",
    "sizes": [
     [
      1,
      145
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Ironclad Dreadnought (Legends)",
-   "sizes": [
-    [
-     1,
-     150
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Javelin Attack Speeder (Legends)",
-   "sizes": [
-    [
-     1,
-     110
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Kratos (Legends)",
-   "sizes": [
-    [
-     1,
-     240
     ]
    ],
    "role": "Vehicle"
@@ -1479,57 +851,7 @@
    "role": "Vehicle"
   },
   {
-   "name": "Land Raider Achilles (Legends)",
-   "sizes": [
-    [
-     1,
-     230
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
    "name": "Land Raider Crusader",
-   "sizes": [
-    [
-     1,
-     220
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Land Raider Excelsior (Legends)",
-   "sizes": [
-    [
-     1,
-     250
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Land Raider Helios (Legends)",
-   "sizes": [
-    [
-     1,
-     220
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Land Raider Prometheus (Legends)",
-   "sizes": [
-    [
-     1,
-     250
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Land Raider Proteus (Legends)",
    "sizes": [
     [
      1,
@@ -1559,111 +881,11 @@
    "role": "Vehicle"
   },
   {
-   "name": "Land Speeder Tempest (Legends)",
-   "sizes": [
-    [
-     1,
-     95
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Land Speeder Tornado (Legends)",
-   "sizes": [
-    [
-     1,
-     95
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Land Speeder Typhoon (Legends)",
-   "sizes": [
-    [
-     1,
-     100
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Leviathan Dreadnought (Legends)",
-   "sizes": [
-    [
-     1,
-     160
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Mastodon (Legends)",
-   "sizes": [
-    [
-     1,
-     540
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Mortis Dreadnought (Legends)",
-   "sizes": [
-    [
-     1,
-     130
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Predator Annihilator (Legends)",
-   "sizes": [
-    [
-     1,
-     135
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Predator Destructor (Legends)",
-   "sizes": [
-    [
-     1,
-     140
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Rapier Carrier (Legends)",
-   "sizes": [
-    [
-     1,
-     90
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
    "name": "Redemptor Dreadnought",
    "sizes": [
     [
      1,
      180
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Relic Contemptor Dreadnought (Legends)",
-   "sizes": [
-    [
-     1,
-     140
     ]
    ],
    "role": "Vehicle"
@@ -1684,66 +906,6 @@
     [
      1,
      270
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Rhino Primaris (Legends)",
-   "sizes": [
-    [
-     1,
-     95
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Sicaran (Legends)",
-   "sizes": [
-    [
-     1,
-     180
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Sokar-Pattern Stormbird (Legends)",
-   "sizes": [
-    [
-     1,
-     900
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Spartan (Legends)",
-   "sizes": [
-    [
-     1,
-     300
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Stalker (Legends)",
-   "sizes": [
-    [
-     1,
-     140
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Storm Eagle Gunship (Legends)",
-   "sizes": [
-    [
-     1,
-     250
     ]
    ],
    "role": "Vehicle"
@@ -1779,139 +941,11 @@
    "role": "Vehicle"
   },
   {
-   "name": "Stormfang Gunship (Legends)",
-   "sizes": [
-    [
-     1,
-     300
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Stormhawk Interceptor (Legends)",
-   "sizes": [
-    [
-     1,
-     155
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Stormraven Gunship (Legends)",
-   "sizes": [
-    [
-     1,
-     280
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Stormtalon Gunship (Legends)",
-   "sizes": [
-    [
-     1,
-     165
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Stormwolf (Legends)",
-   "sizes": [
-    [
-     1,
-     250
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Tarantula Air Defence Battery (Legends)",
-   "sizes": [
-    [
-     1,
-     70
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Tarantula Sentry Battery (Legends)",
-   "sizes": [
-    [
-     1,
-     30
-    ],
-    [
-     2,
-     60
-    ],
-    [
-     3,
-     90
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Terminus Ultra (Legends)",
-   "sizes": [
-    [
-     1,
-     285
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Terrax-Pattern Termite (Legends)",
-   "sizes": [
-    [
-     1,
-     200
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Thunderfire Cannon (Legends)",
-   "sizes": [
-    [
-     2,
-     90
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
    "name": "Thunderhawk Gunship",
    "sizes": [
     [
      1,
      850
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Thunderhawk Transporter (Legends)",
-   "sizes": [
-    [
-     1,
-     495
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Typhon (Legends)",
-   "sizes": [
-    [
-     1,
-     320
     ]
    ],
    "role": "Vehicle"
@@ -1927,46 +961,6 @@
    "role": "Vehicle"
   },
   {
-   "name": "Vindicator (Legends)",
-   "sizes": [
-    [
-     1,
-     185
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Vindicator Laser Destroyer (Legends)",
-   "sizes": [
-    [
-     1,
-     175
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Whirlwind (Legends)",
-   "sizes": [
-    [
-     1,
-     175
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Whirlwind Scorpius (Legends)",
-   "sizes": [
-    [
-     1,
-     115
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
    "name": "Wulfen Dreadnought",
    "sizes": [
     [
@@ -1975,26 +969,6 @@
     ]
    ],
    "role": "Vehicle"
-  },
-  {
-   "name": "Xiphon Interceptor (Legends)",
-   "sizes": [
-    [
-     1,
-     115
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Hammerfall Bunker (Legends)",
-   "sizes": [
-    [
-     1,
-     175
-    ]
-   ],
-   "role": "Fortification"
   },
   {
    "name": "Drop Pod",
@@ -2012,36 +986,6 @@
     [
      1,
      90
-    ]
-   ],
-   "role": "Dedicated Transport"
-  },
-  {
-   "name": "Land Speeder Storm (Legends)",
-   "sizes": [
-    [
-     1,
-     70
-    ]
-   ],
-   "role": "Dedicated Transport"
-  },
-  {
-   "name": "Razorback (Legends)",
-   "sizes": [
-    [
-     1,
-     95
-    ]
-   ],
-   "role": "Dedicated Transport"
-  },
-  {
-   "name": "Relic Razorback (Legends)",
-   "sizes": [
-    [
-     1,
-     105
     ]
    ],
    "role": "Dedicated Transport"

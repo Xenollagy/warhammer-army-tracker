@@ -105,56 +105,6 @@
    "role": "Character"
   },
   {
-   "name": "Chaos Lord on Bike (Legends)",
-   "sizes": [
-    [
-     1,
-     95
-    ]
-   ],
-   "role": "Character"
-  },
-  {
-   "name": "Chaos Lord on Disc of Tzeentch (Legends)",
-   "sizes": [
-    [
-     1,
-     100
-    ]
-   ],
-   "role": "Character"
-  },
-  {
-   "name": "Chaos Lord on Juggernaut (Legends)",
-   "sizes": [
-    [
-     1,
-     115
-    ]
-   ],
-   "role": "Character"
-  },
-  {
-   "name": "Chaos Lord on Palanquin of Nurgle (Legends)",
-   "sizes": [
-    [
-     1,
-     90
-    ]
-   ],
-   "role": "Character"
-  },
-  {
-   "name": "Chaos Lord on Steed of Slaanesh (Legends)",
-   "sizes": [
-    [
-     1,
-     100
-    ]
-   ],
-   "role": "Character"
-  },
-  {
    "name": "Chaos Lord with Jump Pack",
    "sizes": [
     [
@@ -190,16 +140,6 @@
     [
      5,
      90
-    ]
-   ],
-   "role": "Character"
-  },
-  {
-   "name": "Exalted Champion (Legends)",
-   "sizes": [
-    [
-     1,
-     70
     ]
    ],
    "role": "Character"
@@ -265,26 +205,6 @@
    "role": "Character"
   },
   {
-   "name": "Renegade Enforcer (Legends)",
-   "sizes": [
-    [
-     1,
-     65
-    ]
-   ],
-   "role": "Character"
-  },
-  {
-   "name": "Rogue Psyker (Legends)",
-   "sizes": [
-    [
-     1,
-     60
-    ]
-   ],
-   "role": "Character"
-  },
-  {
    "name": "Sorcerer",
    "sizes": [
     [
@@ -296,46 +216,6 @@
   },
   {
    "name": "Sorcerer in Terminator Armour",
-   "sizes": [
-    [
-     1,
-     85
-    ]
-   ],
-   "role": "Character"
-  },
-  {
-   "name": "Sorcerer on Bike (Legends)",
-   "sizes": [
-    [
-     1,
-     75
-    ]
-   ],
-   "role": "Character"
-  },
-  {
-   "name": "Sorcerer on Disc of Tzeentch (Legends)",
-   "sizes": [
-    [
-     1,
-     80
-    ]
-   ],
-   "role": "Character"
-  },
-  {
-   "name": "Sorcerer on Palanquin of Nurgle (Legends)",
-   "sizes": [
-    [
-     1,
-     80
-    ]
-   ],
-   "role": "Character"
-  },
-  {
-   "name": "Sorcerer on Steed of Slaanesh (Legends)",
    "sizes": [
     [
      1,
@@ -374,20 +254,6 @@
     [
      20,
      90
-    ]
-   ],
-   "role": "Battleline"
-  },
-  {
-   "name": "Cultist Mob with Firearms (Legends)",
-   "sizes": [
-    [
-     10,
-     50
-    ],
-    [
-     20,
-     100
     ]
    ],
    "role": "Battleline"
@@ -505,16 +371,6 @@
    "role": "Infantry"
   },
   {
-   "name": "Gellerpox Infected (Legends)",
-   "sizes": [
-    [
-     7,
-     125
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
    "name": "Havocs",
    "sizes": [
     [
@@ -530,16 +386,6 @@
     [
      3,
      165
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
-   "name": "Negavolt Cultists (Legends)",
-   "sizes": [
-    [
-     4,
-     55
     ]
    ],
    "role": "Infantry"
@@ -621,36 +467,6 @@
    "role": "Infantry"
   },
   {
-   "name": "Renegade Heavy Weapons Squad (Legends)",
-   "sizes": [
-    [
-     3,
-     75
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
-   "name": "Renegade Ogryn Brutes (Legends)",
-   "sizes": [
-    [
-     3,
-     95
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
-   "name": "Renegade Plague Ogryns (Legends)",
-   "sizes": [
-    [
-     3,
-     95
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
    "name": "Traitor Guardsmen Squad",
    "sizes": [
     [
@@ -699,50 +515,6 @@
    "role": "Beast"
   },
   {
-   "name": "Renegade Ogryn Beast Handler (Legends)",
-   "sizes": [
-    [
-     4,
-     40
-    ],
-    [
-     7,
-     70
-    ]
-   ],
-   "role": "Beast"
-  },
-  {
-   "name": "Blood Slaughterer (Legends)",
-   "sizes": [
-    [
-     1,
-     160
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Cerberus (Legends)",
-   "sizes": [
-    [
-     1,
-     270
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Chaos Deimos Predator (Legends)",
-   "sizes": [
-    [
-     1,
-     115
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
    "name": "Chaos Land Raider",
    "sizes": [
     [
@@ -773,31 +545,11 @@
    "role": "Vehicle"
   },
   {
-   "name": "Chaos Thunderhawk (Legends)",
-   "sizes": [
-    [
-     1,
-     840
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
    "name": "Chaos Vindicator",
    "sizes": [
     [
      1,
      170
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Decimator (Legends)",
-   "sizes": [
-    [
-     1,
-     165
     ]
    ],
    "role": "Vehicle"
@@ -813,81 +565,11 @@
    "role": "Vehicle"
   },
   {
-   "name": "Deredeo Dreadnought (Legends)",
-   "sizes": [
-    [
-     1,
-     160
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Dreadclaw Drop Pod (Legends)",
-   "sizes": [
-    [
-     1,
-     115
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Falchion (Legends)",
-   "sizes": [
-    [
-     1,
-     420
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Fellblade (Legends)",
-   "sizes": [
-    [
-     1,
-     480
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Fire Raptor Gunship (Legends)",
-   "sizes": [
-    [
-     1,
-     290
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
    "name": "Forgefiend",
    "sizes": [
     [
      1,
      155
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Greater Blight Drone (Legends)",
-   "sizes": [
-    [
-     1,
-     150
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Greater Brass Scorpion (Legends)",
-   "sizes": [
-    [
-     1,
-     500
     ]
    ],
    "role": "Vehicle"
@@ -913,101 +595,11 @@
    "role": "Vehicle"
   },
   {
-   "name": "Hell Blade (Legends)",
-   "sizes": [
-    [
-     1,
-     115
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Hell Talon (Legends)",
-   "sizes": [
-    [
-     1,
-     140
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Kharybdis Assault Claw (Legends)",
-   "sizes": [
-    [
-     1,
-     300
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
    "name": "Khorne Lord of Skulls",
    "sizes": [
     [
      1,
      450
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Kratos (Legends)",
-   "sizes": [
-    [
-     1,
-     240
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Kytan Ravager (Legends)",
-   "sizes": [
-    [
-     1,
-     400
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Land Raider Achilles (Legends)",
-   "sizes": [
-    [
-     1,
-     230
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Land Raider Proteus (Legends)",
-   "sizes": [
-    [
-     1,
-     220
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Leviathan Dreadnought (Legends)",
-   "sizes": [
-    [
-     1,
-     160
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Mastodon (Legends)",
-   "sizes": [
-    [
-     1,
-     540
     ]
    ],
    "role": "Vehicle"
@@ -1023,106 +615,6 @@
    "role": "Vehicle"
   },
   {
-   "name": "Rapier Carrier (Legends)",
-   "sizes": [
-    [
-     1,
-     90
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Relic Contemptor Dreadnought (Legends)",
-   "sizes": [
-    [
-     1,
-     140
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Sicaran Battle Tank (Legends)",
-   "sizes": [
-    [
-     1,
-     180
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Sicaran Punisher (Legends)",
-   "sizes": [
-    [
-     1,
-     160
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Sicaran Venator (Legends)",
-   "sizes": [
-    [
-     1,
-     180
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Sokar-Pattern Stormbird (Legends)",
-   "sizes": [
-    [
-     1,
-     900
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Spartan (Legends)",
-   "sizes": [
-    [
-     1,
-     300
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Storm Eagle Gunship (Legends)",
-   "sizes": [
-    [
-     1,
-     250
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Terrax-Pattern Termite (Legends)",
-   "sizes": [
-    [
-     1,
-     200
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Typhon (Legends)",
-   "sizes": [
-    [
-     1,
-     320
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
    "name": "Venomcrawler",
    "sizes": [
     [
@@ -1131,36 +623,6 @@
     ]
    ],
    "role": "Vehicle"
-  },
-  {
-   "name": "Whirlwind Scorpius (Legends)",
-   "sizes": [
-    [
-     1,
-     115
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Xiphon Interceptor (Legends)",
-   "sizes": [
-    [
-     1,
-     115
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Mutoid Vermin (Legends)",
-   "sizes": [
-    [
-     16,
-     85
-    ]
-   ],
-   "role": "Swarm"
   },
   {
    "name": "Noctilith Crown",

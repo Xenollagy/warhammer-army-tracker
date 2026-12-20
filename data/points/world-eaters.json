@@ -233,26 +233,6 @@
    "role": "Beast"
   },
   {
-   "name": "Blood Slaughterer (Legends)",
-   "sizes": [
-    [
-     1,
-     160
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Cerberus (Legends)",
-   "sizes": [
-    [
-     1,
-     270
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
    "name": "Chaos Land Raider",
    "sizes": [
     [
@@ -283,16 +263,6 @@
    "role": "Vehicle"
   },
   {
-   "name": "Chaos Thunderhawk (Legends)",
-   "sizes": [
-    [
-     1,
-     840
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
    "name": "Defiler",
    "sizes": [
     [
@@ -303,61 +273,11 @@
    "role": "Vehicle"
   },
   {
-   "name": "Deredeo Dreadnought (Legends)",
-   "sizes": [
-    [
-     1,
-     160
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Falchion (Legends)",
-   "sizes": [
-    [
-     1,
-     420
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Fellblade (Legends)",
-   "sizes": [
-    [
-     1,
-     480
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Fire Raptor Gunship (Legends)",
-   "sizes": [
-    [
-     1,
-     290
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
    "name": "Forgefiend",
    "sizes": [
     [
      1,
      150
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Greater Brass Scorpion (Legends)",
-   "sizes": [
-    [
-     1,
-     500
     ]
    ],
    "role": "Vehicle"
@@ -383,26 +303,6 @@
    "role": "Vehicle"
   },
   {
-   "name": "Hell Blade (Legends)",
-   "sizes": [
-    [
-     1,
-     115
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Hell Talon (Legends)",
-   "sizes": [
-    [
-     1,
-     140
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
    "name": "Khorne Lord of Skulls",
    "sizes": [
     [
@@ -413,191 +313,11 @@
    "role": "Vehicle"
   },
   {
-   "name": "Kratos (Legends)",
-   "sizes": [
-    [
-     1,
-     240
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Kytan Ravager (Legends)",
-   "sizes": [
-    [
-     1,
-     400
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Land Raider Achilles (Legends)",
-   "sizes": [
-    [
-     1,
-     230
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Land Raider Proteus (Legends)",
-   "sizes": [
-    [
-     1,
-     220
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Leviathan Dreadnought (Legends)",
-   "sizes": [
-    [
-     1,
-     160
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Mastodon (Legends)",
-   "sizes": [
-    [
-     1,
-     540
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
    "name": "Maulerfiend",
    "sizes": [
     [
      1,
      140
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Rapier Carrier (Legends)",
-   "sizes": [
-    [
-     1,
-     90
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Relic Contemptor Dreadnought (Legends)",
-   "sizes": [
-    [
-     1,
-     140
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Sicaran Battle Tank (Legends)",
-   "sizes": [
-    [
-     1,
-     180
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Sicaran Punisher (Legends)",
-   "sizes": [
-    [
-     1,
-     160
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Sicaran Venator (Legends)",
-   "sizes": [
-    [
-     1,
-     180
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Sokar-Pattern Stormbird (Legends)",
-   "sizes": [
-    [
-     1,
-     900
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Spartan (Legends)",
-   "sizes": [
-    [
-     1,
-     300
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Storm Eagle Gunship (Legends)",
-   "sizes": [
-    [
-     1,
-     250
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Terrax-Pattern Termite (Legends)",
-   "sizes": [
-    [
-     1,
-     200
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Typhon (Legends)",
-   "sizes": [
-    [
-     1,
-     320
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Whirlwind Scorpius (Legends)",
-   "sizes": [
-    [
-     1,
-     115
-    ]
-   ],
-   "role": "Vehicle"
-  },
-  {
-   "name": "Xiphon Interceptor (Legends)",
-   "sizes": [
-    [
-     1,
-     115
     ]
    ],
    "role": "Vehicle"

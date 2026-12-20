@@ -15,16 +15,6 @@
    "role": "Epic Hero"
   },
   {
-   "name": "Celestian Sacresant Aveline (Legends)",
-   "sizes": [
-    [
-     1,
-     45
-    ]
-   ],
-   "role": "Epic Hero"
-  },
-  {
    "name": "Daemonifuge",
    "sizes": [
     [
@@ -213,34 +203,6 @@
    "role": "Infantry"
   },
   {
-   "name": "Crusaders (Legends)",
-   "sizes": [
-    [
-     2,
-     40
-    ],
-    [
-     4,
-     80
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
-   "name": "Death Cult Assassins (Legends)",
-   "sizes": [
-    [
-     2,
-     55
-    ],
-    [
-     4,
-     110
-    ]
-   ],
-   "role": "Infantry"
-  },
-  {
    "name": "Dominion Squad",
    "sizes": [
     [
@@ -381,31 +343,11 @@
    "role": "Vehicle"
   },
   {
-   "name": "Battle Sanctum (Legends)",
-   "sizes": [
-    [
-     1,
-     170
-    ]
-   ],
-   "role": "Fortification"
-  },
-  {
    "name": "Immolator",
    "sizes": [
     [
      1,
      110
-    ]
-   ],
-   "role": "Dedicated Transport"
-  },
-  {
-   "name": "Repressor (Legends)",
-   "sizes": [
-    [
-     1,
-     130
     ]
    ],
    "role": "Dedicated Transport"
