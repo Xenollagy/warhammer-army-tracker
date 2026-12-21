@@ -2,7 +2,43 @@
  "updated": "2026-12-21",
  "source": "Element Games (elementgames.co.uk) faction pages",
  "factions": {
-  "Adeptus Custodes": [],
+  "Adeptus Custodes": [
+   {
+    "name": "Codex: Adeptus Custodes 11 Edition (English)",
+    "price": 21.25,
+    "rrp": 25,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/codex-adeptus-custodes-11-edition-english-",
+    "stock": true
+   },
+   {
+    "name": "Combat Patrol: Adeptus Custodes",
+    "price": 92.65,
+    "rrp": 109,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/combat-patrol-adeptus-custodes-new",
+    "stock": true
+   },
+   {
+    "name": "Custodes: Aquilon Terminator Sodality",
+    "price": 41.65,
+    "rrp": 49,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/custodes-aquilon-terminator-sodality",
+    "stock": true
+   },
+   {
+    "name": "Custodes: Caladius Annihilator Grav-Tank",
+    "price": 53.55,
+    "rrp": 63,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/custodes-caladius-annihilator-grav-tank",
+    "stock": true
+   },
+   {
+    "name": "Custodes: Caladius Grav-Tank",
+    "price": 50.4,
+    "rrp": 63,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/custodes-caladius-grav-tank",
+    "stock": true
+   }
+  ],
   "Adeptus Mechanicus": [
    {
     "name": "Adeptus Mechanicus Support Bundle",
@@ -187,7 +223,7 @@
     "stock": true
    }
   ],
-  "Adepta Sororitas": [
+  "Adeptus Sororitas": [
    {
     "name": "70x Resin Candles",
     "price": 10.92,
@@ -5267,7 +5303,281 @@
     "stock": true
    }
   ],
-  "Chaos Knights": [],
+  "Chaos Knights": [
+   {
+    "name": "Chaos Knights Battleforce: Helhunt Lance",
+    "price": 136,
+    "rrp": 160,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/chaos-knights-battleforce-helhunt-lance",
+    "stock": true
+   },
+   {
+    "name": "Chaos Knights: Chaos Knight Ruinator - Multiple Build Options",
+    "price": 102,
+    "rrp": 120,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/chaos-knights-chaos-knight-ruinator",
+    "stock": true
+   },
+   {
+    "name": "Chaos Knights: Wardogs",
+    "price": 55.23,
+    "rrp": 65,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/chaos-knights-wardogs",
+    "stock": true
+   },
+   {
+    "name": "Codex: Chaos Knights 10th Ed (Eng)",
+    "price": 33.58,
+    "rrp": 39.5,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/codex-chaos-knights-10th-ed-eng-",
+    "stock": true
+   },
+   {
+    "name": "Codex: Imperial Knights 10th Edition (English)",
+    "price": 33.58,
+    "rrp": 39.5,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/codex-imperial-knights-10th-edition-english-",
+    "stock": true
+   },
+   {
+    "name": "Colour Forge Mixing Balls (50)",
+    "price": 7.99,
+    "rrp": null,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/colour-forge-mixing-balls-50",
+    "stock": true
+   },
+   {
+    "name": "Datasheet Cards: Imperial Knights (Eng)",
+    "price": 13.2,
+    "rrp": 16.5,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/datasheet-cards-imperial-knights-eng-",
+    "stock": true
+   },
+   {
+    "name": "Fallen Knight Battle Cannon Arm (1)",
+    "price": 20.88,
+    "rrp": 23.2,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/fallen-knight-battle-cannon-arm-1",
+    "stock": true
+   },
+   {
+    "name": "Fallen Knight Carapace Rocket Launcher (1)",
+    "price": 8.91,
+    "rrp": 9.9,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/fallen-knight-carapace-rocket-launcher-1",
+    "stock": true
+   },
+   {
+    "name": "Fallen Knight Carapace Twin Autocannon (1)",
+    "price": 6.66,
+    "rrp": 7.4,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/fallen-knight-carapace-twin-autocannon-1",
+    "stock": true
+   },
+   {
+    "name": "Fallen Knight Heavy Magma Cannon Arm (1)",
+    "price": 20.88,
+    "rrp": 23.2,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/fallen-knight-heavy-magma-cannon-arm-1",
+    "stock": true
+   },
+   {
+    "name": "Fallen Knight Infernal Fist Arm [left] (1)",
+    "price": 20.88,
+    "rrp": 23.2,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/fallen-knight-infernal-fist-arm-left-1",
+    "stock": true
+   },
+   {
+    "name": "Fallen Knight Infernal Fist Arm [right] (1)",
+    "price": 20.88,
+    "rrp": 23.2,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/fallen-knight-infernal-fist-arm-right-1",
+    "stock": true
+   },
+   {
+    "name": "Fallen Knight Laser Cannon Arm (1)",
+    "price": 20.88,
+    "rrp": 23.2,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/fallen-knight-laser-cannon-arm-1",
+    "stock": true
+   },
+   {
+    "name": "Fallen Knight Reaper Minigun Arm",
+    "price": 20.88,
+    "rrp": 23.2,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/fallen-knight-reaper-minigun-arm",
+    "stock": true
+   },
+   {
+    "name": "Fallen Knight Unholy Blade Arm (1)",
+    "price": 20.88,
+    "rrp": 23.2,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/fallen-knight-unholy-blade-arm-1",
+    "stock": true
+   },
+   {
+    "name": "Gatling Cannon",
+    "price": 8.1,
+    "rrp": 8.99,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/gatling-cannon",
+    "stock": true
+   },
+   {
+    "name": "Green Stuff Tape 12 inches",
+    "price": 16.21,
+    "rrp": 18,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/green-stuff-tape-12-inches",
+    "stock": true
+   },
+   {
+    "name": "Helsmiths Of Hashut: Dominator Engine",
+    "price": 41.65,
+    "rrp": 49,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/helsmiths-of-hashut-dominator-engine",
+    "stock": true
+   },
+   {
+    "name": "Helsmiths Of Hashut: Urak Taar The First Daemonsmith",
+    "price": 87.13,
+    "rrp": 102.5,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/helsmiths-of-hashut-urak-taar-the-first-daemonsmith",
+    "stock": true
+   },
+   {
+    "name": "Horus Heresy: Cerastus Knight Acheron",
+    "price": 107.2,
+    "rrp": 134,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/horus-heresy-cerastus-knight-acheron",
+    "stock": true
+   },
+   {
+    "name": "Horus Heresy: Cerastus Knight Castigator",
+    "price": 113.9,
+    "rrp": 134,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/horus-heresy-cerastus-knight-castigator",
+    "stock": true
+   },
+   {
+    "name": "Horus Heresy: Cerastus Knight Lancer",
+    "price": 113.9,
+    "rrp": 134,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/horus-heresy-cerastus-knight-lancer",
+    "stock": true
+   },
+   {
+    "name": "Imperial Knights: Knight Armigers Helverin/Warglaive/Huntsman/Executioner",
+    "price": 55.27,
+    "rrp": 65,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/imperial-knights-knight-armigers",
+    "stock": true
+   },
+   {
+    "name": "Imperial Knights: Knight Destrier",
+    "price": 93.5,
+    "rrp": 110,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/imperial-knights-knight-destrier",
+    "stock": true
+   },
+   {
+    "name": "Imperial Knights: Knight Dominus - Tyrant/Castellan/Valiant",
+    "price": 106.25,
+    "rrp": 125,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/imperial-knights-knight-dominus",
+    "stock": true
+   },
+   {
+    "name": "Imperial Knights: Knight Questoris - Multiple Build Options",
+    "price": 102,
+    "rrp": 120,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/imperial-knights-knight-questoris",
+    "stock": true
+   },
+   {
+    "name": "Knight Preceptor Canis Rex - Multiple Build Options",
+    "price": 120,
+    "rrp": null,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/knight-preceptor-canis-rex",
+    "stock": true
+   },
+   {
+    "name": "Mechanicum Thanatar Calix Siege Automata",
+    "price": 53.6,
+    "rrp": 67,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/mechanicum-thanatar-calix-siege-automata",
+    "stock": true
+   },
+   {
+    "name": "Milliput Standard",
+    "price": 4.25,
+    "rrp": null,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/milliput-standard",
+    "stock": true
+   },
+   {
+    "name": "Mixing Paint Steel Bearing Balls in 8mm",
+    "price": 4.5,
+    "rrp": 5,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/mixing-paint-steel-bearing-balls-in-8mm",
+    "stock": true
+   },
+   {
+    "name": "Nurgle Rotbringers The Glottkin",
+    "price": 78.2,
+    "rrp": 92,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/nurgle-rotbringers-the-glottkin",
+    "stock": true
+   },
+   {
+    "name": "Odyssian Knight Armour (17)",
+    "price": 52.2,
+    "rrp": 58,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/odyssian-knight-armour-17",
+    "stock": true
+   },
+   {
+    "name": "Odyssian Knight Carapace (1)",
+    "price": 20.88,
+    "rrp": 23.2,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/odyssian-knight-carapace-1",
+    "stock": true
+   },
+   {
+    "name": "Odyssian Knight Mask & Crest (2)",
+    "price": 8.91,
+    "rrp": 9.9,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/odyssian-knight-mask-and-crest-2",
+    "stock": true
+   },
+   {
+    "name": "Odyssian Knight Pauldrons (2)",
+    "price": 20.88,
+    "rrp": 23.2,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/odyssian-knight-pauldrons-2",
+    "stock": true
+   },
+   {
+    "name": "Pintle-mounted Turret",
+    "price": 5.39,
+    "rrp": 5.99,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/pintle-mounted-turret",
+    "stock": true
+   },
+   {
+    "name": "Pintle-mounted Turret with Laser Cannon",
+    "price": 6.3,
+    "rrp": 6.99,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/pintle-mounted-turret-with-laser-cannon",
+    "stock": true
+   },
+   {
+    "name": "Warlord Titan Weapons: Plasma Annihilators",
+    "price": 33.5,
+    "rrp": null,
+    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/imperial-knights/warlord-titan-wpns-plasma-annihilators",
+    "stock": true
+   }
+  ],
   "Chaos Space Marines": [
    {
     "name": "Abaddon and his Personal Guard",
