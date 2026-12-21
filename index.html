@@ -281,6 +281,7 @@ footer b{font-style:normal;font-family:Cinzel,serif;color:var(--gold);letter-spa
 .cfx{font-size:12.5px;margin-top:5px}
 .modv{color:var(--ok)!important;font-weight:700}.modk{border-color:var(--ok)!important;color:var(--ok)!important}tr.modrow td{background:color-mix(in srgb,var(--ok) 8%,transparent)}
 .enhab{border-left:3px solid var(--ok);padding-left:8px}.enhab>b{color:var(--ok)}
+.pcgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
 .ulink{background:none!important;border:0;padding:0;min-height:0;font-weight:700;font-family:Inter,system-ui,sans-serif!important;text-transform:none!important;letter-spacing:0!important;font-size:15px;color:var(--ink);text-align:left;cursor:pointer;box-shadow:none;border-radius:0}.ulink:hover{color:var(--gold2);text-decoration:underline;border:0}
 .enhcard{cursor:pointer;transition:transform .1s}.enhcard:hover{transform:translateY(-2px);box-shadow:0 0 0 1px var(--gold),0 6px 18px #0006}
 .enhx{padding:12px 0;border-bottom:1px solid var(--line)}.enhx:last-child{border-bottom:0}
@@ -557,9 +558,8 @@ async function openUnitDS(f,name){const pu=unitInfo(f,name);
 $('dlgT').innerHTML='<div class="mute">'+esc(f)+(pu&&pu.unit?'':'')+' · Datasheet</div><h2 style="font-size:24px">'+esc(name)+'</h2>';
 $('dlgB').innerHTML='<p class="mute">Loading datasheet…</p>';if(!$('dlg').open)$('dlg').showModal();
 const D=await loadDS(f);const u=dsFind(D,f,name);const sz=(pu&&pu.sizes)||[];
-let top='<div class="dsbody pds">'+psec('points','Points',sz.map(z=>'<div>'+esc(z[0]+(z[0]===1?' model':' models'))+': <b>'+esc(z[1])+' pts</b></div>').join(''),sz.length||null)+
-psec('unitcomp','Unit composition',u&&u.composition&&u.composition.length?u.composition.map(m=>'<div>'+esc((m.min===m.max?m.min:m.min+'–'+m.max)+' × '+m.name)+'</div>').join(''):'')+
-psec('canlead','Can lead',u&&u.leads&&u.leads.length?'<ul class="dsgear">'+u.leads.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'',u&&u.leads?u.leads.length:null)+'</div>';
+const compH=u&&u.composition&&u.composition.length?u.composition.map(m=>'<div>'+esc((m.min===m.max?m.min:m.min+'–'+m.max)+' × '+m.name)+'</div>').join(''):'';
+let top='<div class="dsbody pds">'+psec('points','Points and composition','<div class="pcgrid"><div><h4 style="margin-top:0">Points</h4>'+(sz.length?sz.map(z=>'<div>'+esc(z[0]+(z[0]===1?' model':' models'))+': <b>'+esc(z[1])+' pts</b></div>').join(''):'<span class="mute">No points data.</span>')+'</div>'+(compH?'<div><h4 style="margin-top:0">Unit composition</h4>'+compH+'</div>':'')+'</div>')+'</div>';
 $('dlgB').innerHTML=u?top+dsHTML(u,true):'<p class="mute">No datasheet found for this unit.</p>'}
 function openEnh(f,det){const d=(detsOf(f)||[]).find(x=>x.name===det);const E=d?d.enhancements:[];
 $('dlgT').innerHTML='<div class="mute">'+esc(f)+' · Enhancements</div><h2 style="font-size:24px">'+esc(det)+'</h2>';
