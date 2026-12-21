@@ -279,6 +279,10 @@ footer b{font-style:normal;font-family:Cinzel,serif;color:var(--gold);letter-spa
 .cgo{display:flex;flex-wrap:wrap;gap:4px}.copt{font-family:Inter,system-ui,sans-serif;display:inline-flex;align-items:center;gap:5px;font-size:13px;padding:3px 8px;border:1px solid var(--line);border-radius:3px;cursor:pointer;margin:0;font-weight:400;text-transform:none;letter-spacing:0}
 .copt{min-height:0!important;line-height:1.3}.copt::before,.copt::after{content:none!important;display:none!important}.copt.on{border-color:var(--gold);background:color-mix(in srgb,var(--gold) 14%,transparent)}.copt input[type=radio],.copt input[type=checkbox],.cmhd input[type=checkbox]{margin:0;width:16px!important;height:16px;padding:0!important;min-height:0!important;border:0;box-shadow:none;background:none;flex:none;accent-color:var(--gold)}.copt{color:var(--ink,inherit)}
 .cfx{font-size:12.5px;margin-top:5px}
+.modv{color:var(--ok)!important;font-weight:700}.modk{border-color:var(--ok)!important;color:var(--ok)!important}tr.modrow td{background:color-mix(in srgb,var(--ok) 8%,transparent)}
+.enhab{border-left:3px solid var(--ok);padding-left:8px}.enhab>b{color:var(--ok)}
+.enhcard{cursor:pointer;transition:transform .1s}.enhcard:hover{transform:translateY(-2px);box-shadow:0 0 0 1px var(--gold),0 6px 18px #0006}
+.enhx{padding:12px 0;border-bottom:1px solid var(--line)}.enhx:last-child{border-bottom:0}
 .uatt{font-size:13px;color:var(--gold);margin:2px 0 0 30px;text-align:left;font-style:italic}.uatt.vlo{margin-left:22px}
 .psec{border-bottom:1px solid var(--line)}.psec>summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;padding:10px 12px;font-family:Cinzel,serif;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:13px;color:var(--gold)}
 .psec>summary::-webkit-details-marker{display:none}.psec>summary::before{content:'▸';margin-right:8px;transition:transform .15s}.psec[open]>summary::before{transform:rotate(90deg)}.psec>summary span:first-of-type{flex:1;text-align:left}
@@ -435,29 +439,29 @@ function psec(id,title,body,cnt){if(!body)return '';const shut=psecShut().includ
 function dsHTML(u,panel){if(!u)return '<p class="mute">No datasheet found for this unit.</p>';if(panel)return dsPanel(u);
 const st=u.statlines||[];const cols=['M','T','Sv','W','Ld','OC'];const hasInv=st.some(x=>x.inv||x.InSv);
 let h='<div class="dsbody"><div class="dsgrid"><div><h4>Profile</h4><table class="dstab"><thead><tr><th>Model</th>'+cols.map(c=>'<th class="c">'+c+'</th>').join('')+'<th class="c">Base</th></tr></thead><tbody>'+
-st.map(x=>'<tr><td>'+esc(x.label||u.name)+'</td>'+cols.map(c=>'<td class="c">'+esc(x[c]||'')+'</td>').join('')+'<td class="c">'+esc(x.base||'')+'</td></tr>').join('')+'</tbody></table>';
+st.map(x=>'<tr><td>'+esc(x.label||u.name)+'</td>'+cols.map(c=>'<td class="c'+(x._mod&&x._mod[c]?' modv':'')+'">'+esc(x[c]||'')+'</td>').join('')+'<td class="c">'+esc(x.base||'')+'</td></tr>').join('')+'</tbody></table>';
 if(u.composition&&u.composition.length)h+='<p class="mute dscomp"><b>Unit composition:</b> '+u.composition.map(m=>esc((m.min===m.max?m.min:m.min+'–'+m.max)+' × '+m.name)).join(', ')+'</p>';
 if(u.leads&&u.leads.length)h+='<p class="mute dscomp"><b>Can lead:</b> '+u.leads.map(esc).join(', ')+'</p>';
 h+='</div></div>';
 const wt=(kind,lab,sk)=>{const W=(u.weapons||[]).filter(w=>w.kind===kind);if(!W.length)return '';return '<h4>'+lab+'</h4><table class="dstab"><thead><tr><th>Weapon</th><th class="c">Range</th><th class="c">A</th><th class="c">'+sk+'</th><th class="c">S</th><th class="c">AP</th><th class="c">D</th><th>Keywords</th></tr></thead><tbody>'+
-W.map(w=>'<tr><td>'+esc(w.name)+'</td><td class="c">'+esc(w.range||'')+'</td><td class="c">'+esc(w.a||'')+'</td><td class="c">'+esc(w.skill||'')+'</td><td class="c">'+esc(w.s||'')+'</td><td class="c">'+esc(w.ap||'')+'</td><td class="c">'+esc(w.d||'')+'</td><td>'+(w.keywords||[]).map(k=>'<span class="kw">'+esc(k)+'</span>').join(' ')+'</td></tr>').join('')+'</tbody></table>'};
+W.map(w=>{const M=w._mod||{},cl=k=>'c'+(M[k]?' modv':'');return '<tr'+(w._new?' class="modrow"':'')+'><td'+(w._new?' class="modv"':'')+'>'+esc(w.name)+'</td><td class="c">'+esc(w.range||'')+'</td><td class="'+cl('a')+'">'+esc(w.a||'')+'</td><td class="'+cl('skill')+'">'+esc(w.skill||'')+'</td><td class="'+cl('s')+'">'+esc(w.s||'')+'</td><td class="'+cl('ap')+'">'+esc(w.ap||'')+'</td><td class="'+cl('d')+'">'+esc(w.d||'')+'</td><td>'+(w.keywords||[]).map(k=>'<span class="kw'+((w._kw||[]).includes(k)?' modk':'')+'">'+esc(k)+'</span>').join(' ')+'</td></tr>'}).join('')+'</tbody></table>'};
 h+=wt('ranged','Ranged weapons','BS')+wt('melee','Melee weapons','WS');
-if(u.abilities&&u.abilities.length)h+='<h4>Abilities</h4>'+u.abilities.map(a=>'<div class="dsab"><b>'+esc(a.name)+'</b><div>'+fmtTxt(a.text)+'</div></div>').join('');
+if(u.abilities&&u.abilities.length)h+='<h4>Abilities</h4>'+u.abilities.map(a=>'<div class="dsab'+(a._enh?' enhab':'')+'"><b>'+esc(a.name)+'</b><div>'+fmtTxt(a.text)+'</div></div>').join('');
 if(u.wargear&&u.wargear.length)h+='<h4>Wargear options</h4><ul class="dsgear">'+u.wargear.map(g=>'<li><b>'+esc(g.model)+'</b> – '+esc(g.group)+(g.max>1?' (up to '+g.max+')':'')+': '+g.options.map(esc).join(', ')+'</li>').join('')+'</ul>';
 h+='<p class="dskw"><b>Keywords:</b> '+(u.keywords||[]).map(k=>'<span class="kw">'+esc(k)+'</span>').join(' ')+((u.factionKeywords||[]).length?' <b style="margin-left:8px">Faction:</b> '+u.factionKeywords.map(k=>'<span class="kw">'+esc(k)+'</span>').join(' '):'')+'</p></div>';return h}
 function dsPanel(u){const st=u.statlines||[];const cols=['M','T','Sv','W','Ld','OC'];
-let prof='<table class="dstab"><thead><tr><th>Model</th>'+cols.map(c=>'<th class="c">'+c+'</th>').join('')+'</tr></thead><tbody>'+st.map(x=>'<tr><td>'+esc(x.label||u.name)+'</td>'+cols.map(c=>'<td class="c">'+esc(x[c]||'')+'</td>').join('')+'</tr>').join('')+'</tbody></table>'+(st[0]&&st[0].base?'<p class="mute dscomp">Base: '+esc(st[0].base)+'</p>':'');
+let prof='<table class="dstab"><thead><tr><th>Model</th>'+cols.map(c=>'<th class="c">'+c+'</th>').join('')+'</tr></thead><tbody>'+st.map(x=>'<tr><td>'+esc(x.label||u.name)+'</td>'+cols.map(c=>'<td class="c'+(x._mod&&x._mod[c]?' modv':'')+'">'+esc(x[c]||'')+'</td>').join('')+'</tr>').join('')+'</tbody></table>'+(st[0]&&st[0].base?'<p class="mute dscomp">Base: '+esc(st[0].base)+'</p>':'');
 const wt=(kind,lab,sk)=>{const W=(u.weapons||[]).filter(w=>w.kind===kind);if(!W.length)return '';return '<h4>'+lab+'</h4><table class="dstab"><thead><tr><th>Weapon</th><th class="c">Range</th><th class="c">A</th><th class="c">'+sk+'</th><th class="c">S</th><th class="c">AP</th><th class="c">D</th><th>Keywords</th></tr></thead><tbody>'+
-W.map(w=>'<tr><td>'+esc(w.name)+'</td><td class="c">'+esc(w.range||'')+'</td><td class="c">'+esc(w.a||'')+'</td><td class="c">'+esc(w.skill||'')+'</td><td class="c">'+esc(w.s||'')+'</td><td class="c">'+esc(w.ap||'')+'</td><td class="c">'+esc(w.d||'')+'</td><td>'+(w.keywords||[]).map(k=>'<span class="kw">'+esc(k)+'</span>').join(' ')+'</td></tr>').join('')+'</tbody></table>'};
+W.map(w=>{const M=w._mod||{},cl=k=>'c'+(M[k]?' modv':'');return '<tr'+(w._new?' class="modrow"':'')+'><td'+(w._new?' class="modv"':'')+'>'+esc(w.name)+'</td><td class="c">'+esc(w.range||'')+'</td><td class="'+cl('a')+'">'+esc(w.a||'')+'</td><td class="'+cl('skill')+'">'+esc(w.skill||'')+'</td><td class="'+cl('s')+'">'+esc(w.s||'')+'</td><td class="'+cl('ap')+'">'+esc(w.ap||'')+'</td><td class="'+cl('d')+'">'+esc(w.d||'')+'</td><td>'+(w.keywords||[]).map(k=>'<span class="kw'+((w._kw||[]).includes(k)?' modk':'')+'">'+esc(k)+'</span>').join(' ')+'</td></tr>'}).join('')+'</tbody></table>'};
 prof+=wt('ranged','Ranged weapons','BS')+wt('melee','Melee weapons','WS');
 prof+='<p class="dskw"><b>Keywords:</b> '+(u.keywords||[]).map(k=>'<span class="kw">'+esc(k)+'</span>').join(' ')+((u.factionKeywords||[]).length?' <b style="margin-left:8px">Faction:</b> '+u.factionKeywords.map(k=>'<span class="kw">'+esc(k)+'</span>').join(' '):'')+'</p>';
-const ab=(u.abilities||[]).map(a=>'<div class="dsab"><b>'+esc(a.name)+'</b><div>'+fmtTxt(a.text)+'</div></div>').join('');
+const ab=(u.abilities||[]).map(a=>'<div class="dsab'+(a._enh?' enhab':'')+'"><b>'+esc(a.name)+'</b><div>'+fmtTxt(a.text)+'</div></div>').join('');
 const rl=rulesFor(u);const rules=rl==null?'<p class="mute">Rules text is loading.</p>':(rl.length?rl.map(r=>'<div class="dsab"><b>'+esc(r.name)+'</b>'+(r.ref?' <span class="mute">'+esc(r.ref)+'</span>':'')+'<div>'+fmtTxt(r.text)+'</div></div>').join(''):'');
 const gear=(u.wargear&&u.wargear.length)?'<ul class="dsgear">'+u.wargear.map(g=>'<li><b>'+esc(g.model)+'</b> – '+esc(g.group)+(g.max>1?' (up to '+g.max+')':'')+': '+g.options.map(esc).join(', ')+'</li>').join('')+'</ul>':'';
 return '<div class="dsbody pds">'+psec('profile','Profile',prof)+psec('abilities','Abilities',ab,(u.abilities||[]).length)+psec('rules','Rules',rules,rl&&rl.length)+psec('wargear','Wargear options',gear,(u.wargear||[]).length)+'</div>'}
 async function toggleDS(i,force){const l=S.curList;if(!l)return;const tr=document.querySelector('#dlgB tr[data-dsrow="'+i+'"]');if(!tr)return;const btn=tr.querySelector('.dsbtn');const nx=tr.nextElementSibling;const open=nx&&nx.classList.contains('dsx');
 if(open&&force!==true){nx.remove();btn.setAttribute('aria-expanded','false');return}if(open)return;
-const D=await loadDS(l.faction);const u=(l.units||[])[i];const x=document.createElement('tr');x.className='dsx';x.innerHTML='<td colspan="'+tr.children.length+'">'+dsHTML(dsFind(D,l.faction,u.name))+'</td>';tr.after(x);btn.setAttribute('aria-expanded','true')}
+const D=await loadDS(l.faction);const u=(l.units||[])[i];const x=document.createElement('tr');x.className='dsx';x.innerHTML='<td colspan="'+tr.children.length+'">'+dsHTML(applyEnh(dsFind(D,l.faction,u.name),u.enh?enhInfo(l.faction,u.enh):null))+'</td>';tr.after(x);btn.setAttribute('aria-expanded','true')}
 
 function listText(l){return l.name+' ('+l.faction+') – '+listTotal(l)+'/'+(l.limit||2000)+' pts\n'+(l.detachments?'Detachments: '+l.detachments+'\n':'')+'\n'+(l.units||[]).map(u=>'- '+u.name+(u.enh?' + '+u.enh:'')+' – '+u.pts).join('\n')}
 
@@ -526,9 +530,31 @@ let h=U.length?'':'<div class="empty">No units match.</div>';
 h+=[...ROLES,'Other'].map(r=>{const G=U.filter(u=>roleOf(u)===r);if(!G.length)return '';
 return '<details class="army" open><summary><span class="aname">'+esc(r)+'</span><span class="mute">'+G.length+' unit'+(G.length===1?'':'s')+'</span></summary><div class="scroll"><table class="stack"><colgroup><col style="width:40%"><col></colgroup><thead><tr><th>Unit</th><th>Sizes and points</th></tr></thead><tbody>'+
 G.map(u=>'<tr><td><b>'+esc(u.name)+'</b></td><td>'+(u.sizes||[]).map(z=>esc(z[0]+(z[0]===1?' model':' models')+': '+z[1]+' pts')).join(' · ')+'</td></tr>').join('')+'</tbody></table></div></details>'}).join('');
-if(det.length)h+='<h3 style="margin:22px 0 8px">Enhancements</h3><div class="grid">'+det.map(dn=>'<div class="card"><h3 style="font-size:16px">'+esc(dn)+'</h3>'+E.filter(e=>e.detachment===dn).map(e=>'<div class="row" style="justify-content:space-between"><span>'+esc(e.name)+'</span><b>'+esc(e.pts)+'</b></div>').join('')+'</div>').join('')+'</div>';
+if(det.length)h+='<h3 style="margin:22px 0 8px">Enhancements</h3><div class="grid">'+det.map(dn=>'<div class="card enhcard" role="button" tabindex="0" data-enhdet="'+esc(dn)+'" title="Show what these enhancements do"><h3 style="font-size:16px">'+esc(dn)+'</h3>'+E.filter(e=>e.detachment===dn).map(e=>'<div class="row" style="justify-content:space-between"><span>'+esc(e.name)+'</span><b>'+esc(e.pts)+'</b></div>').join('')+'</div>').join('')+'</div>';
 $('p-body').innerHTML=h}
 
+/* ---------- enhancement effects ---------- */
+function enhInfo(f,name,det){if(!name)return null;const n=nrm(name);const D=detsOf(f)||[];const pool=det?D.filter(x=>x.name===det):D;
+for(const d of pool.concat(D)){const e=(d.enhancements||[]).find(x=>nrm(x.name)===n);if(e)return {...e,detachment:d.name}}return null}
+function enhFor(e){if(!e||!e.for||!e.for.length)return '';return e.for.map(r=>{const w=String(r).split(/\s+/);const neg=w.filter(x=>x.startsWith('-')).map(x=>x.slice(1).replace(/_/g,' ').toUpperCase());const pos=w.filter(x=>!x.startsWith('-')).join(' ').toUpperCase();
+return pos+' model'+(neg.length?' (excluding '+neg.join(', ')+')':'')}).join(' or ')}
+function wScope(w,sc){if(!sc)return true;if(sc.kind&&w.kind!==sc.kind)return false;if(sc.names&&!sc.names.some(n=>nrm(n)===nrm(w.name)))return false;if(sc.keywords&&!sc.keywords.every(k=>(w.keywords||[]).some(x=>nrm(x).startsWith(nrm(k)))))return false;return true}
+const addStat=(v,d)=>{const m=String(v).match(/^(\d+)(.*)$/);if(!m)return v;return (+m[1]+d)+m[2]};
+function applyEnh(ds,e){if(!ds||!e)return ds;const u=JSON.parse(JSON.stringify(ds));u._enh=e;const notes=[];
+(e.statMods||[]).forEach(m=>{if(m.statDelta)u.statlines=(u.statlines||[]).map(x=>{const y={...x,_mod:{...(x._mod||{})}};Object.entries(m.statDelta).forEach(([k,d])=>{if(y[k]!=null){y[k]=addStat(y[k],d);y._mod[k]=1}});return y});
+if(m.statSet)u.statlines=(u.statlines||[]).map(x=>{const y={...x,_mod:{...(x._mod||{})}};Object.entries(m.statSet).forEach(([k,v])=>{y[k]=(k==='Sv'||k==='Ld')?v+'+':String(v);y._mod[k]=1});return y});
+if(m.weaponDelta){let done=false;u.weapons=(u.weapons||[]).map(w=>{if(!wScope(w,m.weaponScope)||(m.oneWeapon&&done))return w;done=true;const y={...w,_mod:{...(w._mod||{})}};Object.entries(m.weaponDelta).forEach(([k,d])=>{if(y[k]==null)return;if(k==='ap'){y.ap=String(num(y.ap)+d)}else y[k]=addStat(y[k],d);y._mod[k]=1});return y});if(m.oneWeapon)notes.push('Applies to one weapon only.')}
+if(m.unitWide)notes.push('Stat changes apply to every model in the unit'+(m.whenLeading?' while this model leads it':'')+'.')});
+(e.keywordMods||[]).forEach(m=>{if(m.weaponKeywords)u.weapons=(u.weapons||[]).map(w=>wScope(w,m.weaponScope)?{...w,keywords:[...(w.keywords||[]),...m.weaponKeywords.filter(k=>!(w.keywords||[]).includes(k))],_kw:[...(w._kw||[]),...m.weaponKeywords]}:w)});
+(e.grantsWeapon||[]).forEach(w=>u.weapons=[...(u.weapons||[]),{...w,_new:1}]);
+const lg=e.leaderGrants||{};(lg.save||[]).forEach(x=>{if(x.save==='invuln')notes.push('Gives '+x.value+'+ invulnerable save'+(lg?' to the unit it leads':'')+'.')});
+u.abilities=[{name:e.name+' (Enhancement)',text:(e.text||'')+(notes.length?'\n\n'+notes.join(' '):''),_enh:1},...(e.grants||[]).map(g=>({name:g.name,text:g.description||'',_enh:1})),...(u.abilities||[])];
+if(e.grantsKeywords)u.keywords=[...(u.keywords||[]),...e.grantsKeywords];return u}
+function enhCard(e){return '<div class="dsab enhx"><div class="row" style="justify-content:space-between;align-items:baseline"><b>'+esc(e.name)+(e.upgrade?' <span class="kw">Upgrade</span>':'')+'</b><b class="gpts">'+esc(e.pts)+' pts</b></div>'+
+(e.for&&e.for.length?'<p class="mute" style="margin:2px 0 6px">'+esc(e.upgrade?'Upgrade for: ':'Can be given to: ')+'<span style="color:var(--ink);font-weight:600">'+esc(enhFor(e))+'</span></p>':'')+'<div>'+fmtTxt(e.text||'No rules text available.')+'</div></div>'}
+function openEnh(f,det){const d=(detsOf(f)||[]).find(x=>x.name===det);const E=d?d.enhancements:[];
+$('dlgT').innerHTML='<div class="mute">'+esc(f)+' · Enhancements</div><h2 style="font-size:24px">'+esc(det)+'</h2>';
+$('dlgB').innerHTML=E.length?E.map(enhCard).join(''):'<p class="mute">No enhancement details for this detachment.</p>';if(!$('dlg').open)$('dlg').showModal()}
 /* ---------- builder ---------- */
 function newDraft(f){return {_id:null,step:1,faction:f||S.fac||FACTIONS[0],name:'',limit:2000,dets:[],disposition:'',notes:'',units:[],shopping:[],rq:'',ropen:[]}}
 function suggestions(f){const m=new Map();const pd=ptsDoc(f)||ptsDoc('Space Marines')||{};
@@ -636,7 +662,7 @@ if(!u&&!d.preview){el.classList.remove('open');el.innerHTML='<div class="phd"><s
 el.classList.add('open');
 if(!u){const pu=unitInfo(d.faction,d.preview);el.innerHTML='<div class="phd"><span>'+esc(d.preview)+'</span><button class="ico" data-pclose aria-label="Close">✕</button></div>'+
 (pu?'<div class="prow">'+(pu.sizes||[]).map(z=>'<button class="chip" data-addu="'+esc(pu.name)+'" data-z="'+z[0]+'">+ Add '+z[0]+(z[0]===1?' model':' models')+' · '+z[1]+' pts</button>').join('')+'</div>':'')+dsHTML(dsFind(D,d.faction,d.preview));return}
-const sd=dsFind(D,d.faction,u.name);const st=el.scrollTop;el.innerHTML='<div class="phd"><span>'+esc(u.name||'Unit')+' <span class="gpts">'+(num(u.pts)+num(u.enhPts))+' pts</span></span><button class="ico" data-pclose aria-label="Close">✕</button></div>'+(u.custom?customRow(u,d.sel):'')+unitOpts(u,d.sel,sd)+compHTML(sd,u,d.sel)+attachHTML(u,d.sel,sd)+(sd?dsHTML(sd,true):(u.custom?'':'<p class="mute" style="padding:12px">No datasheet found for this unit.</p>'));if(keepScroll)el.scrollTop=st}
+const sd=dsFind(D,d.faction,u.name);const st=el.scrollTop;el.innerHTML='<div class="phd"><span>'+esc(u.name||'Unit')+' <span class="gpts">'+(num(u.pts)+num(u.enhPts))+' pts</span></span><button class="ico" data-pclose aria-label="Close">✕</button></div>'+(u.custom?customRow(u,d.sel):'')+unitOpts(u,d.sel,sd)+compHTML(sd,u,d.sel)+attachHTML(u,d.sel,sd)+(sd?dsHTML(applyEnh(sd,u.enh?enhInfo(d.faction,u.enh):null),true):(u.custom?'':'<p class="mute" style="padding:12px">No datasheet found for this unit.</p>'));if(keepScroll)el.scrollTop=st}
 function detBlock(d){const all=detsOf(d.faction);const ch=d.dets;const dp=ch.reduce((a,n)=>a+num((detFind(d.faction,n)||{}).dp),0);
 const opts=(cur)=>{const others=ch.filter(n=>n!==cur);const uq=new Set(others.map(n=>(detFind(d.faction,n)||{}).unique).filter(Boolean));
 const left=DP_CAP-others.reduce((a,n)=>a+num((detFind(d.faction,n)||{}).dp),0);
@@ -676,7 +702,7 @@ if(sz.length>1)h+='<div class="cg"><div class="cgl">Unit size</div><div class="c
 if(isChar||u.warlord)h+='<div class="cg"><label class="copt'+(u.warlord?' on':'')+'"><input type="checkbox" data-uwl'+(u.warlord?' checked':'')+'> Warlord</label></div>';
 if((isChar&&!epic)||u.enh){const E=enhOpts(d.faction,d.dets);const used=new Set(d.units.filter(x=>x!==u&&x.enh).map(x=>x.enh));
 h+='<div class="cg"><div class="cgl">Enhancement</div><div class="cgo"><label class="copt'+(u.enh?'':' on')+'"><input type="radio" name="uen'+i+'" data-uenh=""'+(u.enh?'':' checked')+'> None</label>'+
-E.map(e=>{const on=e.name===u.enh;const dis=!on&&used.has(e.name);return '<label class="copt'+(on?' on':'')+(dis?' dis':'')+'" title="'+esc(e.detachment||'')+(dis?' · already used':'')+'"><input type="radio" name="uen'+i+'" data-uenh="'+esc(e.name)+'"'+(on?' checked':'')+(dis?' disabled':'')+'> '+esc(e.name)+' · '+e.pts+' pts</label>'}).join('')+
+E.map(e=>{const on=e.name===u.enh;const dis=!on&&used.has(e.name);return '<label class="copt'+(on?' on':'')+(dis?' dis':'')+'" title="'+esc((e.text||'')+(e.for?' ['+enhFor(e)+']':'')+(dis?' · already used':''))+'"><input type="radio" name="uen'+i+'" data-uenh="'+esc(e.name)+'"'+(on?' checked':'')+(dis?' disabled':'')+'> '+esc(e.name)+' · '+e.pts+' pts</label>'}).join('')+
 (u.enh&&!E.some(e=>e.name===u.enh)?'<label class="copt on"><input type="radio" name="uen'+i+'" data-uenh="'+esc(u.enh)+'" checked> '+esc(u.enh)+' · '+esc(u.enhPts||0)+' pts</label>':'')+'</div></div>'}
 return h==='<div class="comp uopts" data-oi="'+i+'">'?'':h+'</div>'}
 function unitOptInput(t){const box=t.closest('.uopts');if(!box||!draft)return false;const u=draft.units[+box.dataset.oi];
@@ -834,7 +860,8 @@ function confirmIn(elId,text,fn){const el=$(elId);if(!el)return;el.innerHTML=esc
 el.querySelector('[data-yes]').onclick=fn;el.querySelector('[data-no]').onclick=()=>el.textContent=''}
 
 /* ---------- events ---------- */
-document.addEventListener('click',async e=>{const t=e.target.closest('button,a,[data-usel]');if(!t)return;const ds=t.dataset;if(ds.skinPick){setSkin(ds.skinPick);return}
+document.addEventListener('click',async e=>{const t=e.target.closest('button,a,[data-usel],[data-enhdet]');if(!t)return;const ds=t.dataset;if(ds.enhdet){openEnh(S.pfac,ds.enhdet);return}
+if(ds.skinPick){setSkin(ds.skinPick);return}
 if(ds.urm){if(t.dataset.sure!=='1'){t.dataset.sure='1';t.textContent='Confirm remove';return}t.textContent='Removing…';authSave(A=>{A.users=A.users.filter(x=>x.id!==ds.urm)},'Remove login').then(wireAccount).catch(x=>{t.textContent='Failed: '+(x.message||x)});return}
 if('fac' in ds){S.fac=ds.fac;render(cur());return}
 if(ds.pfac){S.pfac=ds.pfac;vPoints();return}
@@ -893,7 +920,7 @@ if(ds.wedit){wishForm(S.wishlist.find(w=>w._id===ds.wedit));return}
 if(ds.wdel){confirmIn('w-msg','Delete this kit?',async()=>{await S.db.doc('wishlist/'+ds.wdel).delete();$('dlg').close()});return}
 if(ds.wtoc){const w=S.wishlist.find(x=>x._id===ds.wtoc);try{await S.db.doc('models/'+uid('m')).set({faction:w.faction,name:w.name,qty:w.qty||1,pts:null,built:false,painted:false,notes:'',updatedAt:new Date().toISOString()});await S.db.doc('wishlist/'+w._id).set({...strip(w),bought:true,updatedAt:new Date().toISOString()});$('dlg').close()}catch(er){$('w-msg').textContent='Couldn’t move it.'}return}
 });
-document.addEventListener('keydown',e=>{const c=e.target.closest&&e.target.closest('.ucard');if(c&&e.target===c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();c.click()}});
+document.addEventListener('keydown',e=>{const c=e.target.closest&&e.target.closest('.ucard,.enhcard');if(c&&e.target===c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();c.click()}});
 document.addEventListener('toggle',e=>{const d=e.target;if(d.classList&&d.classList.contains('rgrp')&&draft&&!draft.rq){const r=d.dataset.role;draft.ropen=draft.ropen.filter(x=>x!==r);if(d.open)draft.ropen.push(r);return}if(!d.dataset||!d.dataset.army)return;const f=d.dataset.army;let a=armyShut().filter(x=>x!==f);if(!d.open)a.push(f);try{localStorage.setItem(ARMY_KEY,JSON.stringify(a))}catch(er){}},true);
 document.addEventListener('change',async e=>{const t=e.target;
 if(t.dataset.mt){const m=S.models.find(x=>x._id===t.dataset.id);try{await S.db.doc('models/'+m._id).set({...strip(m),[t.dataset.mt]:t.checked,updatedAt:new Date().toISOString()})}catch(er){t.checked=!t.checked}return}
