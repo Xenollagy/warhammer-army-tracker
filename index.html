@@ -295,6 +295,7 @@ footer b{font-style:normal;font-family:Cinzel,serif;color:var(--gold);letter-spa
  --gold:light-dark(#8e1b17,#e2584b);--gold2:light-dark(#b02a20,#ff9a8c);--line:light-dark(#c99a92,#4a2a28);--bg:light-dark(#eadbd6,#110b0b);--red:light-dark(#5e0f0c,#ff6b5e);--band:#0e0808}
 :root[data-skin=blue]{--g1:#c6dcff;--g2:#4f8fe0;--g3:#2f62b0;--g4:#1d4078;--gink:#040d1a;--hd1:#0e1421;--glow:#162033;--glyph:'Ω';
  --gold:light-dark(#1d4f8e,#5f9ae6);--gold2:light-dark(#2a66b0,#a9caff);--line:light-dark(#9fb2cf,#2d3a52);--bg:light-dark(#d9e0ea,#0a0d13);--band:#080a0f}
+.setgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:16px;align-items:stretch}.setgrid>.card,#acct-slot>.card{margin:0}#acct-slot{display:contents}.setgrid .card h3{margin-bottom:8px}
 .skins{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:10px;margin-top:10px}
 .skin{display:flex;flex-direction:column;align-items:stretch;gap:6px;padding:10px;text-align:left;border-radius:3px;min-height:0}
 .skin .sw{height:46px;border-radius:2px;border:1px solid #0006;display:flex;align-items:center;justify-content:center;font-size:22px}
@@ -974,17 +975,17 @@ if(!S.auth){$('lock').innerHTML='<div class="card"><h2>Restricted Access</h2><p 
 const st=storedAuth();if(st&&st.k&&(S.auth.users||[]).some(x=>x.id===st.id)){try{const u=S.auth.users.find(x=>x.id===st.id);await unlockWith({name:st.u,id:st.id,admin:!!u.admin},b64Buf(st.k),!!localStorage.getItem(AUTH_KEY));return}catch(e){}}
 if(st)try{localStorage.removeItem(AUTH_KEY);sessionStorage.removeItem(AUTH_KEY)}catch(e){}
 lockForm()}
-async function authSave(fn,label){const c=cfg();if(!c.token)throw new Error('Connect GitHub (above) on this device to change logins.');
+async function authSave(fn,label){const c=cfg();if(!c.token)throw new Error('Connect GitHub (GitHub link box) on this device to change logins.');
 for(let i=0;i<3;i++){try{const A=await ghGet('data/auth.json')||S.auth;await fn(A);await ghPut('data/auth.json',A,label);S.auth=A;return}catch(e){if(!e.conflict||i===2)throw e}}}
 async function accountBox(){const u=S.user;if(!u)return '';const rawB=await crypto.subtle.exportKey('raw',S.key);
 let names=[];if(u.admin)names=await Promise.all((S.auth.users||[]).map(async x=>{let n='(unknown)';try{n=TD.decode(await openWith(S.key,x.name))}catch(e){}return {id:x.id,n,admin:!!x.admin}}));
-return '<div class="card" style="max-width:760px;margin-top:16px" id="acct"><h3>Account</h3><p style="margin:8px 0">Signed in as <b>'+esc(u.name)+'</b>'+(u.admin?' <span class="kw">Admin</span>':'')+'</p>'+
+return '<div class="card" id="acct"><h3>Account</h3><p style="margin:8px 0">Signed in as <b>'+esc(u.name)+'</b>'+(u.admin?' <span class="kw">Admin</span>':'')+'</p>'+
 '<div class="row"><button type="button" class="danger" id="a-out">Log out</button></div>'+
 '<details style="margin-top:12px"><summary>Change my password</summary><form id="a-pw" class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));margin-top:8px"><div><label for="a-p1">New password</label><input id="a-p1" type="password" autocomplete="new-password" minlength="10" required></div><div><label for="a-p2">Repeat it</label><input id="a-p2" type="password" autocomplete="new-password" required></div><div class="row" style="grid-column:1/-1"><button class="pri" type="submit">Change password</button><span class="mute" id="a-pwm"></span></div></form></details>'+
 (u.admin?'<details style="margin-top:12px" open><summary>Logins</summary><ul class="ulist">'+names.map(x=>'<li><span>'+esc(x.n)+(x.admin?' <span class="kw">Admin</span>':'')+'</span>'+(x.id===u.id?'<span class="mute">You</span>':'<button type="button" class="sm danger" data-urm="'+x.id+'">Remove</button>')+'</li>').join('')+'</ul>'+
 '<form id="a-add" class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))"><div><label for="a-un">New username</label><input id="a-un" autocapitalize="none" spellcheck="false" required></div><div><label for="a-up">Password</label><input id="a-up" type="password" autocomplete="new-password" minlength="10" required></div>'+
 '<label class="chk" style="grid-column:1/-1"><input type="checkbox" id="a-ua"> Admin (can add and remove logins)</label><div class="row" style="grid-column:1/-1"><button class="pri" type="submit">Add login</button><span class="mute" id="a-msg"></span></div></form>'+
-'<p class="mute" style="margin:8px 0 0">Adding or removing logins needs the GitHub token above on this device. Use passwords of at least 12 characters.</p></details>':'')+'</div>'}
+'<p class="mute" style="margin:8px 0 0">Adding or removing logins needs the GitHub token from the GitHub link box on this device. Use passwords of at least 12 characters.</p></details>':'')+'</div>'}
 async function wireAccount(){const el=$('acct-slot');if(!el)return;el.innerHTML=await accountBox();
 const o=$('a-out');if(o)o.addEventListener('click',logout);
 const pw=$('a-pw');if(pw)pw.addEventListener('submit',async e=>{e.preventDefault();const m=$('a-pwm');if($('a-p1').value!==$('a-p2').value){m.textContent='The passwords don’t match.';return}
@@ -1022,10 +1023,10 @@ const SKINS=[{id:'gold',name:'Imperial Gilt',glyph:'✠',sw:['#f0d48a','#c9a24a'
 const curSkin=()=>{try{return localStorage.getItem('armyTrackerSkin')||'gold'}catch(e){return 'gold'}};
 function setSkin(k){try{localStorage.setItem('armyTrackerSkin',k)}catch(e){}if(k==='gold')delete document.documentElement.dataset.skin;else document.documentElement.dataset.skin=k;
 document.querySelectorAll('[data-skin-pick]').forEach(b=>b.setAttribute('aria-checked',String(b.dataset.skinPick===k)))}
-function skinBox(){const k=curSkin();return '<div class="card" style="max-width:760px;margin-top:16px"><h3>Appearance</h3><p class="mute" style="margin:6px 0 0">Pick a colour scheme. It’s saved on this device only.</p><div class="skins" role="radiogroup" aria-label="Colour scheme">'+
+function skinBox(){const k=curSkin();return '<div class="card"><h3>Appearance</h3><p class="mute" style="margin:6px 0 0">Pick a colour scheme. It’s saved on this device only.</p><div class="skins" role="radiogroup" aria-label="Colour scheme">'+
 SKINS.map(x=>'<button type="button" class="skin" role="radio" data-skin-pick="'+x.id+'" aria-checked="'+(x.id===k)+'"><span class="sw" style="background:linear-gradient(135deg,'+x.sw[0]+','+x.sw[1]+' 50%,'+x.sw[2]+');color:#0009">'+x.glyph+'</span><b>'+esc(x.name)+'</b><small>'+esc(x.desc)+'</small></button>').join('')+'</div></div>'}
 function vSettings(){const c=cfg();
-$('v-settings').innerHTML='<div class="sec"><h2>Settings</h2></div><div class="card" style="max-width:760px">'+
+$('v-settings').innerHTML='<div class="sec"><h2>Settings</h2></div><div class="setgrid"><div class="card"><h3>GitHub link</h3>'+
 '<p>Your data is saved as files in your GitHub repo, so every device sees the same armies, lists and wishlist. To make changes on this device, paste a GitHub access token below. It is stored only in this browser.</p>'+
 '<ol><li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → new fine-grained token</a>.</li><li>Name it “Army tracker”, set an expiry, and under <b>Repository access</b> choose <b>Only select repositories</b> → <b>'+esc(c.repo)+'</b>.</li><li>Under <b>Permissions → Repository permissions</b>, set <b>Contents</b> to <b>Read and write</b>.</li><li>Generate it, copy it, and paste it here.</li></ol>'+
 '<form id="s-form" class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))">'+
@@ -1033,7 +1034,7 @@ $('v-settings').innerHTML='<div class="sec"><h2>Settings</h2></div><div class="c
 '<div><label for="s-repo">Repository</label><input id="s-repo" value="'+esc(c.repo)+'"></div>'+
 '<div><label for="s-branch">Branch</label><input id="s-branch" value="'+esc(c.branch)+'"></div>'+
 '<div style="grid-column:1/-1"><label for="s-token">Access token</label><input id="s-token" type="password" autocomplete="off" placeholder="'+(c.token?'Saved on this device (paste a new one to replace)':'github_pat_…')+'"></div>'+
-'<div class="row" style="grid-column:1/-1"><button class="pri" type="submit">Save and connect</button>'+(c.token?'<button type="button" id="s-forget">Forget token on this device</button>':'')+'<span id="s-msg" class="mute"></span></div></form></div>'+'<div id="acct-slot"></div>'+skinBox();wireAccount();
+'<div class="row" style="grid-column:1/-1"><button class="pri" type="submit">Save and connect</button>'+(c.token?'<button type="button" id="s-forget">Forget token on this device</button>':'')+'<span id="s-msg" class="mute"></span></div></form></div>'+'<div id="acct-slot"></div>'+skinBox()+'</div>';wireAccount();
 $('s-form').addEventListener('submit',async e=>{e.preventDefault();const n={owner:$('s-owner').value.trim(),repo:$('s-repo').value.trim(),branch:$('s-branch').value.trim()||'main',token:$('s-token').value.trim()||cfg().token};
 const m=$('s-msg');m.textContent='Checking…';
 try{if(n.token){const r=await fetch('https://api.github.com/repos/'+encodeURIComponent(n.owner)+'/'+encodeURIComponent(n.repo),{headers:{Authorization:'Bearer '+n.token,Accept:'application/vnd.github+json'}});
