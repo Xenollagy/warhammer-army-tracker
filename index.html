@@ -739,7 +739,7 @@ async function saveDraft(){readMeta();const d=draft;const msg=$('b-msg');
 const units=d.units.filter(u=>String(u.name).trim()).map(u=>({name:dispName(d.faction,{...u,name:String(u.name).trim()})+(u.warlord?' (Warlord)':''),role:u.role||'Other',size:u.size?num(u.size):undefined,pts:num(u.pts)+num(u.enhPts),basePts:num(u.pts),enh:u.enh||'',enhPts:num(u.enhPts),source:u.source||'',...(u.uid?{uid:u.uid}:{}),...(u.attach&&d.units.find(x=>x.uid===u.attach)?{attach:u.attach,attachedTo:unitLabel(d.units.find(x=>x.uid===u.attach))}:{}),...(u.comp&&!u.custom?{comp:u.comp,loadout:loadout(S.ds&&S.ds[d.faction],d.faction,u)}:{})}));
 const miss=[];if(!d.name.trim())miss.push('a list name');if(!d.dets.length)miss.push('at least one detachment');if(!d.disposition)miss.push('a force disposition');const dpT=d.dets.reduce((a,n)=>a+num((detFind(d.faction,n)||{}).dp),0);if(dpT>DP_CAP){msg.innerHTML='<b style="color:var(--red)">Detachments come to '+dpT+' DP. The cap is '+DP_CAP+' DP.</b>';return}if(!units.length)miss.push('at least one unit');
 if(miss.length){msg.innerHTML='<b style="color:var(--red)">Add '+esc(joinAnd(miss))+' before saving.</b>';return}
-if(!S.db){msg.innerHTML='To save, <a href="#settings">connect GitHub</a> on this device first.';return}
+if(!S.db){msg.innerHTML='Sign in to save.';return}
 const id=d._id||uid('list');const prev=S.lists.find(l=>l._id===id)||{};
 const doc={...strip(prev),faction:d.faction,name:d.name.trim(),limit:d.limit,date:prev.date||today(),detachments:detStr(d.faction,d.dets),disposition:d.disposition,notes:d.notes,units,shopping:prev.shopping||d.shopping||[],points:units.reduce((a,u)=>a+u.pts,0),origin:prev.origin||'app',updatedAt:new Date().toISOString()};
 msg.textContent='Saving…';
@@ -812,7 +812,7 @@ el.innerHTML=(U.length?'<div class="ubtns">'+U.map(u=>'<button class="ubtn" data
 function pickedUnit(name){const P=S.pick;const u=ptsUnits(P.fac).find(x=>x.name===name)||{name,sizes:[]};
 if(P.mode==='w')return addWish(u);ownedForm(u)}
 async function addWish(u){const P=S.pick;const qty=num($('pk-qty').value)||1;const size=(u.sizes&&u.sizes[0])||null;const msg=$('pk-msg');
-if(!S.db){msg.innerHTML='To save, <a href="#settings">connect GitHub</a> on this device first.';return}
+if(!S.db){msg.innerHTML='Sign in to save.';return}
 msg.textContent='Adding…';
 try{await S.db.doc('wishlist/'+uid('w')).set({faction:P.fac,name:u.name,qty,size:size?size[0]:null,pts:size?size[1]:null,price:null,retailer:'',url:'',notes:'',bought:false,updatedAt:new Date().toISOString()});
 msg.textContent='Added '+u.name+(qty>1?' ×'+qty:'')+' to your wishlist. Pick another, or close. Add a price and link with Edit.'}catch(e){msg.textContent='Couldn’t add: '+(e.message||e)}}
@@ -826,7 +826,7 @@ $('dlgB').innerHTML='<form id="o-form" class="grid" style="grid-template-columns
 '<div><label for="o-qty">Number of units</label><select id="o-qty">'+[1,2,3,4,5,6,7,8,9,10,12,15,20].map(n=>'<option>'+n+'</option>').join('')+'</select></div>'+
 '<div class="row" style="grid-column:1/-1"><button class="pri" type="submit">Add to collection</button><button type="button" data-pickback>Back to units</button><span id="o-msg" class="mute"></span></div></form>';
 $('o-form').addEventListener('submit',async e=>{e.preventDefault();const m=$('o-msg');
-if(!S.db){m.innerHTML='To save, <a href="#settings">connect GitHub</a> on this device first.';return}
+if(!S.db){m.innerHTML='Sign in to save.';return}
 const size=num($('o-size').value)||1;const z=sizes.find(x=>x[0]===size);const built=$('o-built').querySelector('[aria-checked=true]').dataset.v==='1';const painted=$('o-painted').querySelector('[aria-checked=true]').dataset.v==='1';const qty=num($('o-qty').value)||1;
 const same=S.models.find(x=>x.faction===P.fac&&x.name===u.name&&num(x.size)===size&&!!x.built===built&&!!x.painted===painted);
 m.textContent='Saving…';
@@ -873,12 +873,11 @@ document.addEventListener('click',async e=>{const t=e.target.closest('button,a,[
 if('pexp' in ds||'pcol' in ds){const op='pexp' in ds;document.querySelectorAll('#v-points details[data-prole]').forEach(d=>d.open=op);S.pshut=op?[]:[...document.querySelectorAll('#v-points details[data-prole]')].map(d=>d.dataset.prole);return}
 if(ds.pds){openUnitDS(S.pfac,ds.pds);return}
 if(ds.skinPick){setSkin(ds.skinPick);return}
-if(ds.urm){if(t.dataset.sure!=='1'){t.dataset.sure='1';t.textContent='Confirm remove';return}t.textContent='Removing…';authSave(A=>{A.users=A.users.filter(x=>x.id!==ds.urm)},'Remove login').then(wireAccount).catch(x=>{t.textContent='Failed: '+(x.message||x)});return}
 if('fac' in ds){S.fac=ds.fac;render(cur());return}
 if(ds.pfac){S.pfac=ds.pfac;vPoints();return}
 if(ds.reprice){const l=S.lists.find(x=>x._id===ds.reprice);const d=repriced(l);if(!d)return;
 try{await S.db.doc('lists/'+l._id).set(strip(d))}catch(er){$('rpMsg').textContent='Couldn’t update.'}return}
-if('repall' in ds){const m=$('repMsg');if(!S.db){m.innerHTML='<a href="#settings">Connect GitHub</a> to update points.';return}
+if('repall' in ds){const m=$('repMsg');if(!S.db){m.innerHTML='Sign in to update points.';return}
 const n=S.lists.filter(l=>repriced(l)).length;if(!n){m.textContent='All lists already use the latest points.';return}
 m.innerHTML='Update '+n+' list'+(n===1?'':'s')+' to the latest points? <button class="pri" data-repyes>Yes, update</button> <button data-repno>Cancel</button>';return}
 if('repno' in ds){$('repMsg').textContent='';return}
@@ -895,7 +894,7 @@ if(t.id==='dlgX'){$('dlg').close();return}
 if(ds.dup){const l=S.lists.find(x=>x._id===ds.dup);const id=uid('list');try{await S.db.doc('lists/'+id).set({...strip(l),name:l.name+' (copy)',origin:'app',date:today(),updatedAt:new Date().toISOString()});openList(id)}catch(er){$('actMsg').textContent='Couldn’t duplicate.'}return}
 if(ds.copy){const l=S.lists.find(x=>x._id===ds.copy);try{await navigator.clipboard.writeText(listText(l));$('actMsg').textContent='Copied.'}catch(er){$('actMsg').textContent='Copy isn’t allowed here.'}return}
 if('expall' in ds||'colall' in ds){const op='expall' in ds;document.querySelectorAll('#v-armies details.army').forEach(d=>d.open=op);try{localStorage.setItem(ARMY_KEY,JSON.stringify(op?[]:[...new Set(S.lists.map(l=>l.faction))]))}catch(er){}return}
-if(ds.adel){const c=$('ad-'+ds.adel);if(!S.db){c.innerHTML='<a href="#settings">Connect GitHub</a> to delete';return}c.innerHTML='<span class="adc">Delete? <button class="danger" data-adyes="'+esc(ds.adel)+'">Yes</button> <button data-adno="'+esc(ds.adel)+'">No</button></span>';return}
+if(ds.adel){const c=$('ad-'+ds.adel);if(!S.db){c.innerHTML='Sign in to delete';return}c.innerHTML='<span class="adc">Delete? <button class="danger" data-adyes="'+esc(ds.adel)+'">Yes</button> <button data-adno="'+esc(ds.adel)+'">No</button></span>';return}
 if(ds.adno){vArmies();return}
 if(ds.adyes){const c=$('ad-'+ds.adyes);c.textContent='Deleting…';try{await S.db.doc('lists/'+ds.adyes).delete()}catch(er){c.textContent='Couldn’t delete.'}return}
 if(ds.del){confirmIn('actMsg','Delete this list?',async()=>{try{await S.db.doc('lists/'+ds.del).delete();$('dlg').close()}catch(er){$('actMsg').textContent='Couldn’t delete.'}});return}
@@ -960,97 +959,91 @@ updTotal();return}
 if(t.id==='b-limit'){draft.limit=num(t.value)||2000;updTotal()}
 });
 $('dlg').addEventListener('close',()=>{});
-/* ---------- GitHub storage ---------- */
-const CFG_KEY='armyTrackerGitHub';
-function cfg(){let c={};try{c=JSON.parse(localStorage.getItem(CFG_KEY)||'{}')}catch(e){}
-const gh=/\.github\.io$/i.test(location.hostname);
-return {owner:c.owner||(gh?location.hostname.split('.')[0]:'Xenollagy'),repo:c.repo||(gh?(location.pathname.split('/')[1]||'warhammer-army-tracker'):'warhammer-army-tracker'),branch:c.branch||'main',token:c.token||''}}
-function saveCfg(c){try{localStorage.setItem(CFG_KEY,JSON.stringify(c));return true}catch(e){return false}}
-const b64e=s=>{const b=new TextEncoder().encode(s);let o='';for(let i=0;i<b.length;i+=0x8000)o+=String.fromCharCode.apply(null,b.subarray(i,i+0x8000));return btoa(o)};
-const b64d=s=>new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\s/g,'')),c=>c.charCodeAt(0)));
-const SHA={};
-async function ghGet(path){const c=cfg();
-if(c.token){const r=await fetch('https://api.github.com/repos/'+encodeURIComponent(c.owner)+'/'+encodeURIComponent(c.repo)+'/contents/'+path+'?ref='+encodeURIComponent(c.branch),{headers:{Authorization:'Bearer '+c.token,Accept:'application/vnd.github+json'},cache:'no-store'});
-if(r.status===404)return null;if(!r.ok)throw new Error('GitHub said '+r.status);const j=await r.json();SHA[path]=j.sha;const o=JSON.parse(b64d(j.content));return o&&o.enc?decJSON(o):o}
-const r=await fetch(path+'?t='+Date.now(),{cache:'no-store'});if(r.status===404)return null;if(!r.ok)throw new Error('HTTP '+r.status);const o=await r.json();return o&&o.enc?decJSON(o):o}
-async function ghPut(path,data,msg){const c=cfg();if(!c.token)throw new Error('Connect GitHub in Settings to save changes.');if(PRIVATE.includes(path)){if(!S.key)throw new Error('Sign in first.');data=await encJSON(data);msg='Update '+path.replace(/^data\/|\.json$/g,'')}
-const body={message:msg,content:b64e(JSON.stringify(data,null,1)+'\n'),branch:c.branch};if(SHA[path])body.sha=SHA[path];
-const r=await fetch('https://api.github.com/repos/'+encodeURIComponent(c.owner)+'/'+encodeURIComponent(c.repo)+'/contents/'+path,{method:'PUT',headers:{Authorization:'Bearer '+c.token,Accept:'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify(body)});
-if(r.status===409||r.status===422){const e=new Error('conflict');e.conflict=true;throw e}
-if(r.status===403||r.status===404)throw new Error('GitHub refused the save. Your token needs Contents set to “Read and write” for this repo (see Settings)');
-if(r.status===401)throw new Error('your GitHub token has expired or was revoked. Paste a new one in Settings');
-if(!r.ok)throw new Error('GitHub said '+r.status);const j=await r.json();SHA[path]=j.content.sha}
-/* ---------- login and encryption ---------- */
-const AUTH_KEY='armyTrackerAuth',PRIVATE=['data/lists.json','data/models.json','data/wishlist.json'],TE=new TextEncoder(),TD=new TextDecoder();
-const bufB64=b=>{const u=new Uint8Array(b);let o='';for(let i=0;i<u.length;i+=0x8000)o+=String.fromCharCode.apply(null,u.subarray(i,i+0x8000));return btoa(o)};
-const b64Buf=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
-async function userId(u){const h=await crypto.subtle.digest('SHA-256',TE.encode('army-tracker-user:'+String(u).trim().toLowerCase()));return [...new Uint8Array(h)].map(x=>x.toString(16).padStart(2,'0')).join('')}
-async function kek(pass,salt,iter){const base=await crypto.subtle.importKey('raw',TE.encode(pass),'PBKDF2',false,['deriveKey']);return crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:iter,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])}
-async function aesKey(raw){return crypto.subtle.importKey('raw',raw,{name:'AES-GCM'},true,['encrypt','decrypt'])}
-async function sealWith(key,bytes,aad){const iv=crypto.getRandomValues(new Uint8Array(12));const ct=await crypto.subtle.encrypt({name:'AES-GCM',iv,...(aad?{additionalData:TE.encode(aad)}:{})},key,bytes);return {iv:bufB64(iv),ct:bufB64(ct)}}
-async function openWith(key,o,aad){return new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:b64Buf(o.iv),...(aad?{additionalData:TE.encode(aad)}:{})},key,b64Buf(o.ct)))}
-async function encJSON(data){return {enc:'aes-256-gcm',v:1,...await sealWith(S.key,TE.encode(JSON.stringify(data)))}}
-async function decJSON(o){if(!S.key)throw new Error('locked');return JSON.parse(TD.decode(await openWith(S.key,o)))}
-async function makeUser(name,pass,rawKey,admin){const iter=600000;const salt=crypto.getRandomValues(new Uint8Array(16));const id=await userId(name);const w=await sealWith(await kek(pass,salt,iter),rawKey,id);
-return {id,salt:bufB64(salt),iter,iv:w.iv,ct:w.ct,name:await sealWith(await aesKey(rawKey),TE.encode(String(name).trim())),...(admin?{admin:true}:{})}}
-async function loadAuth(){const r=await fetch('data/auth.json?t='+Date.now(),{cache:'no-store'});if(r.status===404)return null;if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}
-const storedAuth=()=>{try{return JSON.parse(localStorage.getItem(AUTH_KEY)||sessionStorage.getItem(AUTH_KEY)||'null')}catch(e){return null}};
-async function unlockWith(user,raw,remember){S.key=await aesKey(raw);S.user=user;const v=JSON.stringify({u:user.name,id:user.id,admin:!!user.admin,k:bufB64(raw)});
-try{localStorage.removeItem(AUTH_KEY);sessionStorage.removeItem(AUTH_KEY);(remember?localStorage:sessionStorage).setItem(AUTH_KEY,v)}catch(e){}
-document.documentElement.classList.remove('locked');$('lock').innerHTML='';route();loadAll()}
-function logout(){try{localStorage.removeItem(AUTH_KEY);sessionStorage.removeItem(AUTH_KEY)}catch(e){}S.key=null;S.user=null;COLS.forEach(c=>S[c]=[]);location.hash='#armies';document.documentElement.classList.add('locked');authStart()}
+/* ---------- files in the repo (game data) ---------- */
+async function ghGet(path){const r=await fetch(path+'?t='+Date.now(),{cache:'no-store'});if(r.status===404)return null;if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}
+/* ---------- Firebase login and per-user storage ---------- */
+const FB={apiKey:'AIzaSyAMZKYTD3gdGL2O9_4Dz1x3HYKvqRMN_mQ',projectId:'w40k-army-tracker'};
+const FB_AUTH='https://identitytoolkit.googleapis.com/v1/accounts:',FB_TOK='https://securetoken.googleapis.com/v1/token?key=',FB_DOCS='https://firestore.googleapis.com/v1/projects/'+FB.projectId+'/databases/(default)/documents/';
+const AUTH_KEY='armyTrackerFB',MAIL='@army-tracker.app';
+const toEmail=n=>{n=String(n).trim().toLowerCase();return n.includes('@')?n:n+MAIL};
+const shortName=e=>String(e||'').endsWith(MAIL)?e.slice(0,-MAIL.length):String(e||'');
+function fbErr(j){const c=(j&&j.error&&j.error.message)||'';return /INVALID_LOGIN_CREDENTIALS|EMAIL_NOT_FOUND|INVALID_PASSWORD|INVALID_EMAIL|MISSING_PASSWORD/.test(c)?'That username and password don’t match.':/TOO_MANY_ATTEMPTS/.test(c)?'Too many tries. Wait a few minutes and try again.':/USER_DISABLED/.test(c)?'This login has been switched off.':/WEAK_PASSWORD/.test(c)?'That password is too short (6 characters at least).':/TOKEN_EXPIRED|USER_NOT_FOUND|INVALID_REFRESH_TOKEN|CREDENTIAL_TOO_OLD/.test(c)?'Your sign-in has expired. Please sign in again.':(c||'Something went wrong')}
+async function fbPost(url,body,form){const r=await fetch(url,{method:'POST',headers:{'Content-Type':form?'application/x-www-form-urlencoded':'application/json'},body:form?new URLSearchParams(body):JSON.stringify(body)});const j=await r.json().catch(()=>({}));if(!r.ok){const e=new Error(fbErr(j));e.code=(j.error&&j.error.message)||r.status;throw e}return j}
+function setSession(o,remember){S.fb={uid:o.uid,email:o.email,rt:o.rt,id:o.id,exp:o.exp};S.user={name:shortName(o.email)};
+const v=JSON.stringify({uid:o.uid,email:o.email,rt:o.rt});try{localStorage.removeItem(AUTH_KEY);sessionStorage.removeItem(AUTH_KEY);(remember?localStorage:sessionStorage).setItem(AUTH_KEY,v)}catch(e){}}
+const remembered=()=>{try{return !!localStorage.getItem(AUTH_KEY)}catch(e){return false}};
+async function fbSignIn(name,pass,remember){const j=await fbPost(FB_AUTH+'signInWithPassword?key='+FB.apiKey,{email:toEmail(name),password:pass,returnSecureToken:true});
+setSession({uid:j.localId,email:j.email,rt:j.refreshToken,id:j.idToken,exp:Date.now()+(+j.expiresIn||3600)*1000},remember)}
+let refreshing=null;
+async function fbToken(){const f=S.fb;if(!f)throw new Error('Sign in first.');if(f.id&&Date.now()<f.exp-120000)return f.id;
+refreshing=refreshing||fbPost(FB_TOK+FB.apiKey,{grant_type:'refresh_token',refresh_token:f.rt},true).then(j=>{setSession({uid:j.user_id,email:f.email,rt:j.refresh_token,id:j.id_token,exp:Date.now()+(+j.expires_in||3600)*1000},remembered());return j.id_token}).finally(()=>{refreshing=null});
+try{return await refreshing}catch(e){if(/TOKEN_EXPIRED|USER_NOT_FOUND|INVALID_REFRESH_TOKEN|USER_DISABLED/.test(e.code)){logout();throw new Error('Your sign-in has expired. Please sign in again.')}throw e}}
+const UPD={};
+const docUrl=col=>FB_DOCS+'users/'+encodeURIComponent(S.fb.uid)+'/data/'+col;
+async function fbGet(col){const r=await fetch(docUrl(col),{headers:{Authorization:'Bearer '+await fbToken()},cache:'no-store'});
+if(r.status===404){UPD[col]=null;return null}if(!r.ok)throw new Error(r.status===403?'the database refused access (check the Firestore rules)':'the database said '+r.status);
+const j=await r.json();UPD[col]=j.updateTime;const s=j.fields&&j.fields.json&&j.fields.json.stringValue;return s?JSON.parse(s):[]}
+async function fbPut(col,data){const pre=UPD[col]?'currentDocument.updateTime='+encodeURIComponent(UPD[col]):'currentDocument.exists=false';
+const r=await fetch(docUrl(col)+'?'+pre,{method:'PATCH',headers:{Authorization:'Bearer '+await fbToken(),'Content-Type':'application/json'},body:JSON.stringify({fields:{json:{stringValue:JSON.stringify(data)},updated:{timestampValue:new Date().toISOString()}}})});
+if(r.status===409||r.status===400&&/FAILED_PRECONDITION|ALREADY_EXISTS/.test(await r.clone().text())){const e=new Error('conflict');e.conflict=true;throw e}
+if(r.status===403)throw new Error('the database refused the save (check the Firestore rules)');if(!r.ok)throw new Error('the database said '+r.status);const j=await r.json();UPD[col]=j.updateTime}
+function logout(){try{localStorage.removeItem(AUTH_KEY);sessionStorage.removeItem(AUTH_KEY)}catch(e){}S.fb=null;S.user=null;COLS.forEach(c=>S[c]=[]);location.hash='#armies';authStart()}
 function lockForm(msg){$('lock').innerHTML='<div class="card"><h2>Restricted Access</h2><p class="sub">+++ Identify yourself to the Strategium +++</p><form id="l-form" autocomplete="on">'+
 '<div><label for="l-user">Username</label><input id="l-user" autocomplete="username" autocapitalize="none" spellcheck="false" required></div>'+
 '<div><label for="l-pass">Password</label><input id="l-pass" type="password" autocomplete="current-password" required></div>'+
 '<label class="chk"><input type="checkbox" id="l-rem"> Remember me on this device</label><button class="pri" type="submit">Sign in</button><p class="err" id="l-err">'+esc(msg||'')+'</p></form></div>';
-$('l-form').addEventListener('submit',async e=>{e.preventDefault();const err=$('l-err');err.textContent='Checking…';const name=$('l-user').value,pass=$('l-pass').value;
-try{const A=S.auth;const id=await userId(name);const u=(A.users||[]).find(x=>x.id===id);if(!u)throw 0;
-const raw=await openWith(await kek(pass,b64Buf(u.salt),u.iter||A.iter||600000),u,id);await unlockWith({name:String(name).trim(),id,admin:!!u.admin},raw,$('l-rem').checked)}
-catch(x){err.textContent='That username and password don’t match.';$('l-pass').value='';$('l-pass').focus()}});setTimeout(()=>$('l-user')&&$('l-user').focus(),0)}
-async function authStart(){document.documentElement.classList.add('locked');$('lock').innerHTML='<div class="card"><p class="sub">Loading…</p></div>';
-try{S.auth=await loadAuth()}catch(e){$('lock').innerHTML='<div class="card"><p class="err">Couldn’t reach the app’s files. Check your connection and reload.</p></div>';return}
-if(!S.auth){$('lock').innerHTML='<div class="card"><h2>Restricted Access</h2><p class="sub">No logins have been set up yet.</p></div>';return}
-const st=storedAuth();if(st&&st.k&&(S.auth.users||[]).some(x=>x.id===st.id)){try{const u=S.auth.users.find(x=>x.id===st.id);await unlockWith({name:st.u,id:st.id,admin:!!u.admin},b64Buf(st.k),!!localStorage.getItem(AUTH_KEY));return}catch(e){}}
-if(st)try{localStorage.removeItem(AUTH_KEY);sessionStorage.removeItem(AUTH_KEY)}catch(e){}
+$('l-form').addEventListener('submit',async e=>{e.preventDefault();const err=$('l-err');err.textContent='Checking…';
+try{await fbSignIn($('l-user').value,$('l-pass').value,$('l-rem').checked);enterApp()}
+catch(x){err.textContent=x.message||'Couldn’t sign in.';$('l-pass').value='';$('l-pass').focus()}});setTimeout(()=>$('l-user')&&$('l-user').focus(),0)}
+function enterApp(){document.documentElement.classList.remove('locked');$('lock').innerHTML='';route();loadAll()}
+function authStart(){document.documentElement.classList.add('locked');let st=null;try{st=JSON.parse(localStorage.getItem(AUTH_KEY)||sessionStorage.getItem(AUTH_KEY)||'null')}catch(e){}
+if(st&&st.uid&&st.rt){S.fb={uid:st.uid,email:st.email,rt:st.rt,id:null,exp:0};S.user={name:shortName(st.email)};enterApp();return}
 lockForm()}
-async function authSave(fn,label){const c=cfg();if(!c.token)throw new Error('Connect GitHub (GitHub link box) on this device to change logins.');
-for(let i=0;i<3;i++){try{const A=await ghGet('data/auth.json')||S.auth;await fn(A);await ghPut('data/auth.json',A,label);S.auth=A;return}catch(e){if(!e.conflict||i===2)throw e}}}
-async function accountBox(){const u=S.user;if(!u)return '';const rawB=await crypto.subtle.exportKey('raw',S.key);
-let names=[];if(u.admin)names=await Promise.all((S.auth.users||[]).map(async x=>{let n='(unknown)';try{n=TD.decode(await openWith(S.key,x.name))}catch(e){}return {id:x.id,n,admin:!!x.admin}}));
-return '<div class="card" id="acct"><h3>Account</h3><p style="margin:8px 0">Signed in as <b>'+esc(u.name)+'</b>'+(u.admin?' <span class="kw">Admin</span>':'')+'</p>'+
+/* ---------- one-time import from the old encrypted repo files ---------- */
+const TE=new TextEncoder(),TD=new TextDecoder(),b64Buf=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+async function oldUserId(u){const h=await crypto.subtle.digest('SHA-256',TE.encode('army-tracker-user:'+String(u).trim().toLowerCase()));return [...new Uint8Array(h)].map(x=>x.toString(16).padStart(2,'0')).join('')}
+async function oldOpen(key,o,aad){return new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:b64Buf(o.iv),...(aad?{additionalData:TE.encode(aad)}:{})},key,b64Buf(o.ct)))}
+async function importOld(name,pass){const A=await ghGet('data/auth.json');if(!A)throw new Error('there’s no old data to import');const id=await oldUserId(name);const u=(A.users||[]).find(x=>x.id===id);if(!u)throw new Error('that old username and password don’t match');
+let raw;try{const base=await crypto.subtle.importKey('raw',TE.encode(pass),'PBKDF2',false,['deriveKey']);const k=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b64Buf(u.salt),iterations:u.iter||A.iter||600000,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['decrypt']);raw=await oldOpen(k,u,id)}catch(e){throw new Error('that old username and password don’t match')}
+const key=await crypto.subtle.importKey('raw',raw,{name:'AES-GCM'},false,['decrypt']);const out={};
+for(const c of COLS){const o=await ghGet('data/'+c+'.json');out[c]=o&&o.enc?JSON.parse(TD.decode(await oldOpen(key,o))):(Array.isArray(o)?o:[])}
+for(const c of COLS){for(let i=0;i<3;i++){try{await fbGet(c);await fbPut(c,out[c]);break}catch(e){if(!e.conflict||i===2)throw e}}}
+return out}
+async function accountBox(){const u=S.user;if(!u)return '';let hasOld=false;try{hasOld=!!(await ghGet('data/auth.json'))}catch(e){}
+return '<div class="card" id="acct"><h3>Account</h3><p style="margin:8px 0">Signed in as <b>'+esc(u.name)+'</b></p>'+
 '<div class="row"><button type="button" class="danger" id="a-out">Log out</button></div>'+
-'<details style="margin-top:12px"><summary>Change my password</summary><form id="a-pw" class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));margin-top:8px"><div><label for="a-p1">New password</label><input id="a-p1" type="password" autocomplete="new-password" minlength="10" required></div><div><label for="a-p2">Repeat it</label><input id="a-p2" type="password" autocomplete="new-password" required></div><div class="row" style="grid-column:1/-1"><button class="pri" type="submit">Change password</button><span class="mute" id="a-pwm"></span></div></form></details>'+
-(u.admin?'<details style="margin-top:12px" open><summary>Logins</summary><ul class="ulist">'+names.map(x=>'<li><span>'+esc(x.n)+(x.admin?' <span class="kw">Admin</span>':'')+'</span>'+(x.id===u.id?'<span class="mute">You</span>':'<button type="button" class="sm danger" data-urm="'+x.id+'">Remove</button>')+'</li>').join('')+'</ul>'+
-'<form id="a-add" class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))"><div><label for="a-un">New username</label><input id="a-un" autocapitalize="none" spellcheck="false" required></div><div><label for="a-up">Password</label><input id="a-up" type="password" autocomplete="new-password" minlength="10" required></div>'+
-'<label class="chk" style="grid-column:1/-1"><input type="checkbox" id="a-ua"> Admin (can add and remove logins)</label><div class="row" style="grid-column:1/-1"><button class="pri" type="submit">Add login</button><span class="mute" id="a-msg"></span></div></form>'+
-'<p class="mute" style="margin:8px 0 0">Adding or removing logins needs the GitHub token from the GitHub link box on this device. Use passwords of at least 12 characters.</p></details>':'')+'</div>'}
+'<details style="margin-top:12px"><summary>Change my password</summary><form id="a-pw" class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));margin-top:8px"><div style="grid-column:1/-1"><label for="a-p0">Current password</label><input id="a-p0" type="password" autocomplete="current-password" required></div><div><label for="a-p1">New password</label><input id="a-p1" type="password" autocomplete="new-password" minlength="8" required></div><div><label for="a-p2">Repeat it</label><input id="a-p2" type="password" autocomplete="new-password" required></div><div class="row" style="grid-column:1/-1"><button class="pri" type="submit">Change password</button><span class="mute" id="a-pwm"></span></div></form></details>'+
+(hasOld?'<details style="margin-top:12px"'+(S.empty?' open':'')+'><summary>Import my data from the old app</summary><p class="mute" style="margin:8px 0">Copies the lists, collection and wishlist saved under an old login into this account. It replaces what’s in this account now.</p><form id="a-imp" class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))"><div><label for="a-iu">Old username</label><input id="a-iu" autocapitalize="none" spellcheck="false" autocomplete="off" required></div><div><label for="a-ip">Old password</label><input id="a-ip" type="password" autocomplete="off" required></div><div class="row" style="grid-column:1/-1"><button class="pri" type="submit">Import</button><span class="mute" id="a-im"></span></div></form></details>':'')+
+'<p class="mute" style="margin:12px 0 0">Logins are added and removed in the Firebase console, under Authentication → Users.</p></div>'}
 async function wireAccount(){const el=$('acct-slot');if(!el)return;el.innerHTML=await accountBox();
 const o=$('a-out');if(o)o.addEventListener('click',logout);
-const pw=$('a-pw');if(pw)pw.addEventListener('submit',async e=>{e.preventDefault();const m=$('a-pwm');if($('a-p1').value!==$('a-p2').value){m.textContent='The passwords don’t match.';return}
-m.textContent='Saving…';try{const raw=new Uint8Array(await crypto.subtle.exportKey('raw',S.key));const nu=await makeUser(S.user.name,$('a-p1').value,raw,S.user.admin);
-await authSave(A=>{const i=A.users.findIndex(x=>x.id===S.user.id);if(i>=0)A.users[i]=nu;else A.users.push(nu)},'Change password');m.textContent='Password changed.';pw.reset()}catch(x){m.textContent='Couldn’t change it: '+(x.message||x)}});
-const ad=$('a-add');if(ad)ad.addEventListener('submit',async e=>{e.preventDefault();const m=$('a-msg');const n=$('a-un').value.trim();if(!n)return;m.textContent='Adding…';
-try{const id=await userId(n);if((S.auth.users||[]).some(x=>x.id===id))throw new Error('that username already exists');const raw=new Uint8Array(await crypto.subtle.exportKey('raw',S.key));const nu=await makeUser(n,$('a-up').value,raw,$('a-ua').checked);
-await authSave(A=>{A.users=(A.users||[]).filter(x=>x.id!==id);A.users.push(nu)},'Add login');m.textContent='Added '+n+'.';wireAccount()}catch(x){m.textContent='Couldn’t add it: '+(x.message||x)}})}
+const pw=$('a-pw');if(pw)pw.addEventListener('submit',async e=>{e.preventDefault();const m=$('a-pwm');if($('a-p1').value!==$('a-p2').value){m.textContent='The new passwords don’t match.';return}
+m.textContent='Saving…';try{await fbSignIn(S.user.name,$('a-p0').value,remembered());const j=await fbPost(FB_AUTH+'update?key='+FB.apiKey,{idToken:S.fb.id,password:$('a-p1').value,returnSecureToken:true});
+setSession({uid:j.localId||S.fb.uid,email:S.fb.email,rt:j.refreshToken,id:j.idToken,exp:Date.now()+(+j.expiresIn||3600)*1000},remembered());m.textContent='Password changed.';pw.reset()}
+catch(x){m.textContent=/match/.test(x.message)?'Your current password isn’t right.':'Couldn’t change it: '+(x.message||x)}});
+const im=$('a-imp');if(im)im.addEventListener('submit',async e=>{e.preventDefault();const m=$('a-im');const b=im.querySelector('button');
+if(!S.empty&&b.dataset.sure!=='1'){b.dataset.sure='1';b.textContent='Replace my current data?';m.textContent='Click again to confirm.';return}
+m.textContent='Importing…';b.disabled=true;try{const out=await importOld($('a-iu').value,$('a-ip').value);m.textContent='Imported '+out.lists.length+' lists, '+out.models.length+' collection entries and '+out.wishlist.length+' wishlist kits.';im.reset();b.textContent='Import';delete b.dataset.sure;loadAll()}
+catch(x){m.textContent='Couldn’t import: '+(x.message||x)}b.disabled=false})}
 const COLS=['lists','models','wishlist'];
 const fromFile=a=>(Array.isArray(a)?a:[]).map(o=>{const c={...o};c._id=String(c.id||uid('x'));delete c.id;return c});
 const toFile=a=>a.map(o=>{const c={...o};c.id=c._id;delete c._id;return c});
 const Q={};
-async function mutate(col,fn,label){Q[col]=(Q[col]||Promise.resolve()).then(async()=>{
+async function mutate(col,fn){Q[col]=(Q[col]||Promise.resolve()).catch(()=>{}).then(async()=>{
 for(let attempt=0;attempt<3;attempt++){
-try{const fresh=await ghGet('data/'+col+'.json');const arr=fromFile(fresh);fn(arr);await ghPut('data/'+col+'.json',toFile(arr),label);S[col]=arr;rerender();return}
+try{const fresh=await fbGet(col);const arr=fromFile(fresh);fn(arr);await fbPut(col,toFile(arr));S[col]=arr;S.empty=false;rerender();return}
 catch(e){if(!e.conflict||attempt===2)throw e}}});return Q[col]}
 const DB={doc(path){const [col,id]=path.split('/');return {
-set:o=>mutate(col,a=>{const c={...o,_id:id};const i=a.findIndex(x=>x._id===id);if(i>=0)a[i]=c;else a.push(c)},(id.startsWith('m-')||col==='models'?'Collection: ':col==='wishlist'?'Wishlist: ':'List: ')+(o.name||id)),
-delete:()=>mutate(col,a=>{const i=a.findIndex(x=>x._id===id);if(i>=0)a.splice(i,1)},'Delete '+col.replace(/s$/,'')+' '+id)}}};
+set:o=>mutate(col,a=>{const c={...o,_id:id};const i=a.findIndex(x=>x._id===id);if(i>=0)a[i]=c;else a.push(c)}),
+delete:()=>mutate(col,a=>{const i=a.findIndex(x=>x._id===id);if(i>=0)a.splice(i,1)})}}};
 async function loadAll(){const st=$('status');st.textContent='Loading…';st.classList.remove('warn');
-try{const res=await Promise.all(COLS.map(c=>ghGet('data/'+c+'.json')));COLS.forEach((c,i)=>S[c]=fromFile(res[i]));
+try{const res=await Promise.all(COLS.map(c=>fbGet(c)));COLS.forEach((c,i)=>S[c]=fromFile(res[i]));S.empty=res.every(x=>x===null);
 const idx=await ghGet('data/points/index.json');const slugs=Array.isArray(idx)?idx:[];
 S.points=(await Promise.all(slugs.map(s=>{const sl=String(s).replace(/[^a-z0-9-]/g,'');return ghGet('data/points/'+sl+'.json').then(d=>(d&&(d._slug=sl),d)).catch(()=>null)}))).filter(Boolean);
 S.dets=await ghGet('data/detachments.json').catch(()=>null);
-S.db=cfg().token?DB:null;
-st.innerHTML=cfg().token?'':'Read-only on this device. <a href="#settings">Connect GitHub</a> to add and edit.';
-rerender()}catch(e){st.textContent='Couldn’t load your data: '+(e.message||e)+'. Check Settings.';st.classList.add('warn')}}
+S.db=DB;
+st.innerHTML=S.empty?'Your account is empty. To bring over your existing data, use <a href="#settings">Settings → Account → Import</a>.':'';
+rerender()}catch(e){if(!S.fb)return;st.textContent='Couldn’t load your data: '+(e.message||e)+'.';st.classList.add('warn')}}
 
 /* ---------- settings ---------- */
 const SKINS=[{id:'gold',name:'Imperial Gilt',glyph:'✠',sw:['#f0d48a','#c9a24a','#7a5a1a'],desc:'Gold leaf and black iron of the Imperium. The default.'},
@@ -1063,27 +1056,11 @@ function setSkin(k){try{localStorage.setItem('armyTrackerSkin',k)}catch(e){}if(k
 document.querySelectorAll('[data-skin-pick]').forEach(b=>b.setAttribute('aria-checked',String(b.dataset.skinPick===k)))}
 function skinBox(){const k=curSkin();return '<div class="card"><h3>Appearance</h3><p class="mute" style="margin:6px 0 0">Pick a colour scheme. It’s saved on this device only.</p><div class="skins" role="radiogroup" aria-label="Colour scheme">'+
 SKINS.map(x=>'<button type="button" class="skin" role="radio" data-skin-pick="'+x.id+'" aria-checked="'+(x.id===k)+'"><span class="sw" style="background:linear-gradient(135deg,'+x.sw[0]+','+x.sw[1]+' 50%,'+x.sw[2]+');color:#0009">'+x.glyph+'</span><b>'+esc(x.name)+'</b><small>'+esc(x.desc)+'</small></button>').join('')+'</div></div>'}
-function vSettings(){const c=cfg();
-$('v-settings').innerHTML='<div class="sec"><h2>Settings</h2></div><div class="setgrid"><div class="card"><h3>GitHub link</h3>'+
-'<p>Your data is saved as files in your GitHub repo, so every device sees the same armies, lists and wishlist. To make changes on this device, paste a GitHub access token below. It is stored only in this browser.</p>'+
-'<ol><li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → new fine-grained token</a>.</li><li>Name it “Army tracker”, set an expiry, and under <b>Repository access</b> choose <b>Only select repositories</b> → <b>'+esc(c.repo)+'</b>.</li><li>Under <b>Permissions → Repository permissions</b>, set <b>Contents</b> to <b>Read and write</b>.</li><li>Generate it, copy it, and paste it here.</li></ol>'+
-'<form id="s-form" class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))">'+
-'<div><label for="s-owner">GitHub user</label><input id="s-owner" value="'+esc(c.owner)+'"></div>'+
-'<div><label for="s-repo">Repository</label><input id="s-repo" value="'+esc(c.repo)+'"></div>'+
-'<div><label for="s-branch">Branch</label><input id="s-branch" value="'+esc(c.branch)+'"></div>'+
-'<div style="grid-column:1/-1"><label for="s-token">Access token</label><input id="s-token" type="password" autocomplete="off" placeholder="'+(c.token?'Saved on this device (paste a new one to replace)':'github_pat_…')+'"></div>'+
-'<div class="row" style="grid-column:1/-1"><button class="pri" type="submit">Save and connect</button>'+(c.token?'<button type="button" id="s-forget">Forget token on this device</button>':'')+'<span id="s-msg" class="mute"></span></div></form></div>'+'<div id="acct-slot"></div>'+skinBox()+'</div>';wireAccount();
-$('s-form').addEventListener('submit',async e=>{e.preventDefault();const n={owner:$('s-owner').value.trim(),repo:$('s-repo').value.trim(),branch:$('s-branch').value.trim()||'main',token:$('s-token').value.trim()||cfg().token};
-const m=$('s-msg');m.textContent='Checking…';
-try{if(n.token){const r=await fetch('https://api.github.com/repos/'+encodeURIComponent(n.owner)+'/'+encodeURIComponent(n.repo),{headers:{Authorization:'Bearer '+n.token,Accept:'application/vnd.github+json'}});
-if(!r.ok)throw new Error(r.status===401?'that token wasn’t accepted':r.status===404?'repo not found, or the token can’t see it':'GitHub said '+r.status);
-const j=await r.json();if(!j.permissions||!j.permissions.push)throw new Error('the token can read but not write: set Contents to Read and write')}
-m.textContent='Connected. Note: GitHub only confirms write access on the first save, so if saving fails, check the token’s Contents permission is “Read and write”.';
-if(!saveCfg(n))throw new Error('this browser won’t store settings');m.textContent='Connected.';loadAll()}catch(err){m.textContent='Not connected: '+err.message}});
-const f=$('s-forget');if(f)f.addEventListener('click',()=>{const c2=cfg();c2.token='';saveCfg(c2);vSettings();loadAll()})}
+function vSettings(){
+$('v-settings').innerHTML='<div class="sec"><h2>Settings</h2></div><div class="setgrid"><div id="acct-slot"></div>'+skinBox()+'</div>';wireAccount()}
 
 authStart();
-addEventListener('focus',()=>{if(S.key&&!document.querySelector('#v-builder:not([hidden])')&&!$('dlg').open)loadAll()});
+addEventListener('focus',()=>{if(S.fb&&!document.querySelector('#v-builder:not([hidden])')&&!$('dlg').open)loadAll()});
 }
 </script>
 <script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})</script>
