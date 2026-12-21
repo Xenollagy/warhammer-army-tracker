@@ -11,6 +11,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;900&family=Cinzel+Decorative:wght@700;900&family=IM+Fell+English:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script>try{const k=localStorage.getItem('armyTrackerSkin');if(k&&k!=='gold')document.documentElement.dataset.skin=k}catch(e){}</script>
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#e6dbc0,#0c0d0f);--panel:light-dark(#f3ead3,#16181b);--panel2:light-dark(#e3d5b3,#202328);
@@ -122,7 +123,7 @@ details.army tr:last-child td{border-bottom:0}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
 /* builder step 2 */
-.steps{display:flex;gap:8px;font-family:Cinzel,serif;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}.steps>*{padding:6px 12px;border:1px solid var(--line);border-radius:2px}.steps b{color:#1a1206;background:linear-gradient(180deg,#f0d48a,#b88f3a);border-color:#7a5a1a}
+.steps{display:flex;gap:8px;font-family:Cinzel,serif;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}.steps>*{padding:6px 12px;border:1px solid var(--line);border-radius:2px}.steps b{color:var(--gink);background:linear-gradient(180deg,var(--g1),var(--g3));border-color:var(--g4)}
 .bsum{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:16px}.bsum h3{margin:2px 0}
 .b3{display:grid;grid-template-columns:minmax(260px,340px) minmax(0,1fr) minmax(320px,440px);gap:16px;align-items:start}
 .btot{font-family:Cinzel,serif;font-size:18px;color:var(--mute)}.btot b{color:var(--gold2);font-size:22px}
@@ -133,16 +134,16 @@ details.army tr:last-child td{border-bottom:0}
 .bpanel .burow .full{grid-column:1/-1}.bpanel .dsbody{border-left:0}
 .bpanel .dstab{font-size:12px}.bpanel .dstab th,.bpanel .dstab td{padding:3px 5px}
 button.ico{all:unset;cursor:pointer;display:inline-grid;place-items:center;width:34px;height:34px;border-radius:2px;color:var(--mute)}
-button.ico:hover{color:var(--gold2);background:light-dark(#7a5a1418,#c9a24a1a)}button.ico:focus-visible{outline:2px solid var(--gold)}
+button.ico:hover{color:var(--gold2);background:light-dark(color-mix(in srgb,var(--g4) 9%,transparent),color-mix(in srgb,var(--g2) 10%,transparent))}button.ico:focus-visible{outline:2px solid var(--gold)}
 button.ico.add{color:var(--gold2)}button.ico.del:hover{color:var(--red)}
 .rtop{display:flex;align-items:center;gap:6px}.rpts{flex:none;min-width:34px;font-size:12px;font-weight:700;color:var(--gold2)}.rtop .rname{flex:1}
 .rused{font-size:12px;color:var(--gold)}
 .runit{display:block}.runit .rsz{display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;max-width:none;margin:4px 0 2px 40px}
 .ugrp{margin-bottom:14px;border:1px solid var(--line);border-radius:3px;overflow:hidden}
-.ughd{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;font-family:Cinzel,serif;font-weight:900;letter-spacing:.06em;color:var(--gold2);background:linear-gradient(90deg,light-dark(#7a5a1420,#c9a24a22),transparent);border-bottom:1px solid var(--gold)}
+.ughd{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;font-family:Cinzel,serif;font-weight:900;letter-spacing:.06em;color:var(--gold2);background:linear-gradient(90deg,light-dark(color-mix(in srgb,var(--g4) 13%,transparent),color-mix(in srgb,var(--g2) 13%,transparent)),transparent);border-bottom:1px solid var(--gold)}
 .gpts{font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:14px;color:var(--gold);letter-spacing:0}
 .ucard{padding:8px 12px;border-top:1px solid var(--line);cursor:pointer;background:var(--plate);position:relative}.ucard:first-of-type{border-top:0}
-.ucard:hover{background:light-dark(#7a5a140f,#c9a24a0d)}.ucard.on{box-shadow:inset 3px 0 0 var(--gold);background:light-dark(#7a5a1418,#c9a24a14)}
+.ucard:hover{background:light-dark(color-mix(in srgb,var(--g4) 6%,transparent),color-mix(in srgb,var(--g2) 5%,transparent))}.ucard.on{box-shadow:inset 3px 0 0 var(--gold);background:light-dark(color-mix(in srgb,var(--g4) 9%,transparent),color-mix(in srgb,var(--g2) 8%,transparent))}
 .uhd{display:flex;align-items:center;gap:8px}.ucnt{min-width:22px;color:var(--mute);font-weight:600}.unm{font-weight:700;flex:1}.upts{color:var(--gold2);font-weight:700;white-space:nowrap}
 .uact{display:flex;gap:2px}
 .uenh{font-size:14px;color:var(--gold2);margin:2px 0 0 30px}
@@ -160,7 +161,7 @@ button.sm{min-height:32px;padding:4px 10px;font-size:12px}
 .rname{font-size:14px;font-weight:500}.rsz{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end;flex:none;max-width:55%}
 button.chip{min-height:30px;padding:3px 8px;font-family:Inter,system-ui,sans-serif;font-size:12px;letter-spacing:0;text-transform:none;font-weight:500;white-space:nowrap}
 button.chip span{font-weight:700;color:var(--gold2)}
-button.chip:hover{background:linear-gradient(180deg,#f0d48a,#b88f3a);color:#1a1206}button.chip:hover span{color:#1a1206}
+button.chip:hover{background:linear-gradient(180deg,var(--g1),var(--g3));color:var(--gink)}button.chip:hover span{color:var(--gink)}
 .burow{display:grid;grid-template-columns:minmax(0,2fr) 130px 84px minmax(0,2fr) 80px 130px 44px;gap:8px;align-items:end;padding:10px 12px;margin-bottom:8px;border:1px solid var(--line);border-radius:3px;background:var(--plate)}
 .burow .lbl{font-size:11px}.burow .bname{align-self:center}.burow .bname b{font-size:15px}
 .burow .fixed{min-height:44px;display:flex;align-items:center;color:var(--mute);font-size:14px}
@@ -185,24 +186,24 @@ tr.dsx>td{padding:0 0 14px;background:light-dark(#00000008,#00000040)}tr.dsx:hov
 /* ===== Imperial gothic theme ===== */
 input[type=checkbox]{accent-color:var(--gold)}.chk{font-family:Inter,system-ui,sans-serif;text-transform:none;letter-spacing:0;font-size:14px;color:var(--mute)}
 body{background:
- radial-gradient(ellipse at 50% -10%,light-dark(#f3e9cf,#23201a) 0%,transparent 60%),
+ radial-gradient(ellipse at 50% -10%,light-dark(#f3e9cf,var(--glow)) 0%,transparent 60%),
  repeating-linear-gradient(45deg,transparent 0 6px,light-dark(#0000000a,#ffffff05) 6px 7px),
  var(--bg);background-attachment:fixed}
 h1,h2,h3{letter-spacing:.04em}
 header{position:relative;background:
- linear-gradient(180deg,#17140f 0%,#0b0b0c 100%);border-bottom:2px solid #8a6d2c;box-shadow:0 1px 0 #0b0b0c,0 3px 0 #c9a24a55,0 10px 30px #0008}
-header::after{content:'';position:absolute;inset:auto 0 -9px 0;height:6px;background:repeating-linear-gradient(90deg,#c9a24a 0 2px,transparent 2px 14px);opacity:.35;pointer-events:none}
+ linear-gradient(180deg,var(--hd1) 0%,#0b0b0c 100%);border-bottom:2px solid var(--g3);box-shadow:0 1px 0 #0b0b0c,0 3px 0 color-mix(in srgb,var(--g2) 33%,transparent),0 10px 30px #0008}
+header::after{content:'';position:absolute;inset:auto 0 -9px 0;height:6px;background:repeating-linear-gradient(90deg,var(--g2) 0 2px,transparent 2px 14px);opacity:.35;pointer-events:none}
 .brand{display:flex;align-items:center;gap:16px}
 .brand svg{flex:none;width:58px;height:58px;filter:drop-shadow(0 2px 6px #000)}
 header h1{font-family:'Cinzel Decorative',Cinzel,serif;font-weight:900;font-size:clamp(28px,4.6vw,46px);letter-spacing:.06em;
- background:linear-gradient(180deg,#f7e3a1 0%,#d9b25a 45%,#8a6522 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}
+ background:linear-gradient(180deg,var(--g1) 0%,var(--g2) 45%,var(--g3) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}
 header p{font-family:'IM Fell English',Georgia,serif;font-style:italic;color:#b9ab8c;font-size:17px;letter-spacing:.02em}
-header p .sep{color:#c9a24a;font-style:normal;margin:0 .4em}
+header p .sep{color:var(--g2);font-style:normal;margin:0 .4em}
 nav{gap:2px;margin-top:4px}
 nav a{font-family:Cinzel,serif;font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:14px;color:#b8ad96;border-bottom:3px solid transparent;position:relative}
-nav a:hover{color:#ead9a8}
-nav a.on{color:#f0d68a;border-color:#c9a24a;background:linear-gradient(180deg,transparent,#c9a24a1f)}
-nav a.on::before{content:'✠';position:absolute;top:-2px;left:50%;transform:translateX(-50%);font-size:9px;color:#c9a24a}
+nav a:hover{color:var(--g1)}
+nav a.on{color:var(--g1);border-color:var(--g2);background:linear-gradient(180deg,transparent,color-mix(in srgb,var(--g2) 12%,transparent))}
+nav a.on::before{content:var(--glyph);position:absolute;top:-2px;left:50%;transform:translateX(-50%);font-size:9px;color:var(--g2)}
 .sec h2{font-size:28px;display:flex;align-items:center;gap:12px;color:var(--ink)}
 .sec h2::before{content:'';width:10px;height:10px;transform:rotate(45deg);background:var(--gold);box-shadow:0 0 0 3px var(--bg),0 0 0 4px var(--gold);flex:none}
 .sec{padding-bottom:10px;border-bottom:1px solid var(--line);background:linear-gradient(90deg,var(--gold),transparent 40%) bottom/100% 1px no-repeat;border-bottom:0}
@@ -218,7 +219,7 @@ nav a.on::before{content:'✠';position:absolute;top:-2px;left:50%;transform:tra
 .mute{color:var(--mute)}
 .big{font-family:Cinzel,serif;font-weight:900;color:var(--gold2);text-shadow:0 1px 0 light-dark(#fff8,#000)}
 .hero .card .mute:first-child,.lsum .card>.mute:first-child{font-family:Cinzel,serif;font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:12px}
-details.army summary{background:linear-gradient(90deg,light-dark(#7a5a1418,#c9a24a14),transparent 60%)}
+details.army summary{background:linear-gradient(90deg,light-dark(color-mix(in srgb,var(--g4) 9%,transparent),color-mix(in srgb,var(--g2) 8%,transparent)),transparent 60%)}
 details.army summary .aname{font-weight:900;letter-spacing:.06em}
 details.army summary::before{content:'◆';font-size:11px}
 details.army[open] summary::before{transform:none;color:var(--gold2)}
@@ -227,27 +228,27 @@ details.army:not([open]) summary::before{opacity:.5}
 button{border-radius:2px;font-family:Cinzel,serif;font-weight:700;letter-spacing:.06em;font-size:14px;text-transform:uppercase;
  background:linear-gradient(180deg,light-dark(#efe3c4,#2a2d33),light-dark(#dccaa0,#1c1f23));border-color:var(--line);box-shadow:inset 0 1px 0 light-dark(#fff9,#ffffff12),0 1px 0 light-dark(#0001,#000)}
 button:hover{border-color:var(--gold)}
-button.pri{background:linear-gradient(180deg,#f0d48a 0%,#c9a24a 50%,#9a7428 100%);color:#1a1206;border-color:#7a5a1a;box-shadow:inset 0 1px 0 #fff6,0 2px 6px #0006;text-shadow:0 1px 0 #fff5}
+button.pri{background:linear-gradient(180deg,var(--g1) 0%,var(--g2) 50%,var(--g3) 100%);color:var(--gink);border-color:var(--g4);box-shadow:inset 0 1px 0 #fff6,0 2px 6px #0006;text-shadow:0 1px 0 #fff5}
 button.pri:hover{filter:brightness(1.08)}
 button.danger{background:linear-gradient(180deg,#8e1b17,#5e0f0c);color:#f3d9c9;border-color:#3e0806}
 button.ghost{background:none;box-shadow:none}
 button.ghost.danger{background:none;color:var(--red);border-color:var(--line);font-size:18px}button.ghost.danger:hover{border-color:var(--red);background:light-dark(#8e1b1712,#cf3b2f1a)}
 .facs button,.sidenav button,.seg button,.unitrow button,.ubtn,dialog .hd button{text-transform:none;letter-spacing:.02em}
-.facs button.on,.seg button[aria-checked=true]{background:linear-gradient(180deg,#f0d48a,#b88f3a);color:#1a1206;border-color:#7a5a1a}
+.facs button.on,.seg button[aria-checked=true]{background:linear-gradient(180deg,var(--g1),var(--g3));color:var(--gink);border-color:var(--g4)}
 .ubtn{font-family:Inter,system-ui,sans-serif;font-weight:500;font-size:15px;background:var(--plate)}
 .ubtn b{font-family:Cinzel,serif;letter-spacing:.03em}
 .sidenav button{font-family:Inter,system-ui,sans-serif;font-weight:500;background:none;box-shadow:none;border-radius:2px}
-.sidenav button.on{background:linear-gradient(90deg,#c9a24a,#9a7428);color:#1a1206;box-shadow:inset 3px 0 0 #f0d48a}
+.sidenav button.on{background:linear-gradient(90deg,var(--g2),var(--g3));color:var(--gink);box-shadow:inset 3px 0 0 var(--g1)}
 .sidehd{font-family:Cinzel,serif;text-transform:uppercase;letter-spacing:.14em;color:var(--gold)}
 input,select,textarea{border-radius:2px;background:light-dark(#fbf5e6,#0f1012);border-color:var(--line);box-shadow:inset 0 1px 3px light-dark(#5a402014,#0008)}
 label,.lbl{font-family:Cinzel,serif;font-weight:600;letter-spacing:.06em;font-size:13px;text-transform:uppercase;color:var(--gold)}
 /* tables */
 th{font-family:Cinzel,serif;font-weight:700;text-transform:uppercase;letter-spacing:.1em;font-size:12px;color:var(--gold);border-bottom:1px solid var(--gold)}
-tbody tr:hover td{background:light-dark(#7a5a140d,#c9a24a0a)}
+tbody tr:hover td{background:light-dark(color-mix(in srgb,var(--g4) 5%,transparent),color-mix(in srgb,var(--g2) 4%,transparent))}
 td{border-bottom-color:var(--line)}
 /* bars */
 .bar{border-radius:0;background:light-dark(#d8c79f,#0a0a0b);box-shadow:inset 0 0 0 1px var(--line);height:8px}
-.bar i{background:repeating-linear-gradient(135deg,#e2c370 0 6px,#c9a24a 6px 12px)}
+.bar i{background:repeating-linear-gradient(135deg,var(--g1) 0 6px,var(--g2) 6px 12px)}
 .bar.over i{background:repeating-linear-gradient(135deg,#d2493f 0 6px,#8e1b17 6px 12px)}
 /* tags as seals */
 .tag{border-radius:2px;font-family:Cinzel,serif;font-weight:700;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
@@ -257,7 +258,7 @@ dialog{border-radius:3px;border:1px solid var(--gold);background:var(--plate),va
 dialog .hd{background:linear-gradient(180deg,light-dark(#efe3c4,#1d1a14),light-dark(#e6d6ae,#141210));border-bottom:1px solid var(--gold)}
 dialog .hd h2{color:var(--gold2)}
 dialog::backdrop{background:radial-gradient(ellipse at center,#000a,#000e)}
-.total{border-radius:3px;background:linear-gradient(180deg,#1d1a14,#0b0b0c);border:1px solid #8a6d2c;box-shadow:0 -6px 20px #0008}
+.total{border-radius:3px;background:linear-gradient(180deg,#1d1a14,#0b0b0c);border:1px solid var(--g3);box-shadow:0 -6px 20px #0008}
 .dsec{color:var(--gold2);display:flex;align-items:center;gap:10px}
 .dsec::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,var(--gold),transparent)}
 .empty{font-family:'IM Fell English',Georgia,serif;font-style:italic;font-size:17px;background:var(--plate)}
@@ -284,12 +285,27 @@ footer b{font-style:normal;font-family:Cinzel,serif;color:var(--gold);letter-spa
 .psec>summary .cnt{font-family:Inter,system-ui,sans-serif;font-size:12px;color:var(--mute)}.psb{padding:0 12px 12px}.pds{padding:0!important}
 .uopts{padding-bottom:4px}.uopts .cg{margin:0 0 8px}.copt.dis{opacity:.45;cursor:not-allowed}
 .vlo{margin:4px 0 0 22px;text-align:left}
+
+:root{--g1:#f0d48a;--g2:#c9a24a;--g3:#9a7428;--g4:#7a5a1a;--gink:#1a1206;--hd1:#17140f;--glow:#23201a;--glyph:'✠'}
+:root[data-skin=purple]{--g1:#e6cbff;--g2:#a874e0;--g3:#7a48b4;--g4:#4f2c7c;--gink:#13061f;--hd1:#1a1224;--glow:#261b33;--glyph:'✧';
+ --gold:light-dark(#5e2f8e,#b385ea);--gold2:light-dark(#7b44b0,#d2adff);--line:light-dark(#b39ad0,#3d3150);--bg:light-dark(#e4dbe9,#0e0c13);--band:#0c0a10}
+:root[data-skin=green]{--g1:#c9ffd6;--g2:#4fd67a;--g3:#2e9a52;--g4:#1d6636;--gink:#03140a;--hd1:#0e1a12;--glow:#14261a;--glyph:'☥';
+ --gold:light-dark(#1f6b37,#5ad884);--gold2:light-dark(#2b8a4a,#9cf5b6);--line:light-dark(#9bbf9f,#2a3d2f);--bg:light-dark(#dde6d9,#0a0f0c);--band:#080c09}
+:root[data-skin=red]{--g1:#ffc4b9;--g2:#dc4a3e;--g3:#a32b22;--g4:#6e1712;--gink:#1a0503;--hd1:#1e0e0d;--glow:#2d1513;--glyph:'✚';
+ --gold:light-dark(#8e1b17,#e2584b);--gold2:light-dark(#b02a20,#ff9a8c);--line:light-dark(#c99a92,#4a2a28);--bg:light-dark(#eadbd6,#110b0b);--red:light-dark(#5e0f0c,#ff6b5e);--band:#0e0808}
+:root[data-skin=blue]{--g1:#c6dcff;--g2:#4f8fe0;--g3:#2f62b0;--g4:#1d4078;--gink:#040d1a;--hd1:#0e1421;--glow:#162033;--glyph:'Ω';
+ --gold:light-dark(#1d4f8e,#5f9ae6);--gold2:light-dark(#2a66b0,#a9caff);--line:light-dark(#9fb2cf,#2d3a52);--bg:light-dark(#d9e0ea,#0a0d13);--band:#080a0f}
+.skins{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:10px;margin-top:10px}
+.skin{display:flex;flex-direction:column;align-items:stretch;gap:6px;padding:10px;text-align:left;border-radius:3px;min-height:0}
+.skin .sw{height:46px;border-radius:2px;border:1px solid #0006;display:flex;align-items:center;justify-content:center;font-size:22px}
+.skin b{font-family:Cinzel,serif;letter-spacing:.06em}.skin small{color:var(--mute);font-size:13px;line-height:1.35}
+.skin[aria-checked=true]{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold)}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 <header><div class="in">
-<div class="brand"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="gg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e3a1"/><stop offset=".5" stop-color="#c9a24a"/><stop offset="1" stop-color="#7a5a1a"/></linearGradient></defs><g fill="none" stroke="url(#gg)" stroke-width="3"><path d="M32 6l4 6 7-2 1 7 7 1-2 7 6 4-6 4 2 7-7 1-1 7-7-2-4 6-4-6-7 2-1-7-7-1 2-7-6-4 6-4-2-7 7-1 1-7 7 2z"/><circle cx="32" cy="32" r="11"/></g><g fill="url(#gg)"><path d="M30.5 14h3v30h-3z"/><path d="M25 22h14v3H25z"/><path d="M32 44l-3 6h6z"/></g></svg><div><h1>Army Tracker</h1>
+<div class="brand"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="gg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--g1)"/><stop offset=".5" style="stop-color:var(--g2)"/><stop offset="1" style="stop-color:var(--g4)"/></linearGradient></defs><g fill="none" stroke="url(#gg)" stroke-width="3"><path d="M32 6l4 6 7-2 1 7 7 1-2 7 6 4-6 4 2 7-7 1-1 7-7-2-4 6-4-6-7 2-1-7-7-1 2-7-6-4 6-4-2-7 7-1 1-7 7 2z"/><circle cx="32" cy="32" r="11"/></g><g fill="url(#gg)"><path d="M30.5 14h3v30h-3z"/><path d="M25 22h14v3H25z"/><path d="M32 44l-3 6h6z"/></g></svg><div><h1>Army Tracker</h1>
 <p>Strategium of the 41st Millennium<span class="sep">✠</span>Armies, lists, collection and wishlist for Warhammer 40,000, 11th edition</p></div></div>
 <nav id="nav">
 <a href="#armies">Armies</a><a href="#builder">List builder</a><a href="#collection">Collection</a><a href="#wishlist">Wishlist</a><a href="#points">Points</a><a href="#settings">Settings</a>
@@ -811,7 +827,7 @@ function confirmIn(elId,text,fn){const el=$(elId);if(!el)return;el.innerHTML=esc
 el.querySelector('[data-yes]').onclick=fn;el.querySelector('[data-no]').onclick=()=>el.textContent=''}
 
 /* ---------- events ---------- */
-document.addEventListener('click',async e=>{const t=e.target.closest('button,a,[data-usel]');if(!t)return;const ds=t.dataset;
+document.addEventListener('click',async e=>{const t=e.target.closest('button,a,[data-usel]');if(!t)return;const ds=t.dataset;if(ds.skinPick){setSkin(ds.skinPick);return}
 if('fac' in ds){S.fac=ds.fac;render(cur());return}
 if(ds.pfac){S.pfac=ds.pfac;vPoints();return}
 if(ds.reprice){const l=S.lists.find(x=>x._id===ds.reprice);const d=repriced(l);if(!d)return;
@@ -939,6 +955,16 @@ st.innerHTML=cfg().token?'':'Read-only on this device. <a href="#settings">Conne
 rerender()}catch(e){st.textContent='Couldn’t load your data: '+(e.message||e)+'. Check Settings.';st.classList.add('warn')}}
 
 /* ---------- settings ---------- */
+const SKINS=[{id:'gold',name:'Imperial Gilt',glyph:'✠',sw:['#f0d48a','#c9a24a','#7a5a1a'],desc:'Gold leaf and black iron of the Imperium. The default.'},
+{id:'purple',name:'Warp Sorcery',glyph:'✧',sw:['#e6cbff','#a874e0','#4f2c7c'],desc:'Amethyst witch-light from beyond the veil of the Immaterium.'},
+{id:'green',name:'Necron Ghostlight',glyph:'☥',sw:['#c9ffd6','#4fd67a','#1d6636'],desc:'Living-metal tombs lit by the sickly glow of gauss fire.'},
+{id:'red',name:'Blood Crusade',glyph:'✚',sw:['#ffc4b9','#dc4a3e','#6e1712'],desc:'Crimson war-plate and the red thirst of the crusading host.'},
+{id:'blue',name:'Astartes Azure',glyph:'Ω',sw:['#c6dcff','#4f8fe0','#1d4078'],desc:'Cobalt ceramite and the cold discipline of the Codex.'}];
+const curSkin=()=>{try{return localStorage.getItem('armyTrackerSkin')||'gold'}catch(e){return 'gold'}};
+function setSkin(k){try{localStorage.setItem('armyTrackerSkin',k)}catch(e){}if(k==='gold')delete document.documentElement.dataset.skin;else document.documentElement.dataset.skin=k;
+document.querySelectorAll('[data-skin-pick]').forEach(b=>b.setAttribute('aria-checked',String(b.dataset.skinPick===k)))}
+function skinBox(){const k=curSkin();return '<div class="card" style="max-width:760px;margin-top:16px"><h3>Appearance</h3><p class="mute" style="margin:6px 0 0">Pick a colour scheme. It’s saved on this device only.</p><div class="skins" role="radiogroup" aria-label="Colour scheme">'+
+SKINS.map(x=>'<button type="button" class="skin" role="radio" data-skin-pick="'+x.id+'" aria-checked="'+(x.id===k)+'"><span class="sw" style="background:linear-gradient(135deg,'+x.sw[0]+','+x.sw[1]+' 50%,'+x.sw[2]+');color:#0009">'+x.glyph+'</span><b>'+esc(x.name)+'</b><small>'+esc(x.desc)+'</small></button>').join('')+'</div></div>'}
 function vSettings(){const c=cfg();
 $('v-settings').innerHTML='<div class="sec"><h2>Settings</h2></div><div class="card" style="max-width:760px">'+
 '<p>Your data is saved as files in your GitHub repo, so every device sees the same armies, lists and wishlist. To make changes on this device, paste a GitHub access token below. It is stored only in this browser.</p>'+
@@ -948,7 +974,7 @@ $('v-settings').innerHTML='<div class="sec"><h2>Settings</h2></div><div class="c
 '<div><label for="s-repo">Repository</label><input id="s-repo" value="'+esc(c.repo)+'"></div>'+
 '<div><label for="s-branch">Branch</label><input id="s-branch" value="'+esc(c.branch)+'"></div>'+
 '<div style="grid-column:1/-1"><label for="s-token">Access token</label><input id="s-token" type="password" autocomplete="off" placeholder="'+(c.token?'Saved on this device (paste a new one to replace)':'github_pat_…')+'"></div>'+
-'<div class="row" style="grid-column:1/-1"><button class="pri" type="submit">Save and connect</button>'+(c.token?'<button type="button" id="s-forget">Forget token on this device</button>':'')+'<span id="s-msg" class="mute"></span></div></form></div>';
+'<div class="row" style="grid-column:1/-1"><button class="pri" type="submit">Save and connect</button>'+(c.token?'<button type="button" id="s-forget">Forget token on this device</button>':'')+'<span id="s-msg" class="mute"></span></div></form></div>'+skinBox();
 $('s-form').addEventListener('submit',async e=>{e.preventDefault();const n={owner:$('s-owner').value.trim(),repo:$('s-repo').value.trim(),branch:$('s-branch').value.trim()||'main',token:$('s-token').value.trim()||cfg().token};
 const m=$('s-msg');m.textContent='Checking…';
 try{if(n.token){const r=await fetch('https://api.github.com/repos/'+encodeURIComponent(n.owner)+'/'+encodeURIComponent(n.repo),{headers:{Authorization:'Bearer '+n.token,Accept:'application/vnd.github+json'}});
