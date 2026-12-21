@@ -281,6 +281,7 @@ footer b{font-style:normal;font-family:Cinzel,serif;color:var(--gold);letter-spa
 .cfx{font-size:12.5px;margin-top:5px}
 .modv{color:var(--ok)!important;font-weight:700}.modk{border-color:var(--ok)!important;color:var(--ok)!important}tr.modrow td{background:color-mix(in srgb,var(--ok) 8%,transparent)}
 .enhab{border-left:3px solid var(--ok);padding-left:8px}.enhab>b{color:var(--ok)}
+.ulink{background:none!important;border:0;padding:0;min-height:0;font-weight:700;font-family:Inter,system-ui,sans-serif!important;text-transform:none!important;letter-spacing:0!important;font-size:15px;color:var(--ink);text-align:left;cursor:pointer;box-shadow:none;border-radius:0}.ulink:hover{color:var(--gold2);text-decoration:underline;border:0}
 .enhcard{cursor:pointer;transition:transform .1s}.enhcard:hover{transform:translateY(-2px);box-shadow:0 0 0 1px var(--gold),0 6px 18px #0006}
 .enhx{padding:12px 0;border-bottom:1px solid var(--line)}.enhx:last-child{border-bottom:0}
 .uatt{font-size:13px;color:var(--gold);margin:2px 0 0 30px;text-align:left;font-style:italic}.uatt.vlo{margin-left:22px}
@@ -516,7 +517,7 @@ total+=now;return {now,note}});
 return {total,rows,miss,updated:(ptsDoc(f)||ptsDoc('Space Marines')||{}).updated}}
 function vPoints(){const facs=FACTIONS.filter(f=>ptsUnits(f).length);
 if(!S.pfac||!facs.includes(S.pfac))S.pfac=facs[0]||'';
-let h='<div class="sec"><h2>Points</h2></div>';
+let h='<div class="sec"><h2>Points</h2><div class="row" style="align-items:center"><button data-pexp>Expand all</button><button data-pcol>Collapse all</button></div></div>';
 if(!facs.length){$('v-points').innerHTML=h+'<div class="empty">No points loaded yet. Ask Claude to update points for a faction.</div>';return}
 const d=ptsDoc(S.pfac)||ptsDoc('Space Marines')||{};const url=safeUrl(d.url);
 h+='<div class="facs" role="group" aria-label="Faction">'+facs.map(f=>'<button data-pfac="'+esc(f)+'" class="'+(S.pfac===f?'on':'')+'">'+esc(f)+'</button>').join('')+'</div>'+
@@ -528,8 +529,8 @@ const E=ptsEnh(S.pfac).filter(e=>!q||nrm(e.name).includes(q)||nrm(e.detachment).
 const det=[...new Set(E.map(e=>e.detachment))].sort();
 let h=U.length?'':'<div class="empty">No units match.</div>';
 h+=[...ROLES,'Other'].map(r=>{const G=U.filter(u=>roleOf(u)===r);if(!G.length)return '';
-return '<details class="army" open><summary><span class="aname">'+esc(r)+'</span><span class="mute">'+G.length+' unit'+(G.length===1?'':'s')+'</span></summary><div class="scroll"><table class="stack"><colgroup><col style="width:40%"><col></colgroup><thead><tr><th>Unit</th><th>Sizes and points</th></tr></thead><tbody>'+
-G.map(u=>'<tr><td><b>'+esc(u.name)+'</b></td><td>'+(u.sizes||[]).map(z=>esc(z[0]+(z[0]===1?' model':' models')+': '+z[1]+' pts')).join(' · ')+'</td></tr>').join('')+'</tbody></table></div></details>'}).join('');
+return '<details class="army" data-prole="'+esc(r)+'"'+((S.pshut||[]).includes(r)?'':' open')+'><summary><span class="aname">'+esc(r)+'</span><span class="mute">'+G.length+' unit'+(G.length===1?'':'s')+'</span></summary><div class="scroll"><table class="stack"><colgroup><col style="width:40%"><col></colgroup><thead><tr><th>Unit</th><th>Sizes and points</th></tr></thead><tbody>'+
+G.map(u=>'<tr><td><button class="ulink" data-pds="'+esc(u.name)+'" title="Show datasheet">'+esc(u.name)+'</button></td><td>'+(u.sizes||[]).map(z=>esc(z[0]+(z[0]===1?' model':' models')+': '+z[1]+' pts')).join(' · ')+'</td></tr>').join('')+'</tbody></table></div></details>'}).join('');
 if(det.length)h+='<h3 style="margin:22px 0 8px">Enhancements</h3><div class="grid">'+det.map(dn=>'<div class="card enhcard" role="button" tabindex="0" data-enhdet="'+esc(dn)+'" title="Show what these enhancements do"><h3 style="font-size:16px">'+esc(dn)+'</h3>'+E.filter(e=>e.detachment===dn).map(e=>'<div class="row" style="justify-content:space-between"><span>'+esc(e.name)+'</span><b>'+esc(e.pts)+'</b></div>').join('')+'</div>').join('')+'</div>';
 $('p-body').innerHTML=h}
 
@@ -552,6 +553,14 @@ u.abilities=[{name:e.name+' (Enhancement)',text:(e.text||'')+(notes.length?'\n\n
 if(e.grantsKeywords)u.keywords=[...(u.keywords||[]),...e.grantsKeywords];return u}
 function enhCard(e){return '<div class="dsab enhx"><div class="row" style="justify-content:space-between;align-items:baseline"><b>'+esc(e.name)+(e.upgrade?' <span class="kw">Upgrade</span>':'')+'</b><b class="gpts">'+esc(e.pts)+' pts</b></div>'+
 (e.for&&e.for.length?'<p class="mute" style="margin:2px 0 6px">'+esc(e.upgrade?'Upgrade for: ':'Can be given to: ')+'<span style="color:var(--ink);font-weight:600">'+esc(enhFor(e))+'</span></p>':'')+'<div>'+fmtTxt(e.text||'No rules text available.')+'</div></div>'}
+async function openUnitDS(f,name){const pu=unitInfo(f,name);
+$('dlgT').innerHTML='<div class="mute">'+esc(f)+(pu&&pu.unit?'':'')+' · Datasheet</div><h2 style="font-size:24px">'+esc(name)+'</h2>';
+$('dlgB').innerHTML='<p class="mute">Loading datasheet…</p>';if(!$('dlg').open)$('dlg').showModal();
+const D=await loadDS(f);const u=dsFind(D,f,name);const sz=(pu&&pu.sizes)||[];
+let top='<div class="lsum" style="margin-bottom:12px">'+(sz.length?'<div class="card"><h3>Points</h3>'+sz.map(z=>'<div>'+esc(z[0]+(z[0]===1?' model':' models'))+': <b>'+esc(z[1])+' pts</b></div>').join('')+'</div>':'')+
+(u&&u.composition&&u.composition.length?'<div class="card"><h3>Unit composition</h3>'+u.composition.map(m=>'<div>'+esc((m.min===m.max?m.min:m.min+'–'+m.max)+' × '+m.name)+'</div>').join('')+'</div>':'')+
+(u&&u.leads&&u.leads.length?'<div class="card"><h3>Can lead</h3>'+u.leads.map(x=>'<div>'+esc(x)+'</div>').join('')+'</div>':'')+'</div>';
+$('dlgB').innerHTML=u?top+dsHTML(u,true):'<p class="mute">No datasheet found for this unit.</p>'}
 function openEnh(f,det){const d=(detsOf(f)||[]).find(x=>x.name===det);const E=d?d.enhancements:[];
 $('dlgT').innerHTML='<div class="mute">'+esc(f)+' · Enhancements</div><h2 style="font-size:24px">'+esc(det)+'</h2>';
 $('dlgB').innerHTML=E.length?E.map(enhCard).join(''):'<p class="mute">No enhancement details for this detachment.</p>';if(!$('dlg').open)$('dlg').showModal()}
@@ -861,6 +870,8 @@ el.querySelector('[data-yes]').onclick=fn;el.querySelector('[data-no]').onclick=
 
 /* ---------- events ---------- */
 document.addEventListener('click',async e=>{const t=e.target.closest('button,a,[data-usel],[data-enhdet]');if(!t)return;const ds=t.dataset;if(ds.enhdet){openEnh(S.pfac,ds.enhdet);return}
+if('pexp' in ds||'pcol' in ds){const op='pexp' in ds;document.querySelectorAll('#v-points details[data-prole]').forEach(d=>d.open=op);S.pshut=op?[]:[...document.querySelectorAll('#v-points details[data-prole]')].map(d=>d.dataset.prole);return}
+if(ds.pds){openUnitDS(S.pfac,ds.pds);return}
 if(ds.skinPick){setSkin(ds.skinPick);return}
 if(ds.urm){if(t.dataset.sure!=='1'){t.dataset.sure='1';t.textContent='Confirm remove';return}t.textContent='Removing…';authSave(A=>{A.users=A.users.filter(x=>x.id!==ds.urm)},'Remove login').then(wireAccount).catch(x=>{t.textContent='Failed: '+(x.message||x)});return}
 if('fac' in ds){S.fac=ds.fac;render(cur());return}
@@ -932,7 +943,7 @@ if(t.id==='b-disp'&&draft){draft.disposition=t.value;return}
 if(t.classList.contains('side-sel')){S.fac=t.value;render(cur());return}
 if(t.id==='pk-fac'){S.pick.fac=t.value;pickList();return}
 });
-document.addEventListener('toggle',e=>{const d=e.target;if(!d.dataset||!d.dataset.psec)return;let a=psecShut().filter(x=>x!==d.dataset.psec);if(!d.open)a.push(d.dataset.psec);localStorage.setItem(PSEC_KEY,JSON.stringify(a))},true);
+document.addEventListener('toggle',e=>{const d=e.target;if(d.dataset&&d.dataset.prole){const r=d.dataset.prole;S.pshut=(S.pshut||[]).filter(x=>x!==r);if(!d.open)S.pshut.push(r);return}if(!d.dataset||!d.dataset.psec)return;let a=psecShut().filter(x=>x!==d.dataset.psec);if(!d.open)a.push(d.dataset.psec);localStorage.setItem(PSEC_KEY,JSON.stringify(a))},true);
 document.addEventListener('input',e=>{const t=e.target;if(t.id==='p-q'){S.pq=t.value;pBody();return}if(t.id==='pk-q'){S.pick.q=t.value;pickList();return}if(!draft||!$('v-builder').contains(t))return;
 if(t.id==='b-rq'){draft.rq=t.value;renderRoster();return}
 if(t.closest('#b-panel .catt')&&t.dataset.att!=null){const u=draft.units[+t.closest('.catt').dataset.ai];u.attach=t.dataset.att;renderUnits();renderPanel(true);return}
