@@ -312,6 +312,7 @@ footer b{font-style:normal;font-family:Cinzel,serif;color:var(--gold);letter-spa
 #lock form{display:grid;gap:12px}#lock .chk{display:flex;align-items:center;gap:8px}#lock button.pri{width:100%}#lock .err{color:var(--red);min-height:1.4em;margin:0;text-align:center}
 .ulist{list-style:none;padding:0;margin:8px 0}.ulist li{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid var(--line)}
 .skin[aria-checked=true]{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold)}
+.shops{font-size:12px;margin-top:2px}.shops a{color:var(--mute)}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -814,8 +815,8 @@ if(P.mode==='w')return addWish(u);ownedForm(u)}
 async function addWish(u){const P=S.pick;const qty=num($('pk-qty').value)||1;const size=(u.sizes&&u.sizes[0])||null;const msg=$('pk-msg');
 if(!S.db){msg.innerHTML='Sign in to save.';return}
 msg.textContent='Adding…';
-try{await S.db.doc('wishlist/'+uid('w')).set({faction:P.fac,name:u.name,qty,size:size?size[0]:null,pts:size?size[1]:null,price:null,retailer:'',url:'',notes:'',bought:false,updatedAt:new Date().toISOString()});
-msg.textContent='Added '+u.name+(qty>1?' ×'+qty:'')+' to your wishlist. Pick another, or close. Add a price and link with Edit.'}catch(e){msg.textContent='Couldn’t add: '+(e.message||e)}}
+try{const m=await egMatch(P.fac,u.name);await S.db.doc('wishlist/'+uid('w')).set({faction:P.fac,name:u.name,qty,size:size?size[0]:null,pts:size?size[1]:null,price:m?m.price:null,rrp:m?(m.rrp??null):null,retailer:m?'Element Games':'',url:m?m.url:'',autoPrice:!!m,notes:'',bought:false,updatedAt:new Date().toISOString()});
+msg.textContent='Added '+u.name+(qty>1?' ×'+qty:'')+' to your wishlist'+(m?' at '+gbp(m.price)+' from Element Games ('+m.name+')':'. No Element Games match, so add a price and link with Edit')+'. Pick another, or close.'}catch(e){msg.textContent='Couldn’t add: '+(e.message||e)}}
 function seg(id,val){return '<div class="seg" role="radiogroup" id="'+id+'"><button type="button" role="radio" data-seg="'+id+'" data-v="1" aria-checked="'+(val?'true':'false')+'">Yes</button><button type="button" role="radio" data-seg="'+id+'" data-v="0" aria-checked="'+(val?'false':'true')+'">No</button></div>'}
 function ownedForm(u){const P=S.pick;const sizes=u.sizes||[];
 $('dlgT').innerHTML='<div class="mute">'+esc(P.fac)+'</div><h2 style="font-size:22px">'+esc(u.name)+'</h2>';
@@ -834,6 +835,32 @@ try{if(same)await S.db.doc('models/'+same._id).set({...strip(same),qty:num(same.
 else await S.db.doc('models/'+uid('m')).set({faction:P.fac,name:u.name,size,qty,pts:z?z[1]:null,built,painted,notes:'',updatedAt:new Date().toISOString()});
 openPicker('m');$('pk-msg').textContent='Added '+qty+' × '+u.name+' ('+sizeTxt(size)+'). Pick another, or close.'}catch(err){m.textContent='Couldn’t save: '+(err.message||err)}})}
 
+/* ---------- wishlist prices (Element Games catalogue, refreshed daily) ---------- */
+let EGP=null;
+async function egCat(){if(!EGP)EGP=ghGet('data/prices/element-games.json').then(d=>d||{factions:{}}).catch(()=>({factions:{}}));return EGP}
+const SM_KIN=['Blood Angels','Dark Angels','Space Wolves','Black Templars','Deathwatch'];
+const P_STOP=new Set(['the','of','and','a','an','in','on','squad','unit','set','box','warhammer','40k','40000']);
+const P_JUNK=/\b(codex|combat patrol|battleforce|kill ?team|necromunda|bundle|terrain|paints?|transfers?|dice|cards?|datasheet|bits|upgrade|starter|introductory|army set|horus heresy|legiones|basing|bases|skulls|crystals|novel|hb|pb)\b/i;
+function pToks(s){return String(s).toLowerCase().replace(/[’'`]/g,'').replace(/\(.*?\)/g,' ').split(/[^a-z0-9]+/).filter(w=>w&&!P_STOP.has(w)).map(w=>w.length>3&&/s$/.test(w)&&!/ss$/.test(w)?w.slice(0,-1):w)}
+const P_VAR=['bike','jump','terminator','gravis','phobos','mounted','chariot','jetbike','steed','dreadnought','servo','ballistus','carnifex'];
+const P_ALIAS=[[/^knight (paladin|errant|warden|gallant|crusader|preceptor)$/i,'Knight Questoris'],[/^knight (castellan|valiant)$/i,'Knight Dominus'],[/^armiger (helverin|warglaive)$/i,'Knight Armigers'],[/^canis rex$/i,'Canis Rex'],[/^war dog (karnivore|stalker|brigand|executioner|huntsman)$/i,'Wardogs'],[/^knight (despoiler|rampager|tyrant)$/i,'Chaos Knight Ruinator']];
+function pParts(n){const m=String(n).match(/^([^:]*:)?(.*)$/);const pre=m[1]||'';return m[2].split(/\s+\/\s+/).map(x=>pre+' '+x)}
+async function egMatch(fac,name){const C=await egCat();const F=C.factions||{};const mine=(F[fac]||[]).map(it=>({it,own:true}));const kin=SM_KIN.includes(fac)?(F["Space Marines"]||[]).map(it=>({it,own:false})):[];
+const facT=new Set(pToks(fac));let base=String(name).split(/\s+with\s+|\s+[–-]\s+/i)[0].trim();for(const [re,q] of P_ALIAS)if(re.test(base)){base=q;break}
+const ut=[...new Set(pToks(base))];if(!ut.length)return null;let best=null,bs=0;
+for(const {it,own} of mine.concat(kin)){const junk=P_JUNK.test(it.name)&&!P_JUNK.test(name);
+const pre=(it.name.match(/^([^:]+):/)||[])[1];const ex=own&&(!pre||pToks(pre).some(t=>facT.has(t)));
+for(const part of pParts(it.name)){const pt=new Set(pToks(part));const hit=ut.filter(t=>pt.has(t)||(ex&&facT.has(t))).length;const rec=hit/ut.length;if(rec<(ut.length===1?1:.67))continue;
+if(P_VAR.some(v=>pt.has(v)&&!ut.includes(v)))continue;const extra=[...pt].filter(t=>!ut.includes(t)&&!facT.has(t)).length;let sc=rec*10-extra*.5+(it.stock===false?-.5:0)+(own?.3:0)-(junk?6:0);
+if(sc>bs){bs=sc;best=it}}}return bs>3?best:null}
+async function egByUrl(url){if(!url)return null;const C=await egCat();for(const l of Object.values(C.factions||{})){const it=l.find(x=>x.url===url);if(it)return it}return null}
+const shopSearch=n=>{const q=encodeURIComponent(String(n).replace(/\s+with\s+.*/i,''));return '<div class="mute shops">Search: <a href="https://elementgames.co.uk/search?q='+q+'" target="_blank" rel="noopener">Element</a> · <a href="https://www.waylandgames.co.uk/catalogsearch/result/?q='+q+'" target="_blank" rel="noopener">Wayland</a> · <a href="https://www.warhammer.com/en-GB/plp?search='+q+'" target="_blank" rel="noopener">GW</a></div>'};
+let priceSyncing=false;
+async function syncPrices(){if(priceSyncing||!S.db)return;priceSyncing=true;try{const ch=[];
+for(const w of S.wishlist){if(w.bought)continue;
+if(w.autoPrice&&w.url){const it=await egByUrl(w.url);if(it&&(it.price!==w.price||(it.rrp??null)!==(w.rrp??null)))ch.push({id:w._id,price:it.price,rrp:it.rrp??null})}
+else if(w.autoPrice!==false&&w.price==null&&!w.url){const it=await egMatch(w.faction,w.name);if(it)ch.push({id:w._id,price:it.price,rrp:it.rrp??null,url:it.url,retailer:'Element Games',autoPrice:true})}}
+if(ch.length)await mutate('wishlist',a=>{for(const c of ch){const w=a.find(x=>x._id===c.id);if(w){const {id,...rest}=c;Object.assign(w,rest)}}})}catch(e){}priceSyncing=false}
 /* ---------- wishlist ---------- */
 function vWish(){
 const W=S.wishlist.filter(w=>!S.fac||w.faction===S.fac).sort((a,b)=>(a.bought?1:0)-(b.bought?1:0)||String(a.faction).localeCompare(b.faction)||String(a.name).localeCompare(b.name));
@@ -842,11 +869,11 @@ let h='<div class="sec"><h2>Wishlist</h2><button class="pri" id="w-new">Add kit<
 '<div class="hero"><div class="card"><div class="mute">Still to buy</div><div class="big">'+open.length+'</div></div><div class="card"><div class="mute">Total cost</div><div class="big">'+gbp(tot||0)+'</div></div></div>';
 if(!W.length)h+='<div class="empty">No kits yet. Add them here, or send a list’s shopping list to your wishlist.</div>';
 else h+='<div class="scroll"><table class="stack"><thead><tr><th>Kit</th><th>Faction</th><th class="c">Qty</th><th class="c">Price</th><th>Where</th><th class="c">Bought</th><th class="c"></th></tr></thead><tbody>'+
-W.map(w=>{const u=safeUrl(w.url);return '<tr style="'+(w.bought?'opacity:.55':'')+'"><td><b>'+esc(w.name)+'</b>'+(w.notes?'<div class="mute">'+esc(w.notes)+'</div>':'')+'</td><td>'+esc(w.faction)+'</td><td class="c">'+esc(w.qty||1)+(w.size?'<div class="mute">'+esc(sizeTxt(num(w.size)))+'</div>':'')+'</td><td class="c">'+gbp(w.price)+'</td>'+
-'<td>'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(w.retailer||hostOf(u))+'</a>':esc(w.retailer||''))+'</td>'+
+W.map(w=>{const u=safeUrl(w.url);return '<tr style="'+(w.bought?'opacity:.55':'')+'"><td><b>'+esc(w.name)+'</b>'+(w.notes?'<div class="mute">'+esc(w.notes)+'</div>':'')+'</td><td>'+esc(w.faction)+'</td><td class="c">'+esc(w.qty||1)+(w.size?'<div class="mute">'+esc(sizeTxt(num(w.size)))+'</div>':'')+'</td><td class="c">'+gbp(w.price)+(w.rrp&&w.price!=null&&w.rrp>w.price?'<div class="mute">RRP '+gbp(w.rrp)+'</div>':'')+'</td>'+
+'<td>'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(w.retailer||hostOf(u))+'</a>':esc(w.retailer||''))+(w.autoPrice&&u?' <span class="kw" title="Price updates daily from Element Games">Auto</span>':'')+shopSearch(w.name)+'</td>'+
 '<td class="c"><label class="chk"><input type="checkbox" data-wb="'+esc(w._id)+'"'+(w.bought?' checked':'')+'> <span>'+(w.bought?'Yes':'No')+'</span></label></td>'+
 '<td class="c"><button class="ghost" data-wedit="'+esc(w._id)+'">Edit</button></td></tr>'}).join('')+'</tbody></table></div>';
-h+='</div></div>';$('v-wishlist').innerHTML=h}
+h+='</div></div>';$('v-wishlist').innerHTML=h;syncPrices()}
 const hostOf=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return 'Link'}};
 function wishForm(w){w=w||{faction:S.fac||FACTIONS[0],qty:1,retailer:'Element Games'};
 $('dlgT').innerHTML='<h2 style="font-size:22px">'+(w._id?'Edit kit':'Add kit')+'</h2>';
@@ -857,11 +884,15 @@ $('dlgB').innerHTML='<form id="w-form" class="grid" style="grid-template-columns
 '<div><label for="w-price">Price each (£)</label><input id="w-price" type="number" step="0.01" value="'+esc(w.price??'')+'"></div>'+
 '<div><label for="w-ret">Shop</label><input id="w-ret" value="'+esc(w.retailer||'')+'"></div>'+
 '<div><label for="w-url">Link (https://…)</label><input id="w-url" type="url" value="'+esc(w.url||'')+'"></div>'+
+'<div style="grid-column:1/-1" class="row"><label class="chk"><input type="checkbox" id="w-auto"'+(w.autoPrice||(!w._id&&w.autoPrice!==false)?' checked':'')+'> Keep the price updated from Element Games</label><button type="button" class="ghost" id="w-find">Find on Element Games</button><span class="mute" id="w-fm"></span></div>'+
 '<div style="grid-column:1/-1"><label for="w-notes">Notes</label><input id="w-notes" value="'+esc(w.notes||'')+'"></div>'+
 '<div class="row" style="grid-column:1/-1"><button class="pri" type="submit">Save</button>'+(w._id?'<button type="button" data-wtoc="'+esc(w._id)+'">Bought: move to collection</button><button type="button" class="danger" data-wdel="'+esc(w._id)+'">Delete</button>':'')+'<span id="w-msg" class="mute"></span></div></form>';
 $('w-form').addEventListener('submit',async e=>{e.preventDefault();const id=w._id||uid('w');
-const doc={...strip(w),faction:$('w-fac').value,name:$('w-name').value.trim(),qty:num($('w-qty').value)||1,price:$('w-price').value===''?null:num($('w-price').value),retailer:$('w-ret').value,url:$('w-url').value.trim(),notes:$('w-notes').value,bought:!!w.bought,updatedAt:new Date().toISOString()};
-if(!doc.name)return;try{await S.db.doc('wishlist/'+id).set(doc);$('dlg').close()}catch(err){$('w-msg').textContent='Couldn’t save.'}});
+const doc={...strip(w),faction:$('w-fac').value,name:$('w-name').value.trim(),qty:num($('w-qty').value)||1,price:$('w-price').value===''?null:num($('w-price').value),retailer:$('w-ret').value,url:$('w-url').value.trim(),autoPrice:$('w-auto').checked,rrp:w.url===$('w-url').value.trim()?(w.rrp??null):null,notes:$('w-notes').value,bought:!!w.bought,updatedAt:new Date().toISOString()};
+if(!doc.name)return;if(doc.autoPrice){const it=await egByUrl(doc.url);if(it){doc.price=it.price;doc.rrp=it.rrp??null}else if(!doc.url){const m=await egMatch(doc.faction,doc.name);if(m)Object.assign(doc,{price:m.price,rrp:m.rrp??null,url:m.url,retailer:'Element Games'})}}
+try{await S.db.doc('wishlist/'+id).set(doc);$('dlg').close()}catch(err){$('w-msg').textContent='Couldn’t save.'}});
+$('w-find').addEventListener('click',async()=>{const fm=$('w-fm');fm.textContent='Looking…';const m=await egMatch($('w-fac').value,$('w-name').value);
+if(!m){fm.textContent='No match found. Try the shop search links on the wishlist.';return}$('w-price').value=m.price;$('w-url').value=m.url;$('w-ret').value='Element Games';$('w-auto').checked=true;fm.textContent='Found: '+m.name+' at '+gbp(m.price)+(m.rrp?' (RRP '+gbp(m.rrp)+')':'')+'.'});
 if(!$('dlg').open)$('dlg').showModal()}
 
 /* ---------- confirm inside dialog ---------- */
