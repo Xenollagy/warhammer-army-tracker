@@ -438,7 +438,7 @@ function kwBase(k){let x=String(k).trim();if(/^anti-/i.test(x))return 'Anti';x=x
 function rulesFor(u){if(!S.rules||S.rules.pending)return null;const R=S.rules.rules||[];const want=new Set();(u.weapons||[]).forEach(w=>(w.keywords||[]).forEach(k=>want.add(kwBase(k).toLowerCase())));
 return R.filter(r=>want.has(String(r.key||r.name).toLowerCase()))}
 function psec(id,title,body,cnt){if(!body)return '';const shut=psecShut().includes(id);return '<details class="psec" data-psec="'+id+'"'+(shut?'':' open')+'><summary><span>'+esc(title)+'</span>'+(cnt!=null?'<span class="cnt">'+cnt+'</span>':'')+'</summary><div class="psb">'+body+'</div></details>'}
-function dsHTML(u,panel){if(!u)return '<p class="mute">No datasheet found for this unit.</p>';if(panel)return dsPanel(u);
+function dsHTML(u,panel,extra){if(!u)return '<p class="mute">No datasheet found for this unit.</p>';if(panel)return dsPanel(u,extra);
 const st=u.statlines||[];const cols=['M','T','Sv','W','Ld','OC'];const hasInv=st.some(x=>x.inv||x.InSv);
 let h='<div class="dsbody"><div class="dsgrid"><div><h4>Profile</h4><table class="dstab"><thead><tr><th>Model</th>'+cols.map(c=>'<th class="c">'+c+'</th>').join('')+'<th class="c">Base</th></tr></thead><tbody>'+
 st.map(x=>'<tr><td>'+esc(x.label||u.name)+'</td>'+cols.map(c=>'<td class="c'+(x._mod&&x._mod[c]?' modv':'')+'">'+esc(x[c]||'')+'</td>').join('')+'<td class="c">'+esc(x.base||'')+'</td></tr>').join('')+'</tbody></table>';
@@ -451,7 +451,7 @@ h+=wt('ranged','Ranged weapons','BS')+wt('melee','Melee weapons','WS');
 if(u.abilities&&u.abilities.length)h+='<h4>Abilities</h4>'+u.abilities.map(a=>'<div class="dsab'+(a._enh?' enhab':'')+'"><b>'+esc(a.name)+'</b><div>'+fmtTxt(a.text)+'</div></div>').join('');
 if(u.wargear&&u.wargear.length)h+='<h4>Wargear options</h4><ul class="dsgear">'+u.wargear.map(g=>'<li><b>'+esc(g.model)+'</b> – '+esc(g.group)+(g.max>1?' (up to '+g.max+')':'')+': '+g.options.map(esc).join(', ')+'</li>').join('')+'</ul>';
 h+='<p class="dskw"><b>Keywords:</b> '+(u.keywords||[]).map(k=>'<span class="kw">'+esc(k)+'</span>').join(' ')+((u.factionKeywords||[]).length?' <b style="margin-left:8px">Faction:</b> '+u.factionKeywords.map(k=>'<span class="kw">'+esc(k)+'</span>').join(' '):'')+'</p></div>';return h}
-function dsPanel(u){const st=u.statlines||[];const cols=['M','T','Sv','W','Ld','OC'];
+function dsPanel(u,extra){const st=u.statlines||[];const cols=['M','T','Sv','W','Ld','OC'];
 let prof='<table class="dstab"><thead><tr><th>Model</th>'+cols.map(c=>'<th class="c">'+c+'</th>').join('')+'</tr></thead><tbody>'+st.map(x=>'<tr><td>'+esc(x.label||u.name)+'</td>'+cols.map(c=>'<td class="c'+(x._mod&&x._mod[c]?' modv':'')+'">'+esc(x[c]||'')+'</td>').join('')+'</tr>').join('')+'</tbody></table>'+(st[0]&&st[0].base?'<p class="mute dscomp">Base: '+esc(st[0].base)+'</p>':'');
 const wt=(kind,lab,sk)=>{const W=(u.weapons||[]).filter(w=>w.kind===kind);if(!W.length)return '';return '<h4>'+lab+'</h4><table class="dstab"><thead><tr><th>Weapon</th><th class="c">Range</th><th class="c">A</th><th class="c">'+sk+'</th><th class="c">S</th><th class="c">AP</th><th class="c">D</th><th>Keywords</th></tr></thead><tbody>'+
 W.map(w=>{const M=w._mod||{},cl=k=>'c'+(M[k]?' modv':'');return '<tr'+(w._new?' class="modrow"':'')+'><td'+(w._new?' class="modv"':'')+'>'+esc(w.name)+'</td><td class="c">'+esc(w.range||'')+'</td><td class="'+cl('a')+'">'+esc(w.a||'')+'</td><td class="'+cl('skill')+'">'+esc(w.skill||'')+'</td><td class="'+cl('s')+'">'+esc(w.s||'')+'</td><td class="'+cl('ap')+'">'+esc(w.ap||'')+'</td><td class="'+cl('d')+'">'+esc(w.d||'')+'</td><td>'+(w.keywords||[]).map(k=>'<span class="kw'+((w._kw||[]).includes(k)?' modk':'')+'">'+esc(k)+'</span>').join(' ')+'</td></tr>'}).join('')+'</tbody></table>'};
@@ -460,7 +460,7 @@ prof+='<p class="dskw"><b>Keywords:</b> '+(u.keywords||[]).map(k=>'<span class="
 const ab=(u.abilities||[]).map(a=>'<div class="dsab'+(a._enh?' enhab':'')+'"><b>'+esc(a.name)+'</b><div>'+fmtTxt(a.text)+'</div></div>').join('');
 const rl=rulesFor(u);const rules=rl==null?'<p class="mute">Rules text is loading.</p>':(rl.length?rl.map(r=>'<div class="dsab"><b>'+esc(r.name)+'</b>'+(r.ref?' <span class="mute">'+esc(r.ref)+'</span>':'')+'<div>'+fmtTxt(r.text)+'</div></div>').join(''):'');
 const gear=(u.wargear&&u.wargear.length)?'<ul class="dsgear">'+u.wargear.map(g=>'<li><b>'+esc(g.model)+'</b> – '+esc(g.group)+(g.max>1?' (up to '+g.max+')':'')+': '+g.options.map(esc).join(', ')+'</li>').join('')+'</ul>':'';
-return '<div class="dsbody pds">'+psec('profile','Profile',prof)+psec('abilities','Abilities',ab,(u.abilities||[]).length)+psec('rules','Rules',rules,rl&&rl.length)+psec('wargear','Wargear options',gear,(u.wargear||[]).length)+'</div>'}
+return '<div class="dsbody pds">'+psec('profile','Profile',prof)+psec('abilities','Abilities',ab,(u.abilities||[]).length)+(extra||'')+psec('rules','Rules',rules,rl&&rl.length)+psec('wargear','Wargear options',gear,(u.wargear||[]).length)+'</div>'}
 async function toggleDS(i,force){const l=S.curList;if(!l)return;const tr=document.querySelector('#dlgB tr[data-dsrow="'+i+'"]');if(!tr)return;const btn=tr.querySelector('.dsbtn');const nx=tr.nextElementSibling;const open=nx&&nx.classList.contains('dsx');
 if(open&&force!==true){nx.remove();btn.setAttribute('aria-expanded','false');return}if(open)return;
 const D=await loadDS(l.faction);const u=(l.units||[])[i];const x=document.createElement('tr');x.className='dsx';x.innerHTML='<td colspan="'+tr.children.length+'">'+dsHTML(applyEnh(dsFind(D,l.faction,u.name),u.enh?enhInfo(l.faction,u.enh):null))+'</td>';tr.after(x);btn.setAttribute('aria-expanded','true')}
@@ -559,8 +559,8 @@ $('dlgT').innerHTML='<div class="mute">'+esc(f)+(pu&&pu.unit?'':'')+' · Datashe
 $('dlgB').innerHTML='<p class="mute">Loading datasheet…</p>';if(!$('dlg').open)$('dlg').showModal();
 const D=await loadDS(f);const u=dsFind(D,f,name);const sz=(pu&&pu.sizes)||[];
 const compH=u&&u.composition&&u.composition.length?u.composition.map(m=>'<div>'+esc((m.min===m.max?m.min:m.min+'–'+m.max)+' × '+m.name)+'</div>').join(''):'';
-let top='<div class="dsbody pds">'+psec('points','Points and composition','<div class="pcgrid"><div><h4 style="margin-top:0">Points</h4>'+(sz.length?sz.map(z=>'<div>'+esc(z[0]+(z[0]===1?' model':' models'))+': <b>'+esc(z[1])+' pts</b></div>').join(''):'<span class="mute">No points data.</span>')+'</div>'+(compH?'<div><h4 style="margin-top:0">Unit composition</h4>'+compH+'</div>':'')+'</div>')+'</div>';
-$('dlgB').innerHTML=u?top+dsHTML(u,true):'<p class="mute">No datasheet found for this unit.</p>'}
+let top=psec('points','Points and composition','<div class="pcgrid"><div><h4 style="margin-top:0">Points</h4>'+(sz.length?sz.map(z=>'<div>'+esc(z[0]+(z[0]===1?' model':' models'))+': <b>'+esc(z[1])+' pts</b></div>').join(''):'<span class="mute">No points data.</span>')+'</div>'+(compH?'<div><h4 style="margin-top:0">Unit composition</h4>'+compH+'</div>':'')+'</div>');
+$('dlgB').innerHTML=u?dsHTML(u,true,top):'<p class="mute">No datasheet found for this unit.</p>'}
 function openEnh(f,det){const d=(detsOf(f)||[]).find(x=>x.name===det);const E=d?d.enhancements:[];
 $('dlgT').innerHTML='<div class="mute">'+esc(f)+' · Enhancements</div><h2 style="font-size:24px">'+esc(det)+'</h2>';
 $('dlgB').innerHTML=E.length?E.map(enhCard).join(''):'<p class="mute">No enhancement details for this detachment.</p>';if(!$('dlg').open)$('dlg').showModal()}
