@@ -518,12 +518,12 @@ total+=now;return {now,note}});
 return {total,rows,miss,updated:(ptsDoc(f)||ptsDoc('Space Marines')||{}).updated}}
 function vPoints(){const facs=FACTIONS.filter(f=>ptsUnits(f).length);
 if(!S.pfac||!facs.includes(S.pfac))S.pfac=facs[0]||'';
-let h='<div class="sec"><h2>Points</h2><div class="row" style="align-items:center"><button data-pexp>Expand all</button><button data-pcol>Collapse all</button></div></div>';
+let h='<div class="sec"><h2>Points</h2></div>';
 if(!facs.length){$('v-points').innerHTML=h+'<div class="empty">No points loaded yet. Ask Claude to update points for a faction.</div>';return}
 const d=ptsDoc(S.pfac)||ptsDoc('Space Marines')||{};const url=safeUrl(d.url);
 h+='<div class="facs" role="group" aria-label="Faction">'+facs.map(f=>'<button data-pfac="'+esc(f)+'" class="'+(S.pfac===f?'on':'')+'">'+esc(f)+'</button>').join('')+'</div>'+
 '<p class="mute">Points updated '+esc(d.updated||'?')+' · source: '+(url?'<a href="'+esc(url)+'" target="_blank" rel="noopener">'+esc(d.source||'link')+'</a>':esc(d.source||''))+(SM_BASED.includes(S.pfac)?' · includes generic Space Marines units':'')+'</p>'+
-'<div style="max-width:420px;margin-bottom:12px"><label for="p-q">Search units</label><input id="p-q" type="search" value="'+esc(S.pq||'')+'" placeholder="e.g. Intercessor"></div><div id="p-body"></div>';
+'<div class="row" style="align-items:flex-end;justify-content:space-between;margin-bottom:12px"><div style="flex:1 1 280px;max-width:420px"><label for="p-q">Search units</label><input id="p-q" type="search" value="'+esc(S.pq||'')+'" placeholder="e.g. Intercessor"></div><div class="row"><button data-pexp>Expand all</button><button data-pcol>Collapse all</button></div></div><div id="p-body"></div>';
 $('v-points').innerHTML=h;pBody()}
 function pBody(){const q=nrm(S.pq||'');const U=ptsUnits(S.pfac).filter(u=>!q||nrm(u.name).includes(q)).sort((a,b)=>a.name.localeCompare(b.name));
 const E=ptsEnh(S.pfac).filter(e=>!q||nrm(e.name).includes(q)||nrm(e.detachment).includes(q));
@@ -1036,7 +1036,7 @@ catch(e){if(!e.conflict||attempt===2)throw e}}});return Q[col]}
 const DB={doc(path){const [col,id]=path.split('/');return {
 set:o=>mutate(col,a=>{const c={...o,_id:id};const i=a.findIndex(x=>x._id===id);if(i>=0)a[i]=c;else a.push(c)}),
 delete:()=>mutate(col,a=>{const i=a.findIndex(x=>x._id===id);if(i>=0)a.splice(i,1)})}}};
-async function loadAll(){const st=$('status');st.textContent='Loading…';st.classList.remove('warn');
+async function loadAll(){const st=$('status');if(!S.points||!S.points.length)st.textContent='Loading…';st.classList.remove('warn');
 try{const res=await Promise.all(COLS.map(c=>fbGet(c)));COLS.forEach((c,i)=>S[c]=fromFile(res[i]));S.empty=res.every(x=>x===null);
 const idx=await ghGet('data/points/index.json');const slugs=Array.isArray(idx)?idx:[];
 S.points=(await Promise.all(slugs.map(s=>{const sl=String(s).replace(/[^a-z0-9-]/g,'');return ghGet('data/points/'+sl+'.json').then(d=>(d&&(d._slug=sl),d)).catch(()=>null)}))).filter(Boolean);
