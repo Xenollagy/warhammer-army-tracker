@@ -5,7 +5,7 @@ import { writeFileSync, readFileSync, mkdirSync, existsSync } from 'node:fs';
 const BASE = 'https://elementgames.co.uk/';
 const UA = 'Mozilla/5.0 (compatible; army-tracker-prices/1.0; personal wishlist, once a day)';
 const FACTIONS = {
-  'Adeptus Custodes': ['adeptus-custodes', 'custodes'], 'Adeptus Mechanicus': ['adeptus-mechanicus'], 'Adepta Sororitas': ['sisters-of-battle', 'adepta-sororitas'],
+  'Adeptus Custodes': ['adeptus-custodes', 'custodes'], 'Adeptus Mechanicus': ['adeptus-mechanicus'], 'Adeptus Sororitas': ['sisters-of-battle', 'adepta-sororitas'],
   'Aeldari': ['eldar', 'aeldari'], 'Astra Militarum': ['imperial-guard', 'astra-militarum'], 'Black Templars': ['black-templars-5069', 'black-templars'],
   'Blood Angels': ['blood-angels'], 'Chaos Daemons': ['chaos-daemons'], 'Chaos Knights': ['chaos-knights'], 'Chaos Space Marines': ['chaos-space-marines'],
   'Dark Angels': ['dark-angels'], 'Death Guard': ['death-guard'], 'Deathwatch': ['deathwatch'], 'Drukhari': ['dark-eldar', 'drukhari'],
@@ -37,7 +37,8 @@ function parse(html) {
 }
 const cats = await get(BASE + 'sitemap/categories.xml');
 const known = new Set(cats ? [...cats.matchAll(/games-workshop\/warhammer-40k\/([^<\/]+)<\/loc>/g)].map(m => m[1]) : []);
-console.log('40K categories in sitemap:', known.size);
+console.log('40K categories in sitemap:', known.size, [...known].join(' '));
+if (process.env.PROBE) { for (const u of ['games-workshop/warhammer-40k', 'games-workshop/warhammer-40k?page=2']) { const h = await get(BASE + u); console.log('ROOT', u, h ? parse(h).map(x => x.name).join(' | ') : 'none'); await sleep(3000); } }
 const result = { updated: new Date().toISOString().slice(0, 10), source: 'Element Games (elementgames.co.uk) faction pages', factions: {} };
 const prev = existsSync('data/prices/element-games.json') ? JSON.parse(readFileSync('data/prices/element-games.json', 'utf8')) : null;
 for (const [fac, slugs] of Object.entries(FACTIONS)) {
