@@ -934,7 +934,7 @@ async function ghGet(path){const c=cfg();
 if(c.token){const r=await fetch('https://api.github.com/repos/'+encodeURIComponent(c.owner)+'/'+encodeURIComponent(c.repo)+'/contents/'+path+'?ref='+encodeURIComponent(c.branch),{headers:{Authorization:'Bearer '+c.token,Accept:'application/vnd.github+json'},cache:'no-store'});
 if(r.status===404)return null;if(!r.ok)throw new Error('GitHub said '+r.status);const j=await r.json();SHA[path]=j.sha;const o=JSON.parse(b64d(j.content));return o&&o.enc?decJSON(o):o}
 const r=await fetch(path+'?t='+Date.now(),{cache:'no-store'});if(r.status===404)return null;if(!r.ok)throw new Error('HTTP '+r.status);const o=await r.json();return o&&o.enc?decJSON(o):o}
-async function ghPut(path,data,msg){const c=cfg();if(!c.token)throw new Error('Connect GitHub in Settings to save changes.');if(PRIVATE.includes(path)){if(!S.key)throw new Error('Sign in first.');data=await encJSON(data)}
+async function ghPut(path,data,msg){const c=cfg();if(!c.token)throw new Error('Connect GitHub in Settings to save changes.');if(PRIVATE.includes(path)){if(!S.key)throw new Error('Sign in first.');data=await encJSON(data);msg='Update '+path.replace(/^data\/|\.json$/g,'')}
 const body={message:msg,content:b64e(JSON.stringify(data,null,1)+'\n'),branch:c.branch};if(SHA[path])body.sha=SHA[path];
 const r=await fetch('https://api.github.com/repos/'+encodeURIComponent(c.owner)+'/'+encodeURIComponent(c.repo)+'/contents/'+path,{method:'PUT',headers:{Authorization:'Bearer '+c.token,Accept:'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify(body)});
 if(r.status===409||r.status===422){const e=new Error('conflict');e.conflict=true;throw e}
