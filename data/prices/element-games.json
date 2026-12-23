@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "source": "Element Games (elementgames.co.uk) faction pages",
  "factions": {
   "Adeptus Custodes": [
@@ -390,13 +390,6 @@
     "price": 35.25,
     "rrp": 41.5,
     "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/sisters-of-battle/adepta-sororitas-morvenn-vahl-abbess-sanctorum",
-    "stock": true
-   },
-   {
-    "name": "Adepta Sororitas: Palatine",
-    "price": 22.11,
-    "rrp": 26,
-    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/sisters-of-battle/adepta-sororitas-palatine",
     "stock": true
    },
    {
@@ -1309,13 +1302,6 @@
     "price": 34.87,
     "rrp": 41,
     "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/eldar/daughters-of-khaine-melusai",
-    "stock": true
-   },
-   {
-    "name": "Daughters Of Khaine: Krethusa's Cronehost",
-    "price": 57.38,
-    "rrp": 67.5,
-    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/eldar/daughters-of-khaine-krethusas-cronehost",
     "stock": true
    },
    {
@@ -16374,13 +16360,6 @@
     "stock": true
    },
    {
-    "name": "Codex Supplement: Space Wolves 10th Ed (Eng)",
-    "price": 18.69,
-    "rrp": 22,
-    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/space-wolves/codex-supplement-space-wolves-10th-ed-eng-",
-    "stock": true
-   },
-   {
     "name": "Combat Patrol: Space Wolves",
     "price": 92.65,
     "rrp": 109,
@@ -16780,13 +16759,6 @@
     "stock": true
    },
    {
-    "name": "Space Marines: Lieutenant",
-    "price": 22.09,
-    "rrp": 26,
-    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/space-wolves/space-marines-lieutenant5",
-    "stock": true
-   },
-   {
     "name": "Space Marines: Lieutenant With Storm Shield",
     "price": 26,
     "rrp": null,
@@ -16871,13 +16843,6 @@
     "stock": true
    },
    {
-    "name": "Space Marines: Primaris Intercessors",
-    "price": 34.01,
-    "rrp": 40,
-    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/space-wolves/space-marines-primaris-intercessors",
-    "stock": true
-   },
-   {
     "name": "Space Marines: Primaris Invader ATV",
     "price": 28.46,
     "rrp": 33.5,
@@ -16952,13 +16917,6 @@
     "price": 35.29,
     "rrp": 41.5,
     "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/space-wolves/space-marine-venerable-dreadnought-",
-    "stock": true
-   },
-   {
-    "name": "Space Wolves Battleforce: Champions Of Fenris",
-    "price": 136,
-    "rrp": 160,
-    "url": "https://elementgames.co.uk/games-workshop/warhammer-40k/space-wolves/space-wolves-battleforce-champions-of-fenris",
     "stock": true
    },
    {
