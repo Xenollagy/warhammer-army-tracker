@@ -389,10 +389,10 @@ const owned=S.models.reduce((a,m)=>a+num(m.qty||1),0);
 const wcost=S.wishlist.filter(w=>!w.bought).reduce((a,w)=>a+num(w.price)*num(w.qty||1),0);
 let h='<div class="hero">'+
 [['Armies',fs.length],['Saved lists',S.lists.length],['Units owned',owned]].map(([k,v])=>'<div class="card"><div class="mute">'+k+'</div><div class="big">'+esc(v)+'</div></div>').join('')+'</div>';
-h+='<div class="sec"><h2>Your armies</h2><div class="row" style="align-items:center"><button data-expall>Expand all</button><button data-colall>Collapse all</button><button data-repall>Update points</button><button class="pri" data-newlist="'+esc(S.fac||'')+'">New list</button></div></div><div id="repMsg" class="mute" style="margin:-6px 0 12px;text-align:right"></div>';
+h+='<div class="sec"><h2>Your armies</h2><div class="row" style="align-items:center"><button data-expall>Expand all</button><button data-colall>Collapse all</button><button data-repall>Update points</button><button data-implist>Import list</button><button class="pri" data-newlist="'+esc(S.fac||'')+'">New list</button></div></div><div id="repMsg" class="mute" style="margin:-6px 0 12px;text-align:right"></div>';
 h+='<div class="withside">'+sideFilter(S.lists)+'<div class="sidemain">';
 const AF=[...new Set(S.lists.map(l=>l.faction).filter(Boolean))].filter(f=>!S.fac||f===S.fac).sort((a,b)=>a.localeCompare(b));
-if(!AF.length)h+='<div class="empty">'+(S.fac?'No '+esc(S.fac)+' lists yet. ':'No lists yet. ')+'Use New list to start one, and lists Claude makes for you will appear here too.</div>';
+if(!AF.length)h+='<div class="empty">'+(S.fac?'No '+esc(S.fac)+' lists yet. ':'No lists yet. ')+'Use New list to start one, or Import list to load a list file Claude made for you.</div>';
 const shut=armyShut();
 h+=AF.map(f=>{const L=listsOf(f).slice().sort((a,b)=>String(a.name).localeCompare(String(b.name)));
 return '<details class="army" data-army="'+esc(f)+'"'+(shut.includes(f)?'':' open')+'><summary><span class="aname">'+esc(f)+'</span><span class="mute">'+L.length+' list'+(L.length===1?'':'s')+'</span></summary>'+
@@ -431,6 +431,7 @@ $('dlgB').innerHTML=h;if(!$('dlg').open)$('dlg').showModal();S.curList=l;loadDS(
 async function loadDS(f){S.ds=S.ds||{};if(!S.rules){S.rules={rules:[],pending:true};ghGet('data/rules.json').then(r=>{S.rules=r||{rules:[]};if(draft&&$('b-panel'))renderPanel(true)}).catch(()=>{S.rules={rules:[]}})}if(S.ds[f])return S.ds[f];const get=async fa=>{const d=ptsDoc(fa);if(!d||!d._slug)return null;try{return await ghGet('data/datasheets/'+d._slug+'.json')}catch(e){return null}};
 let D=await get(f);if(SM_BASED.includes(f)){const sm=await get('Space Marines');if(sm){D=D||{faction:f,armyRules:[],units:[]};const have=new Set(D.units.map(u=>nrm(u.name)));sm.units.forEach(u=>{if(!have.has(nrm(u.name)))D.units.push(u)})}}
 if(f!=='Imperial Agents'){const ia=await get('Imperial Agents');if(ia&&D)D.allies=ia.units}
+if(f!=='Imperial Knights'&&IMPERIUM.includes(f)){const ik=await get('Imperial Knights');if(ik&&D)D.allies=[...(D.allies||[]),...ik.units.filter(u=>TITAN_RE.test(u.name))]}
 S.ds[f]=D;return D}
 function dsFind(D,f,name){if(!D)return null;const r=findUnit(f,name);const pool=[...D.units,...(D.allies||[])];const key=nrm(r?r.unit.name:String(name).replace(/\s*\(.*?\)/g,'').replace(/[×x]\s*\d+.*$/,''));return pool.find(u=>nrm(u.name)===key)||null}
 const fmtTxt=t=>esc(t||'').replace(/\n/g,'<br>');
@@ -471,6 +472,8 @@ function listText(l){return l.name+' ('+l.faction+') – '+listTotal(l)+'/'+(l.l
 
 /* ---------- points table ---------- */
 const SM_BASED=['Dark Angels','Blood Angels','Deathwatch','Space Wolves','Black Templars'];
+const IMPERIUM=['Adeptus Custodes','Adeptus Mechanicus','Adeptus Sororitas','Astra Militarum','Black Templars','Blood Angels','Dark Angels','Deathwatch','Grey Knights','Imperial Agents','Imperial Knights','Space Marines','Space Wolves'];
+const TITAN_RE=/^\s*(warhound|reaver|warbringer nemesis|warlord) titan\b/i; // any all-Imperium army can take one Titan (Titanic Support)
 function ptsDoc(f){return S.points.find(p=>p.faction===f)}
 function ptsUnits(f){const d=ptsDoc(f);let u=d&&Array.isArray(d.units)?d.units.slice():[];
 if(SM_BASED.includes(f)){const sm=ptsDoc('Space Marines');if(sm&&Array.isArray(sm.units)){const have=new Set(u.map(x=>x.name));sm.units.forEach(x=>{if(!x.chapterOnly&&!have.has(x.name))u.push(x)})}}return u}
@@ -479,7 +482,8 @@ if(SM_BASED.includes(f)){const sm=ptsDoc('Space Marines');if(sm&&Array.isArray(s
 const nrm=s=>String(s||'').toLowerCase().replace(/[\u2019`]/g,"'").replace(/^the /,'').replace(/\s+/g,' ').trim();
 const sing=w=>w.length>3&&w.endsWith('s')&&!w.endsWith('ss')?w.slice(0,-1):w;
 const words=s=>nrm(s).replace(/[^a-z0-9' -]/g,' ').split(/[\s-]+/).filter(w=>w&&!['w','with','and','of','the','in'].includes(w)).map(sing);
-function findUnit(f,raw){const r=findUnit1(f,raw);if(r||f==='Imperial Agents')return r;const a=findUnit1('Imperial Agents',raw);if(a)a.desc=(a.desc?a.desc+'; ':'')+'Imperial Agents ally';return a}
+function findUnit(f,raw){const r=findUnit1(f,raw);if(r||(f==='Imperial Agents'&&!TITAN_RE.test(raw)))return r;if(IMPERIUM.includes(f)&&TITAN_RE.test(raw)){const t=findUnit1('Imperial Knights',raw);if(t){t.desc='Titanic Support ally';return t}}
+const a=findUnit1('Imperial Agents',raw);if(a)a.desc=(a.desc?a.desc+'; ':'')+'Imperial Agents ally';return a}
 function findUnit1(f,raw){const U=ptsUnits(f);if(!U.length)return null;
 let s=String(raw||'');const each=(s.match(/\((\d+)\s*each\)/i)||[])[1];const parens=[...s.matchAll(/\(([^)]*)\)/g)].map(m=>m[1]).join(' ');
 const mm=(s.match(/\((\d+)\s*models?\)/i)||[])[1];
@@ -506,7 +510,7 @@ function dispOpts(f,a){return [...new Set(a.flatMap(n=>(detFind(f,n)||{}).dispos
 function matchDisp(opts,v){const n=nrm(v);return n?(opts.find(o=>n.startsWith(nrm(o)))||''):''}
 function enhOpts(f,a){return a.flatMap(n=>((detFind(f,n)||{}).enhancements||[]).map(e=>({...e,detachment:n})))}
 const joinAnd=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-1];
-function findEnh(f,name){if(!name)return null;const n=nrm(name);return ptsEnh(f).find(e=>nrm(e.name)===n)||null}
+function findEnh(f,name){if(!name)return null;const n=nrm(name);return ptsEnh(f).find(e=>nrm(e.name)===n)||detsOf(f).flatMap(d=>d.enhancements||[]).find(e=>nrm(e.name)===n)||null}
 function repriced(l){const cu=currentOf(l);if(!cu)return null;let changed=false;
 const units=(l.units||[]).map((u,i)=>{const r=cu.rows[i];if(!r||r.now==null)return u;const e=u.enh?findEnh(l.faction,u.enh):null;if(r.now!==num(u.pts))changed=true;return {...u,pts:r.now,basePts:e?r.now-e.pts:(u.enh?u.basePts??r.now:r.now),enhPts:e?e.pts:(u.enhPts||0)}});
 if(!changed)return null;return {...l,units,points:units.reduce((a,u)=>a+num(u.pts),0),pricedAt:cu.updated||'',previousPoints:listTotal(l),updatedAt:new Date().toISOString()}}
@@ -895,6 +899,34 @@ $('w-find').addEventListener('click',async()=>{const fm=$('w-fm');fm.textContent
 if(!m){fm.textContent='No match found. Try the shop search links on the wishlist.';return}$('w-price').value=m.price;$('w-url').value=m.url;$('w-ret').value='Element Games';$('w-auto').checked=true;fm.textContent='Found: '+m.name+' at '+gbp(m.price)+(m.rrp?' (RRP '+gbp(m.rrp)+')':'')+'.'});
 if(!$('dlg').open)$('dlg').showModal()}
 
+/* ---------- import lists from a file ---------- */
+let impLists=null;
+function cleanList(o){if(!o||typeof o!=='object'||Array.isArray(o))throw new Error('one of the entries isn’t an army list');
+const str=(v,n)=>v==null?'':String(v).slice(0,n);const name=str(o.name,200).trim();if(!name)throw new Error('one of the lists has no name');
+if(!FACTIONS.includes(o.faction))throw new Error('“'+name+'” has a faction this app doesn’t know');
+if(!Array.isArray(o.units)||!o.units.length)throw new Error('“'+name+'” has no units');
+const units=o.units.map(u=>{if(!u||!String(u.name||'').trim())throw new Error('“'+name+'” has a unit with no name');if(!Number.isFinite(Number(u.pts))||u.pts===null||u.pts==='')throw new Error('“'+name+'” has no points for '+u.name);
+const c={name:str(u.name,200).trim(),role:ROLES.includes(u.role)?u.role:'Other',pts:num(u.pts),basePts:u.basePts!=null?num(u.basePts):num(u.pts)-num(u.enhPts),enh:str(u.enh,200),enhPts:num(u.enhPts),source:str(u.source,60)};
+if(u.size!=null)c.size=num(u.size);['uid','attach','attachedTo'].forEach(k=>{if(u[k])c[k]=str(u[k],200)});
+if(Array.isArray(u.loadout))c.loadout=u.loadout.map(x=>str(x,300));if(u.comp&&typeof u.comp==='object')c.comp=u.comp;return c});
+return {_id:/^[A-Za-z0-9_-]{1,120}$/.test(o.id||'')?o.id:uid('list'),faction:o.faction,name,limit:num(o.limit)||2000,date:/^\d{4}-\d\d-\d\d$/.test(o.date||'')?o.date:today(),detachments:str(o.detachments,400),disposition:str(o.disposition,200),notes:str(o.notes,8000),units,
+shopping:(Array.isArray(o.shopping)?o.shopping:[]).filter(x=>x&&x.item).map(x=>({item:str(x.item,200),price:num(x.price),url:safeUrl(x.url)})),points:units.reduce((a,u)=>a+u.pts,0),origin:o.origin==='claude'?'claude':'app',updatedAt:new Date().toISOString()}}
+function parseLists(txt){let j;try{j=JSON.parse(txt)}catch(e){throw new Error('that isn’t a list file')}
+const a=Array.isArray(j)?j:(j&&Array.isArray(j.lists)?j.lists:[j]);if(!a.length)throw new Error('the file has no lists in it');
+const out=a.map(cleanList);if(new Set(out.map(l=>l._id)).size!==out.length)throw new Error('two lists in the file share the same id');return out}
+function openImport(){impLists=null;$('dlgT').innerHTML='<h2 style="font-size:22px">Import list</h2>';
+$('dlgB').innerHTML='<p class="mute" style="margin-top:0">Choose a list file (.json), or paste its contents. You’ll see what’s in it before anything is saved.</p><label for="imp-file">List file</label><input id="imp-file" type="file" accept=".json,application/json"><label for="imp-text" style="margin-top:12px">Or paste it here</label><textarea id="imp-text" rows="4" spellcheck="false"></textarea><div class="row" style="margin-top:12px"><button data-impcheck>Check pasted text</button></div><div id="imp-out" aria-live="polite" style="margin-top:14px"></div>';
+if(!$('dlg').open)$('dlg').showModal();
+$('imp-file').addEventListener('change',async e=>{const f=e.target.files[0];if(f)showImport(await f.text())})}
+function showImport(txt){const el=$('imp-out');impLists=null;try{impLists=parseLists(txt)}catch(e){el.innerHTML='<b style="color:var(--red)">Couldn’t read it: '+esc(e.message)+'.</b>';return}
+el.innerHTML=impLists.map((l,i)=>{const old=S.lists.some(x=>x._id===l._id);return '<label class="chk" style="margin:8px 0"><input type="checkbox" data-impi="'+i+'" checked> <span><b>'+esc(l.name)+'</b><br>'+esc(l.faction)+' · '+l.points+' / '+l.limit+' pts · '+l.units.length+' unit'+(l.units.length===1?'':'s')+(old?'<br><b style="color:var(--red)">Replaces the copy you already have</b>':'')+'</span></label>'}).join('')+
+'<div class="row" style="margin-top:12px;align-items:center"><button class="pri" data-impsave>Import</button><span id="imp-msg" class="mute"></span></div>'}
+async function saveImport(b){const m=$('imp-msg');const pick=(impLists||[]).filter((l,i)=>{const c=document.querySelector('[data-impi="'+i+'"]');return c&&c.checked});
+if(!pick.length){m.textContent='Tick at least one list.';return}if(!S.db){m.textContent='Sign in to import.';return}
+b.disabled=true;m.textContent='Importing…';try{await mutate('lists',a=>pick.forEach(l=>{const i=a.findIndex(x=>x._id===l._id);if(i>=0)a[i]={...l};else a.push({...l})}));
+impLists=null;$('dlg').close();S.fac='';if(cur()!=='armies')location.hash='#armies';else render('armies');const r=$('repMsg');if(r)r.textContent='Imported '+pick.length+' list'+(pick.length===1?'':'s')+'.'}
+catch(e){b.disabled=false;m.textContent='Couldn’t import: '+(e&&e.message||'error')}}
+
 /* ---------- confirm inside dialog ---------- */
 function confirmIn(elId,text,fn){const el=$(elId);if(!el)return;el.innerHTML=esc(text)+' <button class="danger" data-yes>Yes, delete</button> <button data-no>Cancel</button>';
 el.querySelector('[data-yes]').onclick=fn;el.querySelector('[data-no]').onclick=()=>el.textContent=''}
@@ -919,6 +951,9 @@ if(ds.ds!=null){toggleDS(+ds.ds);return}
 if('dsall' in ds){(S.curList.units||[]).forEach((u,i)=>toggleDS(i,true));return}
 if('dsnone' in ds){document.querySelectorAll('#dlgB tr.dsx').forEach(x=>x.remove());document.querySelectorAll('#dlgB .dsbtn').forEach(b=>b.setAttribute('aria-expanded','false'));return}
 if(ds.edit){editList(ds.edit);return}
+if('implist' in ds){openImport();return}
+if('impcheck' in ds){showImport($('imp-text').value);return}
+if('impsave' in ds){saveImport(t);return}
 if('newlist' in ds){draft=newDraft(ds.newlist||S.fac);if(cur()!=='builder')location.hash='#builder';else vBuilder();return}
 if(ds.goto){S.fac=ds.f||'';location.hash='#'+ds.goto;return}
 if(t.id==='dlgX'){$('dlg').close();return}
